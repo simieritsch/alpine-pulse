@@ -1,133 +1,133 @@
 {
-  "generated_at": "2026-11-27T21:53:25.274839",
-  "date": "2026-11-27",
+  "generated_at": "2026-12-01T03:43:04.952308",
+  "date": "2026-12-01",
   "summary": {
-    "total_mentions": 566,
-    "positive_pct": 10,
+    "total_mentions": 623,
+    "positive_pct": 9,
     "neutral_pct": 86,
-    "negative_pct": 4,
-    "negative_count": 24
+    "negative_pct": 5,
+    "negative_count": 29
   },
   "resort_stats": {
     "fortress": {
       "name": "Fortress Mountain",
-      "total": 356,
+      "total": 371,
       "positive_pct": 12,
-      "neutral_pct": 83,
-      "negative_pct": 5
+      "neutral_pct": 82,
+      "negative_pct": 6
     },
     "castle": {
       "name": "Castle Mountain",
-      "total": 45,
-      "positive_pct": 9,
-      "neutral_pct": 87,
-      "negative_pct": 4
+      "total": 41,
+      "positive_pct": 10,
+      "neutral_pct": 88,
+      "negative_pct": 2
     },
     "nakiska": {
       "name": "Nakiska",
-      "total": 70,
-      "positive_pct": 9,
-      "neutral_pct": 90,
-      "negative_pct": 1
+      "total": 85,
+      "positive_pct": 7,
+      "neutral_pct": 91,
+      "negative_pct": 2
     },
     "grandecache": {
       "name": "Grande Cache",
-      "total": 16,
-      "positive_pct": 6,
-      "neutral_pct": 94,
-      "negative_pct": 0
+      "total": 60,
+      "positive_pct": 2,
+      "neutral_pct": 97,
+      "negative_pct": 2
     },
     "davidthompson": {
       "name": "David Thompson Region",
-      "total": 79,
-      "positive_pct": 4,
+      "total": 66,
+      "positive_pct": 5,
       "neutral_pct": 92,
-      "negative_pct": 4
+      "negative_pct": 3
     }
   },
   "themes": [
     {
       "name": "Trails & Recreation",
-      "mentions": 289,
+      "mentions": 325,
       "avg_score": 51,
       "sentiment": "neutral"
     },
     {
       "name": "Snow Conditions",
-      "mentions": 73,
+      "mentions": 84,
       "avg_score": 52,
       "sentiment": "neutral"
     },
     {
       "name": "Lift Wait Times",
-      "mentions": 52,
-      "avg_score": 50,
-      "sentiment": "neutral"
-    },
-    {
-      "name": "Summer Activities",
-      "mentions": 29,
+      "mentions": 46,
       "avg_score": 51,
       "sentiment": "neutral"
     },
     {
-      "name": "Safety & Incidents",
-      "mentions": 27,
-      "avg_score": 49,
+      "name": "Summer Activities",
+      "mentions": 39,
+      "avg_score": 50,
       "sentiment": "neutral"
     },
     {
-      "name": "Tourism Strategy & Policy",
-      "mentions": 22,
-      "avg_score": 49,
+      "name": "Safety & Incidents",
+      "mentions": 34,
+      "avg_score": 50,
       "sentiment": "neutral"
     },
     {
       "name": "Facilities & Lodging",
-      "mentions": 20,
+      "mentions": 19,
       "avg_score": 50,
       "sentiment": "neutral"
     },
     {
       "name": "Environmental Impact",
-      "mentions": 13,
+      "mentions": 18,
       "avg_score": 50,
       "sentiment": "neutral"
     },
     {
-      "name": "Events & Promotions",
-      "mentions": 11,
+      "name": "Tourism Strategy & Policy",
+      "mentions": 17,
       "avg_score": 49,
       "sentiment": "neutral"
     },
     {
       "name": "Access & Transportation",
-      "mentions": 10,
+      "mentions": 11,
       "avg_score": 48,
       "sentiment": "neutral"
     },
     {
-      "name": "Family & Beginner Experience",
-      "mentions": 6,
-      "avg_score": 50,
+      "name": "Regulatory Approvals & Land Use",
+      "mentions": 9,
+      "avg_score": 53,
       "sentiment": "neutral"
     },
     {
-      "name": "Regulatory Approvals & Land Use",
-      "mentions": 6,
-      "avg_score": 52,
+      "name": "Events & Promotions",
+      "mentions": 8,
+      "avg_score": 50,
       "sentiment": "neutral"
     },
     {
       "name": "Pricing & Value",
-      "mentions": 4,
-      "avg_score": 50,
+      "mentions": 5,
+      "avg_score": 43,
       "sentiment": "neutral"
     },
     {
       "name": "Staff & Service",
-      "mentions": 4,
-      "avg_score": 56,
+      "mentions": 5,
+      "avg_score": 55,
+      "sentiment": "neutral"
+    },
+    {
+      "name": "Family & Beginner Experience",
+      "mentions": 3,
+      "avg_score": 54,
       "sentiment": "neutral"
     }
   ],
@@ -151,13 +151,6 @@
       "detail": "Fortress Mountain gets key approval - CochraneNow Fortress Mountain gets key approval&nbsp;&nbsp;CochraneNow",
       "theme": "Regulatory Approvals & Land Use",
       "date": "2026-06-12T07:00:00+00:00",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Canadian Province Gives Preliminary Approval To Revive Ski Resort - Unofficial Networks Canadian Province Gives Prelimin",
-      "detail": "Canadian Province Gives Preliminary Approval To Revive Ski Resort - Unofficial Networks Canadian Province Gives Preliminary Approval To Revive Ski Resort&nbsp;&nbsp;Unofficial Networks",
-      "theme": "Regulatory Approvals & Land Use",
-      "date": "2026-06-22T07:00:00+00:00",
       "sentiment": "neutral"
     },
     {
@@ -201,94 +194,181 @@
       "theme": "Tourism Strategy & Policy",
       "date": "2026-11-27T17:30:20+00:00",
       "sentiment": "neutral"
+    },
+    {
+      "title": "Beyond Local: Alberta Finance Minister Jason Nixon opposes agricultural land rezoning for data centre project - St. Albe",
+      "detail": "Beyond Local: Alberta Finance Minister Jason Nixon opposes agricultural land rezoning for data centre project - St. Albert Gazette Beyond Local: Alberta Finance Minister Jason Nixon opposes agricultural land rezoning for data centre project&nbsp;&nbsp;St. Albert Gazette",
+      "theme": "Regulatory Approvals & Land Use",
+      "date": "2026-11-25T08:00:00+00:00",
+      "sentiment": "negative"
     }
   ],
   "trends": {
     "labels": [
-      "Wed",
       "Thu",
       "Fri",
       "Tue",
       "Wed",
       "Thu",
-      "Fri"
+      "Fri",
+      "Tue"
     ],
     "positive": [
-      9,
       10,
       8,
       10,
       9,
       10,
-      10
+      10,
+      9
     ],
     "neutral": [
-      87,
       86,
       88,
       86,
       85,
       84,
+      86,
       86
     ],
     "negative": [
       4,
       4,
       4,
+      6,
+      6,
       4,
-      6,
-      6,
-      4
+      5
     ]
   },
   "theme_trends": {
     "Trails & Recreation": [
-      181,
       218,
       251,
       272,
       246,
       303,
-      289
+      289,
+      325
     ],
     "Snow Conditions": [
-      46,
       46,
       49,
       71,
       56,
       67,
-      73
+      73,
+      84
     ],
     "Lift Wait Times": [
-      34,
       39,
       33,
       43,
       34,
       47,
-      52
+      52,
+      46
     ],
     "Summer Activities": [
-      22,
       27,
       20,
       33,
       31,
       42,
-      29
+      29,
+      39
     ]
   },
   "feed": [
     {
-      "source": "CHAT News Today",
+      "source": "Unofficial Networks",
       "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Lethbridge set to welcome Alberta\u2019s future champions in 2028 Winter Games - CHAT News Today Lethbridge set to welcome Alberta\u2019s future champions in 2028 Winter Games&nbsp;&nbsp;CHAT News Today",
-      "date": "2026-11-27T20:26:37+00:00",
+      "sentiment": "negative",
+      "text": "How Alberta Ski Resorts Have Been Impacted By Permanent Daylight Time - Unofficial Networks How Alberta Ski Resorts Have Been Impacted By Permanent Daylight Time&nbsp;&nbsp;Unofficial Networks",
+      "date": "2026-11-30T21:36:18+00:00",
       "engagement": "Article",
       "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaEpTQkhCZmc5RGVKbFFFZVU2THBNcF9RZmFud25lLWQzc1JvZFJ3WjVpTkRkUkhyNVdmMUtUdklhMUg1MXAxQTBTa1ZTc1NXODFnZjdWSEhXWnZhZFNFRVJHVER4bjZ6dllycDlXSEppdWMtMzFaQnM3VkJkQXhzR2gwWW90UTZIMlJRcGoydlU4REdCNC1LSDdpdjhKMHVacDRLUDJkMTBZS3V3TFE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wUHo4dmluMHBaRG9SaDVOeFh4YlQzOS1PdzN0UEtuYjAyYm9GcUpDV1ItbllHRXc2UmUya0N5bkhjQkxzUzBkenAyZXJmUHpxa0JWVENxaDNPa29ERDdWRHhvM2ZiZVRFM0h1aWEyRW1RUHMyTFpNZlpoTG9pSVE?oc=5"
+    },
+    {
+      "source": "The Lethbridge Herald",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Lethbridge to host 2028 Alberta Winter Games - The Lethbridge Herald Lethbridge to host 2028 Alberta Winter Games&nbsp;&nbsp;The Lethbridge Herald",
+      "date": "2026-11-30T16:33:23+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMnBPUFp3Vm9mVGhGZzUyNXBteERhYTEyTHpyWjdjTGZLVzQ5Z19zU0xrVTF0YmJZQU9oYXR4Y0VRMklrQmZRcFV5bHVyblFaYThReW1ETGdiaEczWXZlbWhNcG92aTVCR2hKWUhTelF4SHRoTmdUQTNoQXhpNDFSNU1IZXRaMTJPN2dWbG5pUUhES21ZVXFvVDhicHRsSGNMWTlQMkhraGNmdw?oc=5"
+    },
+    {
+      "source": "CTV News",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "UCP adopts policies limiting access to \u2018exclusively female\u2019 spaces, discontinue land acknowledgments - CTV News UCP adopts policies limiting access to \u2018exclusively female\u2019 spaces, discontinue land acknowledgments&nbsp;&nbsp;CTV News",
+      "date": "2026-11-29T21:22:00+00:00",
+      "engagement": "Article",
+      "theme": "Facilities & Lodging",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVlR5THRsRmFfbzVDM0ZnMzlmYkZRV29WbWY4NHRCWmZiSzZVZ3NSTEk2OU9CTE1JTHVYcThGSzRUaUtGdmNqSHZ0ZUdJQ3FvSFQ2MjF2N25EU3ExMV9qamJrcFVSNzlGSW83VzY1bXlhMEFWN2pLV2xtY3BEQ1pKeFRTSVVtMkR5cjZ0YzlFVFF4OUV1RFdQdkRsWjVVaEpRdEtfVUM5dnJhUllqd0E2MGxnZjZmUVh0OGprbjlLNmdGYmtUVkhscHhIMzN1Y3BmRHRN?oc=5"
+    },
+    {
+      "source": "SnowBrains",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "SnowBrains Forecast: BC/Alberta Storm Brings Nearly 20cm to Revelstoke - SnowBrains SnowBrains Forecast: BC/Alberta Storm Brings Nearly 20cm to Revelstoke&nbsp;&nbsp;SnowBrains",
+      "date": "2026-11-29T02:03:39+00:00",
+      "engagement": "Article",
+      "theme": "Snow Conditions",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcW1NUWE3XzA2ZVBjN0JXc2RjSmZCcXVkRUE3Mm5CWWppUWx6OGs5MC04MUQ4U1h3bnpwMnBKS0lySTI0ZVEwSTR5cG15ZzF2Q3B1R1I1ZmxwQktjemE1b0FNdEg4S3FnRVNDNU9HWXdZVzhlYk0yLUFhNVV5NUNqeExQc1Zmd196U3FidHBoeUsybVlGSUwwbER3?oc=5"
+    },
+    {
+      "source": "Curiocity",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "You can find mesmerizing ice bubbles at this massive lake in Alberta - Curiocity You can find mesmerizing ice bubbles at this massive lake in Alberta&nbsp;&nbsp;Curiocity",
+      "date": "2026-11-28T18:08:08+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tMDgtTF9FdjVkU2RmckdvLXRFYzZuZHhhZlBIMlgyYUIxX3BqZzFvNFBldVA5T0FMQW0tQXQtVzB3VjdYYUZjQmtaRWhxZFlqZ1U1RVZKbnZjemNHc0VGbU5fanNEUQ?oc=5"
+    },
+    {
+      "source": "CTV News",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Lethbridge named host city of 2028 Alberta Winter Games - CTV News Lethbridge named host city of 2028 Alberta Winter Games&nbsp;&nbsp;CTV News",
+      "date": "2026-11-27T20:27:32+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb24xeFFITzJPU1JNdG5LSV9iSklMUkNuOTIwZklYYzBSM1VtRnh1RV9LOTFBWjBwRFlNam5XaUFUdVhLek1JaEI4NWtRbklCdTE1ZVpXQmh2V2lzU3JBMTkzRXFsU0Nvc3R2c19PdFRzM1M0Z1VuSENVV1hwWmpldFZaMjV3YXFVT2lseDVEYjZUSVRMdEpBUFZUTQ?oc=5"
+    },
+    {
+      "source": "Unofficial Networks",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "A Gondola Built for 5,000 Sightseers a Day Could Climb 3,100 Feet Above Canmore - Unofficial Networks A Gondola Built for 5,000 Sightseers a Day Could Climb 3,100 Feet Above Canmore&nbsp;&nbsp;Unofficial Networks",
+      "date": "2026-11-27T19:56:54+00:00",
+      "engagement": "Article",
+      "theme": "Summer Activities",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUXV1SkhyRVRiVlNuT1NHbnZlT0c5R2dpc1J2bnh5R183NXZ2Mnlza2FNSUt5bGlfNHUteFBFbzN1VkNaUFlLTUU4NmlWLUlxdm9mMmJJUzRFRWdFekZlZDlNTVZnczg4Q2ZVN2VoSFh3MzktQ0V6dnNjZElqcVhobWVSbmlvVkY4a0I0?oc=5"
+    },
+    {
+      "source": "Lethbridge News Now",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Lethbridge set to welcome Alberta\u2019s future champions in 2028 Winter Games - Lethbridge News Now Lethbridge set to welcome Alberta\u2019s future champions in 2028 Winter Games&nbsp;&nbsp;Lethbridge News Now",
+      "date": "2026-11-27T19:40:46+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUmlFYmlVYmR6MEJUcVhGc2p5VkN2VkdVZ1NGbG9QQURRRUp4cFZHR0hzZDZGaXh6WFZtRUw0SmJLZEhreVI2U3N3LW1kdlE0WGk4ZU1VdThrdGNzYm53OFJCWXNoVXFzUzRHcVJFdnRkLXpVSzNxMm0wb1lDNmRhaGpGMmxCaDdEQlBKdUh4ZHhLRWNUYnJPUzZtOVRkWXRSbWRFVzV5V2JFc3hiYkRUb204TnQ?oc=5"
+    },
+    {
+      "source": "CBC",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "A seasonal highway closure may be holding back tourism in Alberta\u2019s Foothills - CBC A seasonal highway closure may be holding back tourism in Alberta\u2019s Foothills&nbsp;&nbsp;CBC",
+      "date": "2026-11-27T17:56:41+00:00",
+      "engagement": "Article",
+      "theme": "Access & Transportation",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JbmlNZnZSemhtcW5lVUNtNlR6QWgxTTFySFdXRnBTMWxST0lDa3EtX3MwMFdUbF9mS09oN2c3ZEp0MnBVbWo1N1hNQU4yMzJz?oc=5"
     },
     {
       "source": "CBC",
@@ -311,6 +391,16 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObkhHUkZNTmVDejJFYTRiOE96Q0E0aHRsUGYtNkdZZV9pLUVOR2xLMW5RMjdDNERhMXlCYnYzZlpYSHVqS04wZ29FM015OWdKamRDVnFnTk00SVRHYkluQ3dQTlpvaVhFM2FXbWpmbkdVX1pUQ3piZVNHMHdfM19wM0l4VVIzM1ZxZTZZU3kwMTBkZU1kNXlaOVlB?oc=5"
     },
     {
+      "source": "Change.org",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Stop the Synapse Data Centre near Caroline, Alberta - Change.org Stop the Synapse Data Centre near Caroline, Alberta&nbsp;&nbsp;Change.org",
+      "date": "2026-11-27T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Lift Wait Times",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZFdPeGl5V0pTUlpkXzZncHJzLUc0b2JkQVk5ZDZoa0ZUeHdlckt1TUYxcjFYY1RnUHFYYjB1RG12VUVobFZLZjE1Y1N6b2Y4akl2NW1PVzZVREJNdnYzSmxabFBHSjlKNkkxTUJvdTVCX01UTlNsOU9YdWVQZThLVQ?oc=5"
+    },
+    {
       "source": "CBC",
       "resort": "nakiska",
       "sentiment": "neutral",
@@ -329,6 +419,16 @@
       "engagement": "Article",
       "theme": "Snow Conditions",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sRHFQdmxSejVoaE9DZ05nZ1VJaUxLTFFHek1ZSE9ROGVWdS03UGdSMVpuMjR5NHNvaGFjOW5xc0JyMEF5VWF5a1g4azFkQ0I0el8xV3lKV2wtcXZoS0Q0VUFn?oc=5"
+    },
+    {
+      "source": "CBC",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Edmonton\u2019s football resurgence continues as city is announced as 2028 Grey Cup host - CBC Edmonton\u2019s football resurgence continues as city is announced as 2028 Grey Cup host&nbsp;&nbsp;CBC",
+      "date": "2026-11-25T22:08:55+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ3FtTGFjaVNsUlZoUjlGUDVSVGJQaXJEQnMya0h3blgxWDRzZk0tcURXbElvbFVaTTZ4eV82RWNqeXZNSTZpMHIyYUJPS0JOb1dpUERMN1V5dERqSTZJM21VNnR1dnNtRUtweGlHcURFVVQxeU1hVklEbGs5MHRpV3BFa1U3NS1hZGc?oc=5"
     },
     {
       "source": "CJWE",
@@ -361,16 +461,6 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkbXFBRkhVeldBNUlMeVpMUXpRTHJDaTVjTVhoRGNlRkZSZ3pjN1VjUUcyUUxYbDd3XzZSRXR0UFByeVJsWi16WnQtazY1TDlLVC1QSURocE0zYmlUamIzZmlIUGRhU2pOT2thWE1CWFFjWFl1R1ZNSA?oc=5"
     },
     {
-      "source": "The Albertan",
-      "resort": "davidthompson",
-      "sentiment": "neutral",
-      "text": "Shut out of Olds, Synapse looks to Clearwater County to build data centre - The Albertan Shut out of Olds, Synapse looks to Clearwater County to build data centre&nbsp;&nbsp;The Albertan",
-      "date": "2026-11-24T22:02:35+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ2N4QUlsWXQ1UUVuVUlaeTR5WlI3aXN6RllsVHAyd2p0SXFEUmRoaGhXX2JzbG5IMERscHdyTzhRSHMxR25MMjdSbVlSc2h6TVNzdGZkODNjOE9xcHdLZnVTb19ndUdJXzg2SUJOSEx3bzdUVF9YM0JaNUZERFpDMkk1U1VpT1p4R1h3N2NjTlBXd1VKQUV6MVljQ25CUU5sWXlpQnBUZXAyNXpYdnVzUGpQazJNYXVHemtj?oc=5"
-    },
-    {
       "source": "The Inertia",
       "resort": "fortress",
       "sentiment": "neutral",
@@ -391,14 +481,24 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsdjYzVE9POTRqSk5yNnhyX1gxVFhCSVd3bEtZdkRSQXpqNGEyVTZ6VzVrcmg5OGh5MldoR1lCbmhiNXJYaG5CSmR5ZEdDZVFaQWhuMmZzN3RpLWc4LS1KS01sWG4?oc=5"
     },
     {
-      "source": "Cochrane Eagle",
+      "source": "Pipeline and Gas Journal",
+      "resort": "fortress",
+      "sentiment": "positive",
+      "text": "Alberta introduces Natural Gas Infrastructure Act to expand NGTL capacity, allow Crown role as last resort - Pipeline and Gas Journal Alberta introduces Natural Gas Infrastructure Act to expand NGTL capacity, allow Crown role as last resort&nbsp;&nbsp;Pipeline and Gas Journal",
+      "date": "2026-11-24T16:59:56+00:00",
+      "engagement": "Article",
+      "theme": "Lift Wait Times",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVkhMcjdwdUI5OVlEb1BxeDJvVTZFdlpPbG04RDRuNnlYSU40TWNya3EyclUxWklCTWU5dUlrVWZiUXYzM2JTZ1pwaXl0WVZXR0RmTS1ac18wbDlEMDFnLVNJMVI0MHdHbTJ2c2k1WEJlOWt1R0ltSXc4Zk1tRHhOdVRBbWxHNmFBc3JoVzg4VXdsUkJ0ajhGUG1VMkY2aEZzTzI0R29mSk1vSkhFYUF5ZExFSnBRUmQwRXlMWFc1X2l0RjlpV1VUaE1OUkt1QjJUUWhTeG9WMDlBaEo5SFF3?oc=5"
+    },
+    {
+      "source": "Western Wheel",
       "resort": "nakiska",
       "sentiment": "neutral",
-      "text": "Beyond Local: Grizzly bear forces closure of ski run at Nakiska in Kananaskis Country - Cochrane Eagle Beyond Local: Grizzly bear forces closure of ski run at Nakiska in Kananaskis Country&nbsp;&nbsp;Cochrane Eagle",
+      "text": "Beyond Local: Grizzly bear forces closure of ski run at Nakiska in Kananaskis Country - Western Wheel Beyond Local: Grizzly bear forces closure of ski run at Nakiska in Kananaskis Country&nbsp;&nbsp;Western Wheel",
       "date": "2026-11-24T16:52:03+00:00",
       "engagement": "Article",
       "theme": "Environmental Impact",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVWE5blpOQ0ZNcW9ibjY5NW1CVXdpSks5b2xHSGtMNy1nRW1CZFNxTEFXQkVCSkhLUkYxYmpRWkZ3OUs1SkdIZU9WR01iekMzLWE0S0JHd0pNenA5RDI0bkRJRllrTnVlLUt1clVFbTVUR3Z1WjlhdXNxVWhtTDNqZm5ZTUU1MGpKYnNoQU1hNGU5VTBuVWxtNjRqLXdWajJjX0VlZUVwemlhMk9ybkpIMEdfRHpVc0dfdEVPYy04Zw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaVNiV0FDQUhuQ1ktQjIyVzY3X0lyTEQ5ZWpqNzBscUNGRVpSamF0ODJtQk91Q19YOVZhVjRQMmI5aFBiSllidE5xRnl6MElhVjE3NTNFYjVjM1lRNU1sUy1wZnc0WHU1eXhnTWZxOE1ORmZCQXpnQk4wMDZSWVFWUmNnZEloMUl1QzdBWmtwbV82bDdremVSVU9yZEI0LW4yUTBNWTBPanVZUUVmalZWQlY4WVRfejhhVVVNanB3?oc=5"
     },
     {
       "source": "constructconnect.com",
@@ -419,6 +519,36 @@
       "engagement": "Article",
       "theme": "Environmental Impact",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMk50c0NHLUFSTnF1Yk5kY3p2X0lzdkRrc29PRnNfZEdndlp2eG5XaDQ4OEtrcjVkdm92UEVzcnV1TFMyWWhfTUpwbElMVjlQR3RoQ3R1SkR2Uk12ZzNQdC10M3J0ZDF1SlVCN0pFR2ptRTRnUUtUREFkRUh3UjFjOGZSbHZtbHZma0Z4Q2I5aUNRZVNYWVJRWXBpZzhCMTNJSURibFdoWHlTUlM2Y3k3NTJJNmNMT0ExWFE?oc=5"
+    },
+    {
+      "source": "Airdrie City View",
+      "resort": "davidthompson",
+      "sentiment": "neutral",
+      "text": "Beyond Local: Shut out of Olds, Synapse looks to Clearwater County to build data centre - Airdrie City View Beyond Local: Shut out of Olds, Synapse looks to Clearwater County to build data centre&nbsp;&nbsp;Airdrie City View",
+      "date": "2026-11-24T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmx1bFF2WU83RWY4OTNTejB6YkI0WnhtRnFvaXAtVHJnSklxSU5HV1pzYWhOVURBa01sN0M0ODZSVGloMEhycENTUXc1ZEktWEVOU0FXMG5MUlp6cTFsNmtzczF2dmg3XzBqWUQyanhsZkRRWWlrS0hrVjFFRUozb0NwTTZXVkVIMXJCcU5nbGNTNWpwUDJIQmFoaTNVVnl3TzBPaGlfUjBOc0VJNEhCU1M0WEVGOXJidlVyVWk0TFVFUjdB?oc=5"
+    },
+    {
+      "source": "Edmonton Elks",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "MEDIA RELEASE | The 115th Grey Cup is coming back to Edmonton - Edmonton Elks MEDIA RELEASE | The 115th Grey Cup is coming back to Edmonton&nbsp;&nbsp;Edmonton Elks",
+      "date": "2026-11-24T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYVFNIOVJIRDFpaXJEX3ZZUUNBZ2ItaUdpUmlSZ05vUnBXal85WnF3VEFsSmJlUHN1OHhoWV9mdURiZDRhT055dTdMQXhSck9MV29TejBVVk90eUFMUkZoQl9YYlRuLUZvRXhCRGh6Y3VCc2ViZ3Zjank0Q00?oc=5"
+    },
+    {
+      "source": "Big News Network.com",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Alberta Bill Would Let Province Build Gas Pipelines as 'Last Resort' - Big News Network.com Alberta Bill Would Let Province Build Gas Pipelines as 'Last Resort'&nbsp;&nbsp;Big News Network.com",
+      "date": "2026-11-24T05:21:00+00:00",
+      "engagement": "Article",
+      "theme": "Lift Wait Times",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ1dWbFJ4Y1o3SFFTNUh5c0QxeVU3Q0tCMTdEUHdUeGROX2N3MmZNNnI5VHVuNGdIVWJyS1ZkOENoSnltcEhSVWN3MmtEYWtVdWJ1cDR4cDJzY2E0WExGdi1Pa0p3X0tiUjM3b3dvdXV0b0FuQVhPMEpkamxBT2hUd25wcXg2ZExfTkpQNjBPRlkyUDNkVlMyY0tWWFhmRFNQdjZXNVk2cnlLOE5HbS1NM3lB?oc=5"
     },
     {
       "source": "Rocky Mountain Outlook",
@@ -451,14 +581,14 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVZTQzBMNHhNWXZBYWU4VnZQVU5aT3g1NFNfdC1hTXlSd2haQmNFblY4UURjd0pydllyVlNESUpqSFQyOWhWLW5FWlp0R0dRMGZFejdSc1h3V2Q0R0FBNl9BeTZDNU5oUkxlT2wxeVRRUTVGVkdFSV85SGRoOHRZZHNGZTZabDcxakVVZ2JBWXdXNHJOdEZpRW1VYnBESEE0OUE?oc=5"
     },
     {
-      "source": "POWDER Magazine",
+      "source": "CBC",
       "resort": "fortress",
-      "sentiment": "positive",
-      "text": "Grizzly Bear on The Slopes Prompts Armed Wildlife Officer Response at Canadian Ski Area - POWDER Magazine Grizzly Bear on The Slopes Prompts Armed Wildlife Officer Response at Canadian Ski Area&nbsp;&nbsp;POWDER Magazine",
-      "date": "2026-11-23T16:49:39+00:00",
+      "sentiment": "neutral",
+      "text": "Proposed gondola overlooking Canmore seeks public feedback - CBC Proposed gondola overlooking Canmore seeks public feedback&nbsp;&nbsp;CBC",
+      "date": "2026-11-22T08:00:00+00:00",
       "engagement": "Article",
-      "theme": "Snow Conditions",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wVVBTUHhSdk4zcDl5V2lpeU5oR1Y3TWFnaXY4Ym1VOV9Vd2RyaG1aUWFlay1JMnItakJwcWFUYmwzdGZsdk1SRzZYOHdUSzA3TmluN3o5clNQV3FESmFzcG5KMGZnRUtoRVBKUEZB?oc=5"
+      "theme": "Summer Activities",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZGNOaU5NLU5QZnNTT3BndWozWUZPN3FZTEwxN2gtcllRNlFCWVBHdzhTZmxKRXpENDhaMWVNdF8tbkpRQ1JSYmw3dl9kYXR6S3Noc000ekNHQmprcC1pbGdaaDJPdWc2RDEzRlFqVy1hRjNIX1h4TVBJWFR5aWMycXZscmFCRzdiOXFxYzl3TDJIWmt0c0kxZVhBalBfdw?oc=5"
     },
     {
       "source": "Rocky Mountain Outlook",
@@ -471,24 +601,14 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQkpqR1B3T2hlQ2pnbWZSRlQ5MmNKdjdvU1E1MHJ1TEs5T2YwN29Va3lEelQzTzJ3TkJhaGhPTmp3aUhsN29aVVdhQTQyRFhiMWl2RE02Rlp1djVLaVg2YmNCd2w3WVdnVEFYSkhhWVdncFVhRXpSUHFGSDRGWFdtUmF0Qnd0VzBoUWdUc0xJQm92M0hUbG4tYjcta3ZKNjhuVHlpNGUzUzdEb203RVh4WnFHVlNseFdVeUQ4?oc=5"
     },
     {
-      "source": "Red Deer Advocate",
+      "source": "Daily Hive",
       "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Canyon Ski Resort wins Resilience Award at the 2026 Alberta GRIT Awards - Red Deer Advocate Canyon Ski Resort wins Resilience Award at the 2026 Alberta GRIT Awards&nbsp;&nbsp;Red Deer Advocate",
-      "date": "2026-11-18T08:00:00+00:00",
+      "sentiment": "positive",
+      "text": "Alberta ski resort named the best in western North America - Daily Hive Alberta ski resort named the best in western North America&nbsp;&nbsp;Daily Hive",
+      "date": "2026-11-16T08:00:00+00:00",
       "engagement": "Article",
       "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMnBLRjBLaS0xTU9VaVowZTZlcGZlNXRydWdxM3VuVXd5UFBUWXYxS3ktcXJiWnl6ZGpYbTlyZHJvVXFvVjJoSFZRZWNLWTFielQyc3pjU2JPcFFtalBvcEw0N0hCaDN1WEJRUlhXNEZVOEtyb0JkRUowX29jZ2dFWjNKMHpaQTI5SVg4WlcxLVJQSmZ0M0FVeE5jRlVUM01CaDlXQ1JjbWJLVmZ3WjdXNQ?oc=5"
-    },
-    {
-      "source": "Gazeta Express",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "\"The mountain is my fortress\": The Montenegrin shepherd who challenged the army to protect the pastures of Sinjajevina - Gazeta Express \"The mountain is my fortress\": The Montenegrin shepherd who challenged the army to protect the pastures of Sinjajevina&nbsp;&nbsp;Gazeta Express",
-      "date": "2026-11-13T13:32:18+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSTRDVTN1UmU1VFROdVIteXBlS283d1JtWmx5LW1iSGxJOE9vZ1lQR19sZWc1UEhvOEFIYXNIR2NWX1ZkR3dZSmlNOFZqR2o1VkhYQWxyRlpOTWFHTzdsbEpvak4yd2FTQnlnQTE4SGdKMm9xa2wzazgyMDFyT2ZwanFfeEliNFNXR1BHNzRMZTlVYUEwSVdVNnBnSnlNbHV2YlFScTlvM1dFcGVpcUp3SDd2RTFSNloxQ0VpOXRqc0RXeHJKN1M3NUViMDJDVDNUbW11Z2NEblhmY2VZQ1d3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeWpZZUkwOGF1elp0V2djR3paNlhxamY3azhDOHVfcEoyRW1ndWtleHpWNmtDcjNUWXRXYzFqTGpCUG9MTkpicGh5UlV5UUlaazB2ZnBnMGFjUGFvVlNkQTR6aEMxMktaa0U2cUhNQV9jcWN4WG5HVTdmZkVJcUdYM1Fn?oc=5"
     },
     {
       "source": "CTV News",
@@ -511,6 +631,56 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92anNqeXY5RjQtSy1QSF9kUXlGQmRkQjhQX0R3OFVlMnlzTHU1LWdPcWR3UGpxZHVHLTBtcFpxZVZuOUZQQ0ZKSjA1YnoxdTBVQmlRYkZWdWR5RGhXaEZVYTlmazA2dGxDRzhj?oc=5"
     },
     {
+      "source": "Edmonton Journal",
+      "resort": "davidthompson",
+      "sentiment": "negative",
+      "text": "Weekend tornado rips through Rocky Mountain House and Clearwater County - Edmonton Journal Weekend tornado rips through Rocky Mountain House and Clearwater County&nbsp;&nbsp;Edmonton Journal",
+      "date": "2026-11-09T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNlFRLXIzTm1CODEybnhOakJjU0tQWF9vMVhTenEzSjRfNU04bmo0V2p3U3JFRmF4VjBtelBHZ2x4aUlfUWZIMU1pVU5yclNVMTVpZllpOFN5M1YwanFfdXhONUlYOUZkTFVSX3NrSE1FTW1KYkpfcXU5OVhhbVB6NXZkU2JQalE?oc=5"
+    },
+    {
+      "source": "Calgary Herald",
+      "resort": "nakiska",
+      "sentiment": "neutral",
+      "text": "Nakiska Ski Resort plans its earliest opening weekend ever - Calgary Herald Nakiska Ski Resort plans its earliest opening weekend ever&nbsp;&nbsp;Calgary Herald",
+      "date": "2026-11-08T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWDJjTXR6d3VLRWd4SmtUejc5b0pneHBWTV9IbVhHTWZZNmVvak5WeGttWjBkWlg5UnRLbzMyZDNKUkhtMGtDbnEtbmlhbVBvQ2ZnblZxNlk1NmJCZVk3MVNYT0hURkFJZWJoT3Riak1oS2Q5b0VpVHVDM0F2SzNxMzBCSDB0eHFoSEM3U0hZZzB5RHJ3?oc=5"
+    },
+    {
+      "source": "Calgary Herald",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "From more moguls to outdoor movies: What\u2019s new at Alberta and B.C. ski resorts - Calgary Herald From more moguls to outdoor movies: What\u2019s new at Alberta and B.C. ski resorts&nbsp;&nbsp;Calgary Herald",
+      "date": "2026-11-08T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQlNhNUJqSDN5bWczZUJRU2l5YnlfNjh2cWRmWTJnbUJCVVZnTXdORjhhM0VUTHBON0FpZEFPZWZjbzZtT1ZvMWVVazNQUy02eEY5cVlTajlwSENGc1AyMHlBSnJNSDcwVlRNRlZzSkVzNk00NWdJQ1ZEZ18xemJNem5OdXk1b3VpQzMxdjlVaXVoWlFzOVBLQl9LYllWcGtZeUpjbFR6WnRYTW5UNkE?oc=5"
+    },
+    {
+      "source": "Edmonton Journal",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Weyerhaeuser talks NW Alberta forestry management - Edmonton Journal Weyerhaeuser talks NW Alberta forestry management&nbsp;&nbsp;Edmonton Journal",
+      "date": "2026-11-07T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS3l5QUtnVmFNeEl4MGtnV0EzMWVLZ2FPSG1US01MWkNCVWZLYXRDREtuWjRzS29Rc29BR0cyUXlIbjdBUFA4eHRHelQ2S3FuSExxZ0V5WGg5QmZ6Y2lZUmtxcm01Nk9nSlVpaEdKWW1qMEg3WkV2REMzNUdZZThkam95amlXTVlCX292MUV5TTBrekZWWFFhZQ?oc=5"
+    },
+    {
+      "source": "The Telegraph",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Why investors are betting on emerging destinations in Alberta - The Telegraph Why investors are betting on emerging destinations in Alberta&nbsp;&nbsp;The Telegraph",
+      "date": "2026-11-06T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeXpTeloydFk1TUNGNXc1SzIyQUQ3UURCTFYzZ3BwVnFyWXBkdXp6eUNiLXdDaW5DdVRPLUxYQnRDU1N2Vk5rakdScFMxZ29wcHVOcWI3R2xoOFh2UC10TkFLTTNsY1Fpc29KbjVzZ2d6dnE0MEhuUGlWcWttazZIZ2lvaW40OExJYmJRQnVtYzBCV0NT?oc=5"
+    },
+    {
       "source": "Daily Hive",
       "resort": "fortress",
       "sentiment": "neutral",
@@ -521,24 +691,84 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZUjVXYlprTzRWS2lsTHo3M3FCU3k3WWhWRzN5aklpbTlxR1FYam54bndEZVhOaW1KMUxnLTNoOU8wM0pnNk9yUFVDLVdSM2ZOVmtkSE5lMC1UaUlqNWo4bVpnZVFDQms1WHgxX1pkRlg?oc=5"
     },
     {
-      "source": "thecommunitypress.com",
+      "source": "Rocky Mountain Outlook",
       "resort": "fortress",
       "sentiment": "neutral",
-      "text": "Alberta adds $5M to sports grants as demand outpaces funding - thecommunitypress.com Alberta adds $5M to sports grants as demand outpaces funding&nbsp;&nbsp;thecommunitypress.com",
-      "date": "2026-10-15T07:00:00+00:00",
+      "text": "When can you hit the slopes? Ski opening dates and new hours for winter - Rocky Mountain Outlook When can you hit the slopes? Ski opening dates and new hours for winter&nbsp;&nbsp;Rocky Mountain Outlook",
+      "date": "2026-11-01T07:00:00+00:00",
       "engagement": "Article",
       "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQXy01ZjItOXJEZUlSak1VMXh4U1JUakFLb25xVUwzdkdfWGI4bzhKNExaQTdGeERZbGFIMTJVY25Sd1Azc3lsbC1BbG5NbnhEeGU5TmQ5RjlaNlVMWWYwQVdlcWdSZndTd3RNTVN5R3YwOERSamVOZVl0VW1nc3FQdGFLa08zMHZDOWlzY09XM2JMZy10MFpCQ3dXU2k5bjltWU5B?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVl8wT3hWdzBJbnJlT09ZWXJ3N2JyQkwtQ2o4Qnk2eFN0TXNNT0FHbHZlYkJVenhHTDgzdjVxU3pjWi1Lc1JtQkJzNlVDUE1kazNRc3RrV3F3U3BNekdFR3Bpd1ZzU3h4RnlKV2pvWUUxeHRoSFdzR0IxT2VxWElvd2xSRldYaWdkOEdvQ202RU0teVROME9EYWZwS09WSml2YU56NVZVWW00MHJ1MUxFNlhVV2FISHkwcUIzWlI5T0Q?oc=5"
     },
     {
-      "source": "National Post",
+      "source": "The Albertan",
       "resort": "fortress",
       "sentiment": "neutral",
-      "text": "ISIL claims it has seized control of Osama bin Laden\u2019s mountain fortress in eastern Afghanistan - National Post ISIL claims it has seized control of Osama bin Laden\u2019s mountain fortress in eastern Afghanistan&nbsp;&nbsp;National Post",
-      "date": "2026-10-12T07:00:00+00:00",
+      "text": "When can you hit the slopes? Ski opening dates and new hours for winter - The Albertan When can you hit the slopes? Ski opening dates and new hours for winter&nbsp;&nbsp;The Albertan",
+      "date": "2026-11-01T07:00:00+00:00",
       "engagement": "Article",
       "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaW1Ya09XazgzSFdHeEMydTJJLUtfZHoxaXZuZzlLWE9ncU5tMFVDT05NdjlHWFQtakNFSHZqMmZDNDhkSW5IeXR3QzlhNGtpRjZNYUdFdlBzNWtXUzM5eUowRmFjM0hpemVFOXlObm1MN0JxdHY4T25qXy1Na2dsVFlfdmVfZzhGQ3Y1UzNZV0pwRTJYeUZWVE1fNnlYUjBXd3NHQUJHTTRqbVZWT29yaTlWOE5Da3ZIcW5Sb2h5dFJfeEJwdE1RVkkyWjhsZ25aSXNIV3lyZTBXVE9HUm1yaDBpSng?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdTFLMkdtMjRncThMN041V2hqUDREcE1WTnN1RHFoLXM1M0FUdm03VmNMUzBUTlRuR3V0MTVJUnBaNTU0bk5va3FKSWNXOU5BY2NKaGwwY3haMXBtNUM3b0FCUTFkY2JtaGpBXzFsMTFCQ0ZnLUlEMDVjVEhiOXhjdENhTkM2T0cxSDlDc2o5bEpUanQwREhRUV80SGZUdklmZHlMMERkQzlwSU1COWgtQm56SEYtRlIwSG0tazZtV1NYakk?oc=5"
+    },
+    {
+      "source": "SnowBrains",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Historic Alberta Ski Resort Silver Summit for Sale - SnowBrains Historic Alberta Ski Resort Silver Summit for Sale&nbsp;&nbsp;SnowBrains",
+      "date": "2026-10-30T07:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Snow Conditions",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxQV9lSjBmbDM2Vjk2Q2VoODNPbzYwaF93bk1Uejh3WU16MGRKMTRsZVd6UVFTZ3JBb050QXhXS3BUV0JvSnZOQUxzMVBHQUFmVzdxSk83ZDV2RFMzd2VnNTR0bDgtMWhqUFdBYnZlM0tXT0Z5ZlVTTWpwQjhTaWM?oc=5"
+    },
+    {
+      "source": "CTV News",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Public input sought into proposed Canmore gondola - CTV News Public input sought into proposed Canmore gondola&nbsp;&nbsp;CTV News",
+      "date": "2026-10-29T07:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Summer Activities",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaWlfbUhJc0FCQnBoekhud01vbFR3WGp1aVR0aEQwOHhRbEJkNFAwSDlBNE14c1pYQlNLT2RwRmQyd0RxZ3IzRzBNTzJsTGJMWlZtZFNtSmxLc0NHcF9kcGNQbWhXcUdOcldWWGRlX0ZEb0s0OXdMb015djVETTlrWDVrVjRoVFBKZkRGRnFQZEUtdUE?oc=5"
+    },
+    {
+      "source": "Singletracks Mountain Bike News",
+      "resort": "nakiska",
+      "sentiment": "neutral",
+      "text": "Nakiska Ski Area aims to be Alberta\u2019s newest destination for mountain biking - Singletracks Mountain Bike News Nakiska Ski Area aims to be Alberta\u2019s newest destination for mountain biking&nbsp;&nbsp;Singletracks Mountain Bike News",
+      "date": "2026-10-27T07:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Summer Activities",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeWJMMGI2U2hHby1zQVNLUU5RWlhzTXVwV2dGUUk4SThpbXM2Vll1dFMzZDJkWGtVNUw1YzNnOE12UHQ3cUFORWdxNFkwaVNCMnM4LU9fYUJTdHhCb0IyTGpqSjNOSUhJd3otdlVvZm43WjRSb2JtZ2VFWThGcVFqZ0JDWHpkVUpVNnB5NWhEanFvZHc5X3VNaE9QVHBjZFBJZXN5ZUhTdGIzb2dCbDJXYjRrd01TdHc?oc=5"
+    },
+    {
+      "source": "CBC",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Vulcan County man proposing to build AI centre to revive local economy - CBC Vulcan County man proposing to build AI centre to revive local economy&nbsp;&nbsp;CBC",
+      "date": "2026-10-26T07:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR2Z0ZEpqeHF4UTdHREJUOW02RU9ncWkwQVVOSnhkZ0IwNTh3bUVJSW9ZOE5md0NqT2pLU2R4Zm4zQkszZmdvTjlIUm13dnJWckhYR0RCTHJja0FxUjNjcTVUaDk5TmRhbEx4TnJDTDY3bFVac2xkUEF0LWVLaXNsa3RxOA?oc=5"
+    },
+    {
+      "source": "curiocity.com",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Here\u2019s when Alberta ski resorts are opening for the 2026-27 season - curiocity.com Here\u2019s when Alberta ski resorts are opening for the 2026-27 season&nbsp;&nbsp;curiocity.com",
+      "date": "2026-10-23T18:46:53+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40VjFXZmZfZ2VzcUt6clFWUmRad3VtOW5JODB3cXU3VFUxV1BKek1XMW1KQTlRQXZRaE56QzVDWE0zTy02LWJucFhuVDNuRWtMTFJ6ZFU4NjgxUWszMzlaeTdLZGE4Q0NCNVRTVFpfZ1JmYlk?oc=5"
+    },
+    {
+      "source": "CBC",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Switch to permanent daylight time means later starts at Bow Valley ski hills - CBC Switch to permanent daylight time means later starts at Bow Valley ski hills&nbsp;&nbsp;CBC",
+      "date": "2026-10-22T07:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYl9lU0FMdDd5RE81OTc3TmJaQ2J6Y0ZXOGlNYno0Y0J6Z0htUEVRMzJITHVDS1NNLWxlNVRPUDVGT0h0NUp1SkFkT3dtVHBaNUJJbnY4UDJvQlNBWlhBd3FsS2JLZVBzc0Z5ZXdGV3I2R001aXlxbkhCNWVmWnpVTFd2Rzhqdw?oc=5"
     },
     {
       "source": "play 103.7",
@@ -549,236 +779,6 @@
       "engagement": "Article",
       "theme": "Trails & Recreation",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTzRDSVRrTU9QYlppUmdqazd0c0ptN2FrZ29YLUNPNWVZcVVBRVhhcC1aVW5ra3A0UTdyUmxwRXEyckZXMTR5OVJPUlpJQzRaOEluV19RU0JEYzlqVGJsb3FEUHRTMTg5ZERSVjljajd0cGwyS2E3emp3VGdSdHBZOFJ1aHNVeFc2WDBOOFItazlKQ0RHQXZNWXNsMzM?oc=5"
-    },
-    {
-      "source": "CentralAlbertaOnline.com",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Alberta ends reduced living-allowance rate for couples on disability assistance - CentralAlbertaOnline.com Alberta ends reduced living-allowance rate for couples on disability assistance&nbsp;&nbsp;CentralAlbertaOnline.com",
-      "date": "2026-10-06T07:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Lift Wait Times",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMzBsbXVXMGh6UGFsOWRsNVRJU1hJOFZ5M3pBZERfUWN0NURKemtleVZ3NndCcEpYVU1MaWhLZXd3UHk1OUlEWUtYbjNkTEQ1dGR0QXgtSVZkT01DOHFMNEdqallWbmdoVV9wcUY4S1RLREZiUzdKc0pwVnVvVVUxQXR4VG42ZFA1NVg5XzJUUFEwNXlJU1VzVVgwTWtBM3Z1TnVNWDRwd2g0Y1RoN2lQZnE4R1VRV2daSEdYeXVB?oc=5"
-    },
-    {
-      "source": "RED FM Canada",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Alberta tourism mission heads to Mexico to grow international market - RED FM Canada Alberta tourism mission heads to Mexico to grow international market&nbsp;&nbsp;RED FM Canada",
-      "date": "2026-10-05T07:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU2hnZjc3SlVTQjI2YVFEQ2dORmlNR3pwVE9sbVJ6a1I0bWc5S3Rndi1CUzZpT1BJRE5DZENIN0FOMnE4UjlrdHc5OUprOHNLa2hKMXRjeWY3cERsaDRsQ3B5OURtbmM5bjB1WVA2Mm5Pb3JkVDlJMFRoa3lVakhxSXNlSWNoVmVxMW1sTnQzeFVqZTBrNk5OVHFlaUgwcDZCaW1DeUpfVWZrN25RTmdmY0hrNA?oc=5"
-    },
-    {
-      "source": "Rocky Mountain Outlook",
-      "resort": "nakiska",
-      "sentiment": "neutral",
-      "text": "Crash in Kananaskis injures 5 people, closes highway for several hours - Rocky Mountain Outlook Crash in Kananaskis injures 5 people, closes highway for several hours&nbsp;&nbsp;Rocky Mountain Outlook",
-      "date": "2026-10-01T07:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Access & Transportation",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT2E1d2VnOGNrSklWNnlXcjM1YU5uNzUwbzV5Q0x2UW02VjJCelZxWWVta0N0Z3g4M3RBcl8xTTNJUkg3bTRKbXBrRU5YVlR6MU5WVkFtNGZqY081c24wdTI1U0NzbVRnTG5WOGRnclNkSnVhNXJ1N1pCckx3OVJFX2tHbWdtWERwdFNYSXl4Z3JsMmRoUVFPbEhfZlVsQ3RrQXM2WW1LbUkyMWs5RUluQ3dDNjh0UkhZdjVRb3RyZEhiQ3Z6?oc=5"
-    },
-    {
-      "source": "Rocky Mountain Outlook",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "LETTER: 'Provincial parks are for the people of Alberta' - Rocky Mountain Outlook LETTER: 'Provincial parks are for the people of Alberta'&nbsp;&nbsp;Rocky Mountain Outlook",
-      "date": "2026-09-28T07:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQek5JY004dmhEM1N0dEpXc2RiQ0tsdnlFQnp1TEZYNGctVndxNExIT0JKZ2pWM3ZmX0RJbnA5dWhHV2hnZUZaWTZDY3IxcG9KVXZZVVR0WXZ2TEdEa2gtcTJ4UWVoT1hKT2YxOTJHT3pkbmxzNzdkTEp3R08xTXptVEx2Y2IyU1lLcVdid1VIRHpINlFTRzJoZjc1STBNQ2tm?oc=5"
-    },
-    {
-      "source": "Red Deer Advocate",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Alberta RCMP conducts multi-day enforcement operation in Rocky Mountain House area - Red Deer Advocate Alberta RCMP conducts multi-day enforcement operation in Rocky Mountain House area&nbsp;&nbsp;Red Deer Advocate",
-      "date": "2026-09-25T07:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeVpjc2gtNFhmc05ZQmxpajRsMUJwaXZldHFUdHNTblRrRHZjaXhVaFMtaENMSldTUkRJalVDQ3o5S3Rka1k1d2JSRXlsQV8zMldSRHJQbGtBdzZyUU1TWTJXYWR5ZDk5OFQ1dVRxYk5td1ZGYXVyUW9WV2NmMVRrc01kOGR6Umxnd1QwSW5Tb0N5MEN3RTRjTXZqaktfaDlIcE0zd3VrVkFBMzdsdUh1d2hUdnM1cWJiMm1TMV84VQ?oc=5"
-    },
-    {
-      "source": "rdnewsnow.com",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Podcast: Alberta Minister of Tourism and Sport, Andrew Boitchenko - rdnewsnow.com Podcast: Alberta Minister of Tourism and Sport, Andrew Boitchenko&nbsp;&nbsp;rdnewsnow.com",
-      "date": "2026-09-25T07:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Snow Conditions",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0dFUDRid09LRXU5Ym1SbDU1LWxpR0cwUWVCNVBJcWtHMmxtRVFsOTVSWGJ2eWg3N0VvbkNWbTdZVXdoUUU0T09JVDFGT2JkQllCdDBoQjQxODRTNm9JTWRxaHFlWFFra2tpd2Q1VXNoUHVGTXJPazZiTUVhRkthc0EzZFRWSjBTempjQXYzMXRuOUttQzl3WVFRMHlzQQ?oc=5"
-    },
-    {
-      "source": "CochraneNow",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Chiniki First Nation secures $1.5M recreation grant - CochraneNow Chiniki First Nation secures $1.5M recreation grant&nbsp;&nbsp;CochraneNow",
-      "date": "2026-09-25T07:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSXV5M1IyQllUb1ZldFpjYjhTNjdHTDNYcTlnZ2NyMjhMcFB6VGR5SFpEb212Mjdid2VQbUZOemFNOGdmUWZmSXhpbXU2c2lQU3BhRXdwdFNGOElmdllWLXZtcmctZUFNWDRmUHRBUXV6cm1PZGZHQUVvZHVMS19Za1RPdmdUcFdOVGc?oc=5"
-    },
-    {
-      "source": "CTV News",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Alberta government backs new Stony Plain curling rink project - CTV News Alberta government backs new Stony Plain curling rink project&nbsp;&nbsp;CTV News",
-      "date": "2026-09-25T07:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Tourism Strategy & Policy",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeV9ZUDJzWVRFam1JQkZMYkdLcWhWYUhkeTFHSzAyQm5QWmRTQXMyUUl1N3VkR3ZrZFlRX1ZibHRlQjBSeTRNbFZkcXd2WUlXRjRFVnRnNmlKX1c2Tk9qQTVoSFI3MGZWLVp6WWtCenVUY0xsOV90VWJhNThBZW5QVy11U0Vxa01vN1NzRGxtaG9hQnpFQmtObDhfOGU2aC02MTRKdg?oc=5"
-    },
-    {
-      "source": "SAM Magazine",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "March Snow People - SAM Magazine March Snow People&nbsp;&nbsp;SAM Magazine",
-      "date": "2026-09-25T00:24:19+00:00",
-      "engagement": "Article",
-      "theme": "Snow Conditions",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95a09HUVp6VW0wTUEwV01aMm55UkdyanpwSWhIb1NFaDZCLXpRYVNJbE1lemt5MXJOTThmWV9pYzE3OEc0S055ZzRncHFUVDJZbWNyeA?oc=5"
-    },
-    {
-      "source": "Rocky Mountain Outlook",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Canmore, MD of Bighorn expect role in gondola despite planning exemption - Rocky Mountain Outlook Canmore, MD of Bighorn expect role in gondola despite planning exemption&nbsp;&nbsp;Rocky Mountain Outlook",
-      "date": "2026-09-24T07:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Summer Activities",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWkNGSHdfLWdvX0xSVnI4TVFCcENPZUtRR2E3YXUtOFV5WnIyRGhEVGlhTFpLT3hma3NCSFM0WHpCZ2FwaF91QWhPOUF2R3E2ck12enVsY2dGVXBCTVJQZ0xUMXlLLXMzZUVhd3ZRSjM0SnZJMU5ROE4zR2tLbTVTQ3FfeHJJV0JFRTV4TFU2eG1XY21hQnQ2SVBGTmtYTzduUU9GM0JWTllzNVJJaHozVi1weXE?oc=5"
-    },
-    {
-      "source": "Skift",
-      "resort": "fortress",
-      "sentiment": "positive",
-      "text": "Canada\u2019s Alberta Is Courting Gulf Investment \u2014 Not Just Gulf Tourists - Skift Canada\u2019s Alberta Is Courting Gulf Investment \u2014 Not Just Gulf Tourists&nbsp;&nbsp;Skift",
-      "date": "2026-09-24T07:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZE1sdzNOdUlkVzhGcVBlVDFDNnF4OF9rRDhjeTM1c05kWVBOMzBLWkdyTDZOaG9IandFSWlxeFhSNkVtR01qQTNqX0FVZ0pOTlU3S3NLNGs0YnB1N1QtdWlWVzFyY3pGTS1lUGtlRWZpcW85bTloMTNiOGhaa01vMGhkLURvNHRkS1VneVdOVXNaS0VRVDM4RFR0Qk4?oc=5"
-    },
-    {
-      "source": "Big West Country 92.9 FM",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Alberta government investing over $2M into Drayton Valley and Warburg sport facilities - Big West Country 92.9 FM Alberta government investing over $2M into Drayton Valley and Warburg sport facilities&nbsp;&nbsp;Big West Country 92.9 FM",
-      "date": "2026-09-24T07:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Tourism Strategy & Policy",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcWRXYTZhci0zVG9vVmRBX3lFSW1keHJMRkJBRkYySzktWklYQmJxR0t4QjhoLURkaTBaM3JmVVp4bzh2aDFURms0SUx1T0lzWnkxZ09hQXpGd1g1andBMUphLTBIaDF0VndLVko2Vl9haXBuVDUwUXo3bFVNSUlTMWFZUXVURkQzUDFsbDFjdjJSdnZLYVZ1MmV1c3Rwd2VrN1NVQV9lRnVRbDdmOUhGRHZmc0ViemVBM1VjaC1FS3Y0UG5RZHc?oc=5"
-    },
-    {
-      "source": "rdnewsnow.com",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Alberta government investing $14M into sport and recreation facilities - rdnewsnow.com Alberta government investing $14M into sport and recreation facilities&nbsp;&nbsp;rdnewsnow.com",
-      "date": "2026-09-24T07:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Snow Conditions",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTHUwWC03ZlFmRjNIYy1HODIyNWdLYjBib3R2Y1lONml2TDAyRGhtT1BwWVE4Sy1TendsUm13OXpHQlNmUEtGRVJnVFlfU1QxV3FyM0E0M3dFaWo5TVdueGlCTDJscUxGdk85aS1BSkZteEUwNEFOWDB5MHhPX2ktVnh5TEJfWnE0QnBWYUFOU2RJaWpKcnhLRWNIYW40MXBnNVRUczRR?oc=5"
-    },
-    {
-      "source": "CBC",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Canmore gondola project clears first hurdle - CBC Canmore gondola project clears first hurdle&nbsp;&nbsp;CBC",
-      "date": "2026-09-21T07:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Summer Activities",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSldOZGEwckdOaUhWZU5SNDlKbnFGRjN1Y3BQOHk2dnQydC1HVjZ1ZUZMck9MU1M5aURZZk1EVm4xUEhjS0t0XzhIaGM1bHJBbXc2anVZUDNVQWZTVVFyMW1BRUo0ZVIwU3pLTC1zN0g3ZnFrNFN5NDNrSnVfOEt4dGRfRGM2eWc1c2xUd3B5YjhWRHZiNHZPSzN6QnJiUQ?oc=5"
-    },
-    {
-      "source": "Rocky Mountain Outlook",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Alberta makes way for Canmore Silvertip gondola review with Lady Macdonald All-Season Resort Area - Rocky Mountain Outlook Alberta makes way for Canmore Silvertip gondola review with Lady Macdonald All-Season Resort Area&nbsp;&nbsp;Rocky Mountain Outlook",
-      "date": "2026-09-17T07:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Summer Activities",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObjdKdkhoUTRLaDhPaEFJS0FqcmNkd1gzWWVUZU93aUtlbkJNOXlYcW1wZmo4TUpDOVE0R0pHYW9mNWtKVnN2bHBrSnpCbHdlY0N3UDU4NFppUzF3WDRtdTFHTTkxMkRzVmlXM2pUdVM3Z1VfVWhtbUEyU1BnMmg5YmhLSGlLakpVVExOeWhkUXdpdHR5QjBNdldDdk9OTU84SFBFcDBZQnh1WGR1RFlmSTZucElKQmZodjR0SjMzMVVKZ1dvUkE1d0VSZlg?oc=5"
-    },
-    {
-      "source": "CochraneNow",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Lady MacDonald designation opens path for Silvertip Gondola review - CochraneNow Lady MacDonald designation opens path for Silvertip Gondola review&nbsp;&nbsp;CochraneNow",
-      "date": "2026-09-17T07:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Summer Activities",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXZjQzVGQk9BZHlKV05WeGk0bEVqU25fa0pTd0lLSW44UENQTG1COEZsMEE3UHJTT3FEdHJNb2FTVHpwTnN5WmtKQ054ZTF1UE9nZU5CaVlERVVra000dnJXSmltY0twd3BsZnpMMFVJdkhRaDhDT3lrZFpIUU9leTZlV29oZ2hWQTdzRkloTXRwOC1kZjVFRmp3VHFZQ1It?oc=5"
-    },
-    {
-      "source": "CBC",
-      "resort": "grandecache",
-      "sentiment": "neutral",
-      "text": "Grande Cache considered for Alberta\u2019s all-season resort designation - CBC Grande Cache considered for Alberta\u2019s all-season resort designation&nbsp;&nbsp;CBC",
-      "date": "2026-09-13T07:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZlBtcmpCQ2RsRDk0WjI4VGtHYXIxTVc0bWhNUEdUa3RLaW9XSHJFS2ZKdURoZXNjSmtwYjdDOVY1ZGM5alpFRDk0X3kwLUxZOF85SFhCRWY3bkVfWXozNUlhNDVVTDV5WkdnaWVaMkdYVGhQaTF5QXB3OVA3RDlYQ24xWjVOX0Y0UnRPZ3I1NklMUQ?oc=5"
-    },
-    {
-      "source": "SpaceRef",
-      "resort": "davidthompson",
-      "sentiment": "neutral",
-      "text": "Clearwater County Weather Today & Hourly Forecast - SpaceRef Clearwater County Weather Today & Hourly Forecast&nbsp;&nbsp;SpaceRef",
-      "date": "2026-09-11T10:27:11+00:00",
-      "engagement": "Article",
-      "theme": "Facilities & Lodging",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43VW1KMnlSOTFhOUZwX0habHJYN0p0TDZGdVM2eEh1QS1yeGJpVUZxNUxIeEtCSDhDcExpOU4wZXJjaVczTnZxZHoyeXhsVXY0OVZWdnVtVFRnT1pVLXRsWUlRWERLM3VUbGV3?oc=5"
-    },
-    {
-      "source": "Israel Hayom",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Satellite data reveals heavy construction at Iranian nuclear site - Israel Hayom Satellite data reveals heavy construction at Iranian nuclear site&nbsp;&nbsp;Israel Hayom",
-      "date": "2026-09-09T07:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPemdPN1IzUjljS2NNSjZqNzU1cnlOT1o0aDJKWmxxZUFKVXpZYnlqNnQyMGY2OXVsY2F1eWpRbnV3d2ltSVY3NUlrWmprLUZjejNMSnhyVjlsRHlqdFRjM3I1OERMS1gzTl9KN3VzekNDeXdvbVBabEJ1VEdsTTdHdW0xbmdEMFlYSmJEVEQ1TEY?oc=5"
-    },
-    {
-      "source": "To Do Canada",
-      "resort": "nakiska",
-      "sentiment": "neutral",
-      "text": "Top Things to Do on a Fall Season Getaway to Kananaskis Country - To Do Canada Top Things to Do on a Fall Season Getaway to Kananaskis Country&nbsp;&nbsp;To Do Canada",
-      "date": "2026-09-09T07:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeHEwRjB4elpycGR4VVBlTEZQaTByaGx4aVZqZEYtM1F5WmMtSk1rTWRlalhnenVPRU8xRUM3M3VqS3FkU2xaRVE4c0VpY3pTQi1mdWtkdGtHT2EwVkdkZXk5YzhmOFZIY0lOMXluX1g4Y0s3NjZnejhjY2lJODJXS3dEeFBwQ01ZdVE?oc=5"
-    },
-    {
-      "source": "Culture Alberta",
-      "resort": "nakiska",
-      "sentiment": "neutral",
-      "text": "Alberta\u2019s First Snow Falls Along Highway 40 in Kananaskis and at Sunshine Village in Banff - Culture Alberta Alberta\u2019s First Snow Falls Along Highway 40 in Kananaskis and at Sunshine Village in Banff&nbsp;&nbsp;Culture Alberta",
-      "date": "2026-08-30T07:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Snow Conditions",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONm1ZRXJjYUFIUmx3ZV82STgycjBKQTUzdG9aX0t4bU14OTdqWERyWllHTWFxVl80M0NNY2RscWhYUUoxV2dBS3Jxc19ESWtNWnJkZnJIR1JReWtPeG1pOWZoWWRqMjdFYUZsRTNYWDd3bkZyNzdWRV95NVMyQ0k3OTV5SndRRVoySzdPSmJGTmRhd2FTNlloVHhWME04Z0Z1eHlISWVCd3lmUFFUdGxRMVd4dzFZa2dRVzgwRWtPdnIwQ0hhdE8tSQ?oc=5"
-    },
-    {
-      "source": "Rocky Mountain Outlook",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Nenshi discusses referendum, rail and all-season resorts during Canmore visit - Rocky Mountain Outlook Nenshi discusses referendum, rail and all-season resorts during Canmore visit&nbsp;&nbsp;Rocky Mountain Outlook",
-      "date": "2026-08-28T07:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRFlBb3M1SHhTN2xrLXFIc0M0Nmw4VHZGSnE4SEI0NXZWQVlsZFhZY0lGa1lWVmZHV2ZiQkpvNDhvZEhOMnpGXzh3MXlia2tYejltV3RaQjFHbTlKUHQxbkhRMjFsYklEY0FZQnQ5X3ZIODFCcUdVT1Q0UEp3M0dPTTJIZmx2S3F2VTNaUkpSU0t6MUxfVnd4eVg5cnVrNmpvSHpGcGhyVUxjRWNTOVMtMFRNMmtTX0pjWGRv?oc=5"
-    },
-    {
-      "source": "CentralAlbertaOnline.com",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Yellow-level severe thunderstorm watch issued for parts of Central Alberta - CentralAlbertaOnline.com Yellow-level severe thunderstorm watch issued for parts of Central Alberta&nbsp;&nbsp;CentralAlbertaOnline.com",
-      "date": "2026-08-27T07:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Lift Wait Times",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYTY5b3RhZEpjcXRGYzhsTzg4eVZreGV2YVlpaEFmQkdyZ3NwNllBOFdJTHhWYlBLR3ViZzlOTDNrMWUxcE11Ul9ES0Q4VWU1QmhzOVppN2dsNFphX19VRTQ5bjhoMVF1WFVxc2JGYnhmV3pVMzRPR3VUSlgtVlN4MzJRTWtza1pRVDFFdTFHUVNWZnI5RlNpSVZZOTNCX2VoZWc4MzVEMVB1SHl5YWZiM3FoM1BYYTg?oc=5"
     }
   ]
 }

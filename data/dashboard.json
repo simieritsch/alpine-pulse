@@ -1,66 +1,66 @@
 {
-  "generated_at": "2026-12-04T21:26:14.579014",
-  "date": "2026-12-04",
+  "generated_at": "2026-12-08T02:53:29.593664",
+  "date": "2026-12-08",
   "summary": {
-    "total_mentions": 781,
-    "positive_pct": 10,
-    "neutral_pct": 85,
+    "total_mentions": 792,
+    "positive_pct": 9,
+    "neutral_pct": 86,
     "negative_pct": 5,
-    "negative_count": 43
+    "negative_count": 36
   },
   "resort_stats": {
     "fortress": {
       "name": "Fortress Mountain",
-      "total": 503,
+      "total": 517,
       "positive_pct": 12,
-      "neutral_pct": 81,
-      "negative_pct": 7
+      "neutral_pct": 83,
+      "negative_pct": 6
     },
     "castle": {
       "name": "Castle Mountain",
       "total": 41,
       "positive_pct": 12,
-      "neutral_pct": 83,
-      "negative_pct": 5
+      "neutral_pct": 85,
+      "negative_pct": 2
     },
     "nakiska": {
       "name": "Nakiska",
-      "total": 94,
-      "positive_pct": 6,
+      "total": 91,
+      "positive_pct": 5,
       "neutral_pct": 93,
       "negative_pct": 1
     },
     "grandecache": {
       "name": "Grande Cache",
-      "total": 62,
+      "total": 60,
       "positive_pct": 2,
       "neutral_pct": 97,
       "negative_pct": 2
     },
     "davidthompson": {
       "name": "David Thompson Region",
-      "total": 81,
-      "positive_pct": 2,
-      "neutral_pct": 93,
+      "total": 83,
+      "positive_pct": 4,
+      "neutral_pct": 92,
       "negative_pct": 5
     }
   },
   "themes": [
     {
       "name": "Trails & Recreation",
-      "mentions": 442,
+      "mentions": 445,
       "avg_score": 51,
       "sentiment": "neutral"
     },
     {
       "name": "Snow Conditions",
-      "mentions": 97,
+      "mentions": 94,
       "avg_score": 52,
       "sentiment": "neutral"
     },
     {
       "name": "Lift Wait Times",
-      "mentions": 47,
+      "mentions": 50,
       "avg_score": 50,
       "sentiment": "neutral"
     },
@@ -72,20 +72,20 @@
     },
     {
       "name": "Safety & Incidents",
-      "mentions": 32,
-      "avg_score": 49,
+      "mentions": 36,
+      "avg_score": 50,
       "sentiment": "neutral"
     },
     {
       "name": "Facilities & Lodging",
-      "mentions": 26,
-      "avg_score": 49,
+      "mentions": 27,
+      "avg_score": 50,
       "sentiment": "neutral"
     },
     {
       "name": "Tourism Strategy & Policy",
-      "mentions": 21,
-      "avg_score": 49,
+      "mentions": 23,
+      "avg_score": 50,
       "sentiment": "neutral"
     },
     {
@@ -102,26 +102,20 @@
     },
     {
       "name": "Access & Transportation",
-      "mentions": 12,
+      "mentions": 14,
       "avg_score": 47,
       "sentiment": "neutral"
     },
     {
       "name": "Pricing & Value",
-      "mentions": 9,
+      "mentions": 10,
       "avg_score": 46,
-      "sentiment": "neutral"
-    },
-    {
-      "name": "Family & Beginner Experience",
-      "mentions": 8,
-      "avg_score": 52,
       "sentiment": "neutral"
     },
     {
       "name": "Regulatory Approvals & Land Use",
       "mentions": 8,
-      "avg_score": 53,
+      "avg_score": 52,
       "sentiment": "neutral"
     },
     {
@@ -129,9 +123,29 @@
       "mentions": 7,
       "avg_score": 53,
       "sentiment": "neutral"
+    },
+    {
+      "name": "Family & Beginner Experience",
+      "mentions": 6,
+      "avg_score": 52,
+      "sentiment": "neutral"
     }
   ],
   "gov_alberta": [
+    {
+      "title": "Fortress Mountain gets key approval - CochraneNow Fortress Mountain gets key approval&nbsp;&nbsp;CochraneNow",
+      "detail": "Fortress Mountain gets key approval - CochraneNow Fortress Mountain gets key approval&nbsp;&nbsp;CochraneNow",
+      "theme": "Regulatory Approvals & Land Use",
+      "date": "2026-06-12T07:00:00+00:00",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Public consultations underway on future of Alberta\u2019s Fortress Mountain Resort - Global News Public consultations underwa",
+      "detail": "Public consultations underway on future of Alberta\u2019s Fortress Mountain Resort - Global News Public consultations underway on future of Alberta\u2019s Fortress Mountain Resort&nbsp;&nbsp;Global News",
+      "theme": "Events & Promotions",
+      "date": "2026-02-20T08:00:00+00:00",
+      "sentiment": "neutral"
+    },
     {
       "title": "Alberta government conditionally approves return of Fortress Mountain - CBC Alberta government conditionally approves re",
       "detail": "Alberta government conditionally approves return of Fortress Mountain - CBC Alberta government conditionally approves return of Fortress Mountain&nbsp;&nbsp;CBC",
@@ -154,31 +168,10 @@
       "sentiment": "neutral"
     },
     {
-      "title": "Fortress Mountain gets key approval - CochraneNow Fortress Mountain gets key approval&nbsp;&nbsp;CochraneNow",
-      "detail": "Fortress Mountain gets key approval - CochraneNow Fortress Mountain gets key approval&nbsp;&nbsp;CochraneNow",
-      "theme": "Regulatory Approvals & Land Use",
-      "date": "2026-06-12T07:00:00+00:00",
-      "sentiment": "neutral"
-    },
-    {
       "title": "Canadian Province Gives Preliminary Approval To Revive Ski Resort - Unofficial Networks Canadian Province Gives Prelimin",
       "detail": "Canadian Province Gives Preliminary Approval To Revive Ski Resort - Unofficial Networks Canadian Province Gives Preliminary Approval To Revive Ski Resort&nbsp;&nbsp;Unofficial Networks",
       "theme": "Regulatory Approvals & Land Use",
       "date": "2026-06-22T07:00:00+00:00",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Public consultations underway on future of Alberta\u2019s Fortress Mountain Resort - Global News Public consultations underwa",
-      "detail": "Public consultations underway on future of Alberta\u2019s Fortress Mountain Resort - Global News Public consultations underway on future of Alberta\u2019s Fortress Mountain Resort&nbsp;&nbsp;Global News",
-      "theme": "Events & Promotions",
-      "date": "2026-02-20T08:00:00+00:00",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Stoney Nakoda taking province to court over approval of Fortress water sales - CBC Stoney Nakoda taking province to cour",
-      "detail": "Stoney Nakoda taking province to court over approval of Fortress water sales - CBC Stoney Nakoda taking province to court over approval of Fortress water sales&nbsp;&nbsp;CBC",
-      "theme": "Regulatory Approvals & Land Use",
-      "date": "2020-08-28T07:00:00+00:00",
       "sentiment": "neutral"
     },
     {
@@ -189,52 +182,59 @@
       "sentiment": "neutral"
     },
     {
-      "title": "UCP minister warns Clearwater County about data centre - Red Deer Advocate UCP minister warns Clearwater County about da",
-      "detail": "UCP minister warns Clearwater County about data centre - Red Deer Advocate UCP minister warns Clearwater County about data centre&nbsp;&nbsp;Red Deer Advocate",
-      "theme": "Tourism Strategy & Policy",
-      "date": "2026-11-27T17:30:20+00:00",
+      "title": "Stoney Nakoda taking province to court over approval of Fortress water sales - CBC Stoney Nakoda taking province to cour",
+      "detail": "Stoney Nakoda taking province to court over approval of Fortress water sales - CBC Stoney Nakoda taking province to court over approval of Fortress water sales&nbsp;&nbsp;CBC",
+      "theme": "Regulatory Approvals & Land Use",
+      "date": "2020-08-28T07:00:00+00:00",
       "sentiment": "neutral"
     },
     {
-      "title": "Alberta government to provide assistance for Clearwater County tornado cleanup - rdnewsnow.com Alberta government to pro",
-      "detail": "Alberta government to provide assistance for Clearwater County tornado cleanup - rdnewsnow.com Alberta government to provide assistance for Clearwater County tornado cleanup&nbsp;&nbsp;rdnewsnow.com",
-      "theme": "Snow Conditions",
-      "date": "2026-07-28T07:00:00+00:00",
+      "title": "CST Coal Grande Cache Mine: Owner, Output and Permits - Farmonaut CST Coal Grande Cache Mine: Owner, Output and Permits&",
+      "detail": "CST Coal Grande Cache Mine: Owner, Output and Permits - Farmonaut CST Coal Grande Cache Mine: Owner, Output and Permits&nbsp;&nbsp;Farmonaut",
+      "theme": "Regulatory Approvals & Land Use",
+      "date": "2026-01-26T12:51:19+00:00",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Highway 11 \u2013 from Highway 22 to Township Road 390 - Government of Alberta Highway 11 \u2013 from Highway 22 to Township Road ",
+      "detail": "Highway 11 \u2013 from Highway 22 to Township Road 390 - Government of Alberta Highway 11 \u2013 from Highway 22 to Township Road 390&nbsp;&nbsp;Government of Alberta",
+      "theme": "Access & Transportation",
+      "date": "2023-08-16T04:32:08+00:00",
       "sentiment": "neutral"
     }
   ],
   "trends": {
     "labels": [
-      "Wed",
       "Thu",
       "Fri",
       "Tue",
       "Wed",
       "Thu",
-      "Fri"
+      "Fri",
+      "Tue"
     ],
     "positive": [
-      9,
       10,
       10,
       9,
       11,
       9,
-      10
+      10,
+      9
     ],
     "neutral": [
+      84,
+      86,
+      86,
+      84,
+      86,
       85,
-      84,
-      86,
-      86,
-      84,
-      86,
-      85
+      86
     ],
     "negative": [
       6,
-      6,
       4,
+      5,
       5,
       5,
       5,
@@ -243,52 +243,62 @@
   },
   "theme_trends": {
     "Trails & Recreation": [
-      246,
       303,
       289,
       325,
       289,
       410,
-      442
+      442,
+      445
     ],
     "Snow Conditions": [
-      56,
       67,
       73,
       84,
       80,
       80,
-      97
+      97,
+      94
     ],
     "Lift Wait Times": [
-      34,
       47,
       52,
       46,
       49,
       49,
-      47
+      47,
+      50
     ],
     "Summer Activities": [
-      31,
       42,
       29,
       39,
       39,
       42,
+      41,
       41
     ]
   },
   "feed": [
     {
-      "source": "Calgary Herald",
+      "source": "CBC",
       "resort": "fortress",
       "sentiment": "neutral",
-      "text": "Ski guide 2026-27: Shifting with the times - Calgary Herald Ski guide 2026-27: Shifting with the times&nbsp;&nbsp;Calgary Herald",
-      "date": "2026-12-04T13:26:06+00:00",
+      "text": "A year into Alberta limiting transgender athletes, there have been no eligibility challenges - CBC A year into Alberta limiting transgender athletes, there have been no eligibility challenges&nbsp;&nbsp;CBC",
+      "date": "2026-12-05T11:00:00+00:00",
       "engagement": "Article",
       "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaC1pTEpTaWV3XzNiTXM2MUhVV2JlOWw0RDYtN0dnb3pzNGdWVlBFWERqblV6b3JKU09kaVNMSFBzdzE3RGI2TGRQbzUwdXpOOGJHMnFsU2lwXzlBcTFtVF9QcmhtWmZ5RjFTVGpvN3QxSUlZYmx0X3lHajVDTTVKcUtxVXQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdGt4QnBLSFNPT3d2TFR1SkEzeU9tNmNGdDRRYldhbUo4eHBhOU1nZTJOOVZLTzVtSDZNQWdVMWFGTE5ZTDc1dldYbThEQV9kenkzdzJVS040UDVQZHJkTGcySHFWbTlhQ0F3Yng2cEZNLXdNc0xNaWo1U25WczNwVUdRR0EtSW9tWkVjVVAzT1c0MWM2?oc=5"
+    },
+    {
+      "source": "CTV News",
+      "resort": "castle",
+      "sentiment": "positive",
+      "text": "\u2018Great to see so many people coming out\u2019: Skiing season kicks off at Castle Mountain - CTV News \u2018Great to see so many people coming out\u2019: Skiing season kicks off at Castle Mountain&nbsp;&nbsp;CTV News",
+      "date": "2026-12-04T21:43:02+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGdXMDBxbHpJaVdlcnV6am41Z2NNeXFkTTFoVDA4TUEyb3VUNFZ3SGFxWnY5Q0VuUWJ3TlczZEJsNUxEUmNOemlfdVlTb1ZkMDdWR2c1ZEdSZndNWlZlT01hc1dfeTVZZ04wbEtYY1ljRGxOa21sNmkzdFhxWDNtVHZ5QnZ2MDFiTFNMcGxhSU9pNHpKbmFYclZKT056eFlKekllWGxOMkhjOUg3U2c2MWxsU1k4aVd4ZWM0c2NR?oc=5"
     },
     {
       "source": "Wisevoter",
@@ -331,16 +341,6 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMjVJQmtCM01vWVBBc1lmNEoxTU5sLTNvUUV6QXlkRzAybWtuS2VGazFnQUVlOHBxYTJDRkhnREhRVzhLdi1MU1VON2x5YmFycmxtb2doTUJxZmVoS0xIYWNRQ0x0YzBkaHAxd0FZdUJkQ0Q4bzNoMGdyZlpwbGFvcS1uQm8xaV9zX1d3ODBIY2VmbzZHdXNmcWNLam5pRmFFWFN4R2JVVldvVTlSRlE?oc=5"
     },
     {
-      "source": "SAM Magazine",
-      "resort": "nakiska",
-      "sentiment": "neutral",
-      "text": "Olympic Update\u2013 The Word Is Nakiska - SAM Magazine Olympic Update\u2013 The Word Is Nakiska&nbsp;&nbsp;SAM Magazine",
-      "date": "2026-12-02T07:26:47+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XUU1RY3p2U0gyZ240TVhxQ0tNaVVPRzlualJOQ1NiQzV3bENxcF94T3hWSnV4bG1SY0dKRXo2M05CalRwcGhtQkxnejVGYWgtcmNjOV9wMkFuaVVnWnZ0S2NnaWg3Q0d1ZWs0?oc=5"
-    },
-    {
       "source": "Daily Hive",
       "resort": "fortress",
       "sentiment": "positive",
@@ -349,36 +349,6 @@
       "engagement": "Article",
       "theme": "Trails & Recreation",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92VFB1U2FTQ21IeWE5MTQwTmlrZjJBejRrUmRiOEl0R3JfajVrZkFQQTFfOHA3SkdoUVVIUHhqVUdEbXpTX19KbmVWSGpHN0FZbmEyVkhZSWx6UXJtb1p6VFN2MnFsNGxHMnVqVUFNc1c?oc=5"
-    },
-    {
-      "source": "cwibc.co.id",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Snowfall Sweeps Alberta as Ski Resorts Face Opening Delays - cwibc.co.id Snowfall Sweeps Alberta as Ski Resorts Face Opening Delays&nbsp;&nbsp;cwibc.co.id",
-      "date": "2026-12-01T10:47:59+00:00",
-      "engagement": "Article",
-      "theme": "Snow Conditions",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94WUJ5UVdmR1JONTI5ZFB6S05oOU85SlpuWjFwV1ZJNm4wRE44SmhQVVJRLVd6WS14YUloOXlzaU53d2VkbW4tZThtRE5zVVE5RThLbi1VMHlMTl83SS1BcEQ0a1g3aTY1?oc=5"
-    },
-    {
-      "source": "The Lethbridge Herald",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Lethbridge to host 2028 Alberta Winter Games - The Lethbridge Herald Lethbridge to host 2028 Alberta Winter Games&nbsp;&nbsp;The Lethbridge Herald",
-      "date": "2026-11-30T16:33:23+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMnBPUFp3Vm9mVGhGZzUyNXBteERhYTEyTHpyWjdjTGZLVzQ5Z19zU0xrVTF0YmJZQU9oYXR4Y0VRMklrQmZRcFV5bHVyblFaYThReW1ETGdiaEczWXZlbWhNcG92aTVCR2hKWUhTelF4SHRoTmdUQTNoQXhpNDFSNU1IZXRaMTJPN2dWbG5pUUhES21ZVXFvVDhicHRsSGNMWTlQMkhraGNmdw?oc=5"
-    },
-    {
-      "source": "CTV News",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "UCP adopts policies limiting access to \u2018exclusively female\u2019 spaces, discontinue land acknowledgments - CTV News UCP adopts policies limiting access to \u2018exclusively female\u2019 spaces, discontinue land acknowledgments&nbsp;&nbsp;CTV News",
-      "date": "2026-11-29T21:22:00+00:00",
-      "engagement": "Article",
-      "theme": "Facilities & Lodging",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVlR5THRsRmFfbzVDM0ZnMzlmYkZRV29WbWY4NHRCWmZiSzZVZ3NSTEk2OU9CTE1JTHVYcThGSzRUaUtGdmNqSHZ0ZUdJQ3FvSFQ2MjF2N25EU3ExMV9qamJrcFVSNzlGSW83VzY1bXlhMEFWN2pLV2xtY3BEQ1pKeFRTSVVtMkR5cjZ0YzlFVFF4OUV1RFdQdkRsWjVVaEpRdEtfVUM5dnJhUllqd0E2MGxnZjZmUVh0OGprbjlLNmdGYmtUVkhscHhIMzN1Y3BmRHRN?oc=5"
     },
     {
       "source": "Curiocity",
@@ -391,16 +361,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tMDgtTF9FdjVkU2RmckdvLXRFYzZuZHhhZlBIMlgyYUIxX3BqZzFvNFBldVA5T0FMQW0tQXQtVzB3VjdYYUZjQmtaRWhxZFlqZ1U1RVZKbnZjemNHc0VGbU5fanNEUQ?oc=5"
     },
     {
-      "source": "curiocity.com",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "You can find mesmerizing ice bubbles at this massive lake in Alberta - curiocity.com You can find mesmerizing ice bubbles at this massive lake in Alberta&nbsp;&nbsp;curiocity.com",
-      "date": "2026-11-28T18:00:50+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrV3NWRmJMV2hoTkNIdzFIakpUdGtEMEo0SVZTYm4wblhNaGJocnlhTFZ6VmlxSERCQ01kVml6SE9LRDhkazBrb041SUZTcjlnUkgxR3pJUmFJS3hSQzdfMUJ1amVkc1NLdkFJ?oc=5"
-    },
-    {
       "source": "CHAT News Today",
       "resort": "fortress",
       "sentiment": "neutral",
@@ -409,26 +369,6 @@
       "engagement": "Article",
       "theme": "Trails & Recreation",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaEpTQkhCZmc5RGVKbFFFZVU2THBNcF9RZmFud25lLWQzc1JvZFJ3WjVpTkRkUkhyNVdmMUtUdklhMUg1MXAxQTBTa1ZTc1NXODFnZjdWSEhXWnZhZFNFRVJHVER4bjZ6dllycDlXSEppdWMtMzFaQnM3VkJkQXhzR2gwWW90UTZIMlJRcGoydlU4REdCNC1LSDdpdjhKMHVacDRLUDJkMTBZS3V3TFE?oc=5"
-    },
-    {
-      "source": "CBC",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "A seasonal highway closure may be holding back tourism in Alberta\u2019s Foothills - CBC A seasonal highway closure may be holding back tourism in Alberta\u2019s Foothills&nbsp;&nbsp;CBC",
-      "date": "2026-11-27T17:56:41+00:00",
-      "engagement": "Article",
-      "theme": "Access & Transportation",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JbmlNZnZSemhtcW5lVUNtNlR6QWgxTTFySFdXRnBTMWxST0lDa3EtX3MwMFdUbF9mS09oN2c3ZEp0MnBVbWo1N1hNQU4yMzJz?oc=5"
-    },
-    {
-      "source": "CBC",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Could a mountain highway unlock more tourism dollars for Alberta\u2019s Foothills? - CBC Could a mountain highway unlock more tourism dollars for Alberta\u2019s Foothills?&nbsp;&nbsp;CBC",
-      "date": "2026-11-27T17:33:39+00:00",
-      "engagement": "Article",
-      "theme": "Access & Transportation",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaGgxOHoxVXNmdEd2dmQ4ZmRMWXVocU52N2t0ZzBBdWRzV1Q3cDlLdFU4S1F0LXlwcWNvVFhYR2ZUb2pvd0dBR2RrRWF4S3hFTGtGNENQYzk3UDY3Zzk0WVlHUFRpUUQzWkFFRC1aOG9EX2NCUjk2OGhYZkNJQU9GN2I2RGZFQkxWb0hIUHl6RTNqS1BpTVVlLVBkS0UxOVVsMTBSbnBMckI?oc=5"
     },
     {
       "source": "Red Deer Advocate",
@@ -441,16 +381,6 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObkhHUkZNTmVDejJFYTRiOE96Q0E0aHRsUGYtNkdZZV9pLUVOR2xLMW5RMjdDNERhMXlCYnYzZlpYSHVqS04wZ29FM015OWdKamRDVnFnTk00SVRHYkluQ3dQTlpvaVhFM2FXbWpmbkdVX1pUQ3piZVNHMHdfM19wM0l4VVIzM1ZxZTZZU3kwMTBkZU1kNXlaOVlB?oc=5"
     },
     {
-      "source": "The Weather Network",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Canada, is El Ni\u00f1o coming for your ski season? - The Weather Network Canada, is El Ni\u00f1o coming for your ski season?&nbsp;&nbsp;The Weather Network",
-      "date": "2026-11-27T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbGZnQ2VMaXZNMmFOcXFmZDRWVnAwX2Y4RWF6bnFMZ1F6c1JjYTEyUHhOQ01na05VOXRBWkZ5WnpXUkpNSjJ0MjN0MWU2TEl4ZlNDcmhwTmhlLUpYMy12dDdQbmV3X1A3bmFFMFNXajVubm54VWlxTmprN2RlY09xYTJKZ0MwQ0xtSkloNnNEVzBQc1BZNWdLdV82VS1pRHVwVUhfMHZB?oc=5"
-    },
-    {
       "source": "Change.org",
       "resort": "fortress",
       "sentiment": "neutral",
@@ -459,6 +389,16 @@
       "engagement": "Article",
       "theme": "Lift Wait Times",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZFdPeGl5V0pTUlpkXzZncHJzLUc0b2JkQVk5ZDZoa0ZUeHdlckt1TUYxcjFYY1RnUHFYYjB1RG12VUVobFZLZjE1Y1N6b2Y4akl2NW1PVzZVREJNdnYzSmxabFBHSjlKNkkxTUJvdTVCX01UTlNsOU9YdWVQZThLVQ?oc=5"
+    },
+    {
+      "source": "CBC",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Could a mountain highway unlock more tourism dollars for Alberta\u2019s Foothills? - CBC Could a mountain highway unlock more tourism dollars for Alberta\u2019s Foothills?&nbsp;&nbsp;CBC",
+      "date": "2026-11-27T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Access & Transportation",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaGgxOHoxVXNmdEd2dmQ4ZmRMWXVocU52N2t0ZzBBdWRzV1Q3cDlLdFU4S1F0LXlwcWNvVFhYR2ZUb2pvd0dBR2RrRWF4S3hFTGtGNENQYzk3UDY3Zzk0WVlHUFRpUUQzWkFFRC1aOG9EX2NCUjk2OGhYZkNJQU9GN2I2RGZFQkxWb0hIUHl6RTNqS1BpTVVlLVBkS0UxOVVsMTBSbnBMckI?oc=5"
     },
     {
       "source": "SnowBrains",
@@ -581,14 +521,34 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVZTQzBMNHhNWXZBYWU4VnZQVU5aT3g1NFNfdC1hTXlSd2haQmNFblY4UURjd0pydllyVlNESUpqSFQyOWhWLW5FWlp0R0dRMGZFejdSc1h3V2Q0R0FBNl9BeTZDNU5oUkxlT2wxeVRRUTVGVkdFSV85SGRoOHRZZHNGZTZabDcxakVVZ2JBWXdXNHJOdEZpRW1VYnBESEE0OUE?oc=5"
     },
     {
-      "source": "Rocky Mountain Outlook",
-      "resort": "nakiska",
-      "sentiment": "positive",
-      "text": "A great mountain escape at Blacktail Bar in Kananaskis Country - Rocky Mountain Outlook A great mountain escape at Blacktail Bar in Kananaskis Country&nbsp;&nbsp;Rocky Mountain Outlook",
-      "date": "2026-11-20T18:00:00+00:00",
+      "source": "Unofficial Networks",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Wildlife Officers Respond To Grizzly Bear Roaming Slopes of Canadian Ski Resort - Unofficial Networks Wildlife Officers Respond To Grizzly Bear Roaming Slopes of Canadian Ski Resort&nbsp;&nbsp;Unofficial Networks",
+      "date": "2026-11-23T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Environmental Impact",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTjdlbjVvS3AxNVZKdG9jandMZmgzUlpfTUdvSU12ZzBkSFIwOHJBVE1qeUo0QmRmdXU2aXI3Wi1GMkVaU0FRUjJGVmpUeV9DOWtURXk0OEVjTlJYYkFWWWlfRmJiTWxtdmt2SzJrdG5nUENRd0NBbnlJVTI4bVdCa0FubVdXRmNiTmhpQUZIcUIyWlB1clVfQmUtUVdIVWd2QXNlbTIxQXZTMTZoVzR6RE5QaDIteWtPX3hZU3ZiOA?oc=5"
+    },
+    {
+      "source": "Daily Hive",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Just moved to Alberta? Here are 13 things you need to do this winter - Daily Hive Just moved to Alberta? Here are 13 things you need to do this winter&nbsp;&nbsp;Daily Hive",
+      "date": "2026-11-22T08:00:00+00:00",
       "engagement": "Article",
       "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQkpqR1B3T2hlQ2pnbWZSRlQ5MmNKdjdvU1E1MHJ1TEs5T2YwN29Va3lEelQzTzJ3TkJhaGhPTmp3aUhsN29aVVdhQTQyRFhiMWl2RE02Rlp1djVLaVg2YmNCd2w3WVdnVEFYSkhhWVdncFVhRXpSUHFGSDRGWFdtUmF0Qnd0VzBoUWdUc0xJQm92M0hUbG4tYjcta3ZKNjhuVHlpNGUzUzdEb203RVh4WnFHVlNseFdVeUQ4?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uSmFyY214Z3NoSnpSNkFKRkFJQWRleXhlNDhWT2VfZ2R3a2JUWE5SMFRkNXlwbm5odV9RMVBtejVfVlhLSlgtRE5jVWlrTXRTNnJEM1ZhZlZPazlNRjRVdHdvU2NGMF9ickZrMHdfMjY?oc=5"
+    },
+    {
+      "source": "Edmonton Journal",
+      "resort": "grandecache",
+      "sentiment": "neutral",
+      "text": "Grande Cache man flees police, rolls truck, faces string of charges - Edmonton Journal Grande Cache man flees police, rolls truck, faces string of charges&nbsp;&nbsp;Edmonton Journal",
+      "date": "2026-11-19T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNajVnd2tDc0pEZ2ZFbXFmTVl1UlkxdFFhYnlWUmJpR2E5MzkxMXNmQ2JRMDkwSEtnVGMtZm5NVmJtQlZ5UHhWdERIVEVGRnhqRmplX1FpU3hxRHNDeVRqcThrTWxrVDN2dDVRd3RsMmlFOGZyNURFbGRGLUhGTkYzZ2tJSGc5TE1kMGN5ZDU3dllnV3NyREdyck0tT2tTVXRBX043RkhocDVuNlhEbFE?oc=5"
     },
     {
       "source": "Red Deer Advocate",
@@ -641,6 +601,16 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV240MkFNOWVoRzNrTDlUY3RKWHdyYU5ma0xuam4wa01hLUxuMjFPWXRZQkJPTVdNUVJrTVJmc2ZkdVdudDNORzZfOGZkYVNXNEZvX041V0pvVVloQUhSREszQVljc3N6NC1OLVhsZHQ0WEI4d2p3anl6ZnEwS1JmN0xsZkJkUQ?oc=5"
     },
     {
+      "source": "Calgary Herald",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Fortress Mountain \u2018stoked\u2019 about potential revival due to new all-season resort legislation - Calgary Herald Fortress Mountain \u2018stoked\u2019 about potential revival due to new all-season resort legislation&nbsp;&nbsp;Calgary Herald",
+      "date": "2026-11-09T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQmNoeUVkOHFwUWlkSmYtNElsVklmRE9ULUpUVnE2TEh2anEwSjBmX01qVlBJa0tNYlV2bXhzNDdwcWFEVkdjTFZqMkpYUGw3cWpEZW1hMTM2Qk9reVF5MkRmbXpKNTBUTjNfZjB6LUxFNmp3Tmp3RzltT2NGT1N4czZ1X3VnNXFSZWNMLWlNY01MMW5IVnFDMnZnczJiTmFHUmwzWkptZ1FPVUhUVV9LajZOcHZwR0lRWWF2aFpn?oc=5"
+    },
+    {
       "source": "SnowBrains",
       "resort": "fortress",
       "sentiment": "neutral",
@@ -651,14 +621,24 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92anNqeXY5RjQtSy1QSF9kUXlGQmRkQjhQX0R3OFVlMnlzTHU1LWdPcWR3UGpxZHVHLTBtcFpxZVZuOUZQQ0ZKSjA1YnoxdTBVQmlRYkZWdWR5RGhXaEZVYTlmazA2dGxDRzhj?oc=5"
     },
     {
-      "source": "Calgary Herald",
-      "resort": "fortress",
+      "source": "Edmonton Journal",
+      "resort": "davidthompson",
       "sentiment": "negative",
-      "text": "Alberta set to continue daylight saving time through winter: How we got here, and what's in store for us - Calgary Herald Alberta set to continue daylight saving time through winter: How we got here, and what's in store for us&nbsp;&nbsp;Calgary Herald",
+      "text": "Weekend tornado rips through Rocky Mountain House and Clearwater County - Edmonton Journal Weekend tornado rips through Rocky Mountain House and Clearwater County&nbsp;&nbsp;Edmonton Journal",
       "date": "2026-11-09T08:00:00+00:00",
       "engagement": "Article",
       "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZHpMNFY1Nk5aTzJwdTgybkRYakpaRmlpTXoteTBrQVRqMkNKVGI5SDBSaFVmZEotWlAwWk80QnVoNXJBWDVYbnd5ZkxGbTJmLWZkVEZiYW8wU3ZwcWQxZXRfcTB2Y2diZ2JzTmZNS3dSQlY4NnBwZjJjRm5YUjItRjN4b0lpTzlkTS1hUQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNlFRLXIzTm1CODEybnhOakJjU0tQWF9vMVhTenEzSjRfNU04bmo0V2p3U3JFRmF4VjBtelBHZ2x4aUlfUWZIMU1pVU5yclNVMTVpZllpOFN5M1YwanFfdXhONUlYOUZkTFVSX3NrSE1FTW1KYkpfcXU5OVhhbVB6NXZkU2JQalE?oc=5"
+    },
+    {
+      "source": "Calgary Herald",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Three Alberta ghost towns you really should visit - Calgary Herald Three Alberta ghost towns you really should visit&nbsp;&nbsp;Calgary Herald",
+      "date": "2026-11-09T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTXpMYzUydF93VE90RmpzemVGMFFNUG1tVmtRd20wN1VuOHdZS0pXMkN6dm5qbzA5bTRLRlpwRWVISjZVWl9ZaDB0dEprdnJLcGpqUHhjemJzWER5OVFUVUQ0XzBmcVlGWW4wMERGVE1lWGJpeXNuY0NNeWNzTlkySHJwbWFvV05nSmtJdW1xOA?oc=5"
     },
     {
       "source": "Calgary Herald",
@@ -682,26 +662,6 @@
     },
     {
       "source": "Calgary Herald",
-      "resort": "nakiska",
-      "sentiment": "neutral",
-      "text": "Nakiska Ski Resort plans its earliest opening weekend ever - Calgary Herald Nakiska Ski Resort plans its earliest opening weekend ever&nbsp;&nbsp;Calgary Herald",
-      "date": "2026-11-08T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWDJjTXR6d3VLRWd4SmtUejc5b0pneHBWTV9IbVhHTWZZNmVvak5WeGttWjBkWlg5UnRLbzMyZDNKUkhtMGtDbnEtbmlhbVBvQ2ZnblZxNlk1NmJCZVk3MVNYT0hURkFJZWJoT3Riak1oS2Q5b0VpVHVDM0F2SzNxMzBCSDB0eHFoSEM3U0hZZzB5RHJ3?oc=5"
-    },
-    {
-      "source": "Calgary Herald",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "From more moguls to outdoor movies: What\u2019s new at Alberta and B.C. ski resorts - Calgary Herald From more moguls to outdoor movies: What\u2019s new at Alberta and B.C. ski resorts&nbsp;&nbsp;Calgary Herald",
-      "date": "2026-11-08T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQlNhNUJqSDN5bWczZUJRU2l5YnlfNjh2cWRmWTJnbUJCVVZnTXdORjhhM0VUTHBON0FpZEFPZWZjbzZtT1ZvMWVVazNQUy02eEY5cVlTajlwSENGc1AyMHlBSnJNSDcwVlRNRlZzSkVzNk00NWdJQ1ZEZ18xemJNem5OdXk1b3VpQzMxdjlVaXVoWlFzOVBLQl9LYllWcGtZeUpjbFR6WnRYTW5UNkE?oc=5"
-    },
-    {
-      "source": "Calgary Herald",
       "resort": "fortress",
       "sentiment": "neutral",
       "text": "Low Canadian dollar stokes high hopes for winter tourism after bustling summer in mountain parks - Calgary Herald Low Canadian dollar stokes high hopes for winter tourism after bustling summer in mountain parks&nbsp;&nbsp;Calgary Herald",
@@ -719,16 +679,6 @@
       "engagement": "Article",
       "theme": "Trails & Recreation",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT3pJZHZMQ2xPU3RmcS1vZXBZTW1ESHlicVhwcnk1Y1NJblMyVkVYMldWU3FDZlZhSk9keGpmU215Vzc3ajBESmxsTk5ZMV9mTE1pMmJRNDNBTFhYdktDNHRqcnlJbGhaNUFKQ1pBdE96SGNEc3VObXBtMUM1VWpuaUlPZlBzci1wUEhYZ3EyV254MVdKSllKbDU1SjZJZy1sZGUxbENVWWZUNUN1ZVc1MEs0bTVteTA?oc=5"
-    },
-    {
-      "source": "Calgary Herald",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Back in the saddle: Iconic ranch re-opens in new location, forced to return to its humble roots - Calgary Herald Back in the saddle: Iconic ranch re-opens in new location, forced to return to its humble roots&nbsp;&nbsp;Calgary Herald",
-      "date": "2026-11-08T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZXU4Y256bkdob2lXVlkwQU01dDhtcGVCN2RvWnpkSHBkNURrLVZmOVpPVXVBNHRvY2V3UlJEbGFRbDhTNjRvNGNnaDBNNFh1d192c2drYURwUVVhbmVzakdOamFUZk8wZHRDSm56UWpjQkJqeE5obTRpdmpPQ2oyZXc2WERTUWdWRTdyZVZIbmhLUnRTT1hBSnNydncwRm5aUVd0MFBmRUtLd1MxekpYOFVJcjhUYWNlbFp2QjFobm1pTnc?oc=5"
     },
     {
       "source": "Calgary Herald",
@@ -779,6 +729,56 @@
       "engagement": "Article",
       "theme": "Trails & Recreation",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdTFLMkdtMjRncThMN041V2hqUDREcE1WTnN1RHFoLXM1M0FUdm03VmNMUzBUTlRuR3V0MTVJUnBaNTU0bk5va3FKSWNXOU5BY2NKaGwwY3haMXBtNUM3b0FCUTFkY2JtaGpBXzFsMTFCQ0ZnLUlEMDVjVEhiOXhjdENhTkM2T0cxSDlDc2o5bEpUanQwREhRUV80SGZUdklmZHlMMERkQzlwSU1COWgtQm56SEYtRlIwSG0tazZtV1NYakk?oc=5"
+    },
+    {
+      "source": "SnowBrains",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Historic Alberta Ski Resort Silver Summit for Sale - SnowBrains Historic Alberta Ski Resort Silver Summit for Sale&nbsp;&nbsp;SnowBrains",
+      "date": "2026-10-30T07:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Snow Conditions",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxQV9lSjBmbDM2Vjk2Q2VoODNPbzYwaF93bk1Uejh3WU16MGRKMTRsZVd6UVFTZ3JBb050QXhXS3BUV0JvSnZOQUxzMVBHQUFmVzdxSk83ZDV2RFMzd2VnNTR0bDgtMWhqUFdBYnZlM0tXT0Z5ZlVTTWpwQjhTaWM?oc=5"
+    },
+    {
+      "source": "Rocky Mountain Outlook",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Bow Valley ski resorts delay lift openings; 2026 opening dates in Alberta, British Columbia - Rocky Mountain Outlook Bow Valley ski resorts delay lift openings; 2026 opening dates in Alberta, British Columbia&nbsp;&nbsp;Rocky Mountain Outlook",
+      "date": "2026-10-29T07:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Lift Wait Times",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMGNRb01xSDdNZjFVX1gxUDJXRjVIOXFUWWl0NjdRZWFKR3VwR3BTcGtUdDhTMHdoeVhSaGhIQnZhSWw4U1BNY3FhZzY3enZ6Z2I2d1Zqd0hFak5YbjM4d2lKczl5cmk3UjRUUzE1dWEteXdQNEN0emgzX241RS1wZjQ0dEdSNVkzdnRKdVo4Qm9xcklULVJyLUdxQ2E2RWM4SDlTMm0wZ2diWmtaRnp0X20ySURMdWdhTV9IeWZhX3lsQ1I1WjB2M3dtQzZ1TW5xYm1v?oc=5"
+    },
+    {
+      "source": "Singletracks Mountain Bike News",
+      "resort": "nakiska",
+      "sentiment": "neutral",
+      "text": "Nakiska Ski Area aims to be Alberta\u2019s newest destination for mountain biking - Singletracks Mountain Bike News Nakiska Ski Area aims to be Alberta\u2019s newest destination for mountain biking&nbsp;&nbsp;Singletracks Mountain Bike News",
+      "date": "2026-10-27T07:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Summer Activities",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeWJMMGI2U2hHby1zQVNLUU5RWlhzTXVwV2dGUUk4SThpbXM2Vll1dFMzZDJkWGtVNUw1YzNnOE12UHQ3cUFORWdxNFkwaVNCMnM4LU9fYUJTdHhCb0IyTGpqSjNOSUhJd3otdlVvZm43WjRSb2JtZ2VFWThGcVFqZ0JDWHpkVUpVNnB5NWhEanFvZHc5X3VNaE9QVHBjZFBJZXN5ZUhTdGIzb2dCbDJXYjRrd01TdHc?oc=5"
+    },
+    {
+      "source": "curiocity.com",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Here's when Alberta ski resorts are expected to open for the 2026-27 season - curiocity.com Here's when Alberta ski resorts are expected to open for the 2026-27 season&nbsp;&nbsp;curiocity.com",
+      "date": "2026-10-23T07:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40VjFXZmZfZ2VzcUt6clFWUmRad3VtOW5JODB3cXU3VFUxV1BKek1XMW1KQTlRQXZRaE56QzVDWE0zTy02LWJucFhuVDNuRWtMTFJ6ZFU4NjgxUWszMzlaeTdLZGE4Q0NCNVRTVFpfZ1JmYlk?oc=5"
+    },
+    {
+      "source": "CBC",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Switch to permanent daylight time means later starts at Bow Valley ski hills - CBC Switch to permanent daylight time means later starts at Bow Valley ski hills&nbsp;&nbsp;CBC",
+      "date": "2026-10-22T07:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYl9lU0FMdDd5RE81OTc3TmJaQ2J6Y0ZXOGlNYno0Y0J6Z0htUEVRMzJITHVDS1NNLWxlNVRPUDVGT0h0NUp1SkFkT3dtVHBaNUJJbnY4UDJvQlNBWlhBd3FsS2JLZVBzc0Z5ZXdGV3I2R001aXlxbkhCNWVmWnpVTFd2Rzhqdw?oc=5"
     }
   ]
 }

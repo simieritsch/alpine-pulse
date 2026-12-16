@@ -654,25 +654,25 @@
     },
     {
       "date": "2026-12-16",
-      "total": 763,
+      "total": 769,
       "positive_pct": 10,
-      "neutral_pct": 86,
-      "negative_pct": 4,
+      "neutral_pct": 85,
+      "negative_pct": 5,
       "themes": {
-        "Snow Conditions": 92,
-        "Pricing & Value": 6,
-        "Summer Activities": 38,
-        "Staff & Service": 5,
-        "Lift Wait Times": 54,
+        "Snow Conditions": 91,
+        "Pricing & Value": 5,
+        "Summer Activities": 40,
+        "Staff & Service": 6,
+        "Lift Wait Times": 57,
         "Trails & Recreation": 439,
         "Facilities & Lodging": 24,
         "Access & Transportation": 15,
-        "Environmental Impact": 16,
-        "Safety & Incidents": 28,
-        "Events & Promotions": 12,
+        "Environmental Impact": 17,
+        "Safety & Incidents": 27,
+        "Events & Promotions": 13,
         "Family & Beginner Experience": 6,
         "Regulatory Approvals & Land Use": 7,
-        "Tourism Strategy & Policy": 21
+        "Tourism Strategy & Policy": 22
       }
     }
   ]

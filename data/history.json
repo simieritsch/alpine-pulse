@@ -1,28 +1,6 @@
 {
   "daily": [
     {
-      "date": "2026-11-04",
-      "total": 353,
-      "positive_pct": 10,
-      "neutral_pct": 87,
-      "negative_pct": 3,
-      "themes": {
-        "Snow Conditions": 48,
-        "Pricing & Value": 3,
-        "Summer Activities": 21,
-        "Staff & Service": 2,
-        "Lift Wait Times": 33,
-        "Trails & Recreation": 175,
-        "Facilities & Lodging": 12,
-        "Access & Transportation": 6,
-        "Environmental Impact": 4,
-        "Safety & Incidents": 21,
-        "Events & Promotions": 5,
-        "Regulatory Approvals & Land Use": 4,
-        "Tourism Strategy & Policy": 19
-      }
-    },
-    {
       "date": "2026-11-05",
       "total": 351,
       "positive_pct": 9,
@@ -672,6 +650,29 @@
         "Safety & Incidents": 32,
         "Events & Promotions": 11,
         "Family & Beginner Experience": 7,
+        "Regulatory Approvals & Land Use": 7,
+        "Tourism Strategy & Policy": 20
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "total": 788,
+      "positive_pct": 9,
+      "neutral_pct": 86,
+      "negative_pct": 5,
+      "themes": {
+        "Snow Conditions": 86,
+        "Pricing & Value": 8,
+        "Summer Activities": 41,
+        "Staff & Service": 5,
+        "Lift Wait Times": 53,
+        "Trails & Recreation": 458,
+        "Facilities & Lodging": 25,
+        "Access & Transportation": 16,
+        "Environmental Impact": 21,
+        "Safety & Incidents": 31,
+        "Events & Promotions": 11,
+        "Family & Beginner Experience": 6,
         "Regulatory Approvals & Land Use": 7,
         "Tourism Strategy & Policy": 20
       }

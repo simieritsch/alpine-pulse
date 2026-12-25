@@ -1,45 +1,45 @@
 {
-  "generated_at": "2026-12-24T19:28:14.484839",
-  "date": "2026-12-24",
+  "generated_at": "2026-12-25T19:15:34.175231",
+  "date": "2026-12-25",
   "summary": {
-    "total_mentions": 795,
+    "total_mentions": 791,
     "positive_pct": 9,
-    "neutral_pct": 87,
-    "negative_pct": 4,
-    "negative_count": 34
+    "neutral_pct": 86,
+    "negative_pct": 5,
+    "negative_count": 37
   },
   "resort_stats": {
     "fortress": {
       "name": "Fortress Mountain",
-      "total": 510,
-      "positive_pct": 10,
-      "neutral_pct": 85,
-      "negative_pct": 5
+      "total": 504,
+      "positive_pct": 11,
+      "neutral_pct": 84,
+      "negative_pct": 6
     },
     "castle": {
       "name": "Castle Mountain",
-      "total": 46,
+      "total": 47,
       "positive_pct": 13,
       "neutral_pct": 87,
       "negative_pct": 0
     },
     "nakiska": {
       "name": "Nakiska",
-      "total": 94,
-      "positive_pct": 6,
-      "neutral_pct": 90,
+      "total": 92,
+      "positive_pct": 8,
+      "neutral_pct": 89,
       "negative_pct": 3
     },
     "grandecache": {
       "name": "Grande Cache",
-      "total": 64,
+      "total": 65,
       "positive_pct": 2,
       "neutral_pct": 97,
       "negative_pct": 2
     },
     "davidthompson": {
       "name": "David Thompson Region",
-      "total": 81,
+      "total": 83,
       "positive_pct": 4,
       "neutral_pct": 93,
       "negative_pct": 4
@@ -48,13 +48,13 @@
   "themes": [
     {
       "name": "Trails & Recreation",
-      "mentions": 462,
+      "mentions": 467,
       "avg_score": 51,
       "sentiment": "neutral"
     },
     {
       "name": "Snow Conditions",
-      "mentions": 85,
+      "mentions": 90,
       "avg_score": 52,
       "sentiment": "neutral"
     },
@@ -66,44 +66,44 @@
     },
     {
       "name": "Summer Activities",
-      "mentions": 41,
-      "avg_score": 50,
-      "sentiment": "neutral"
-    },
-    {
-      "name": "Facilities & Lodging",
-      "mentions": 32,
+      "mentions": 38,
       "avg_score": 50,
       "sentiment": "neutral"
     },
     {
       "name": "Safety & Incidents",
-      "mentions": 27,
-      "avg_score": 49,
+      "mentions": 28,
+      "avg_score": 48,
+      "sentiment": "neutral"
+    },
+    {
+      "name": "Facilities & Lodging",
+      "mentions": 24,
+      "avg_score": 50,
       "sentiment": "neutral"
     },
     {
       "name": "Tourism Strategy & Policy",
-      "mentions": 24,
+      "mentions": 22,
       "avg_score": 49,
       "sentiment": "neutral"
     },
     {
       "name": "Environmental Impact",
-      "mentions": 19,
+      "mentions": 20,
       "avg_score": 50,
       "sentiment": "neutral"
     },
     {
       "name": "Access & Transportation",
-      "mentions": 15,
-      "avg_score": 48,
+      "mentions": 13,
+      "avg_score": 47,
       "sentiment": "neutral"
     },
     {
       "name": "Events & Promotions",
-      "mentions": 11,
-      "avg_score": 47,
+      "mentions": 10,
+      "avg_score": 48,
       "sentiment": "neutral"
     },
     {
@@ -211,19 +211,19 @@
   ],
   "trends": {
     "labels": [
-      "Wed",
       "Thu",
       "Fri",
       "Mon",
       "Tue",
       "Wed",
-      "Thu"
+      "Thu",
+      "Fri"
     ],
     "positive": [
       10,
       10,
       10,
-      10,
+      9,
       9,
       9,
       9
@@ -231,61 +231,71 @@
     "neutral": [
       85,
       85,
-      85,
       86,
       86,
       87,
-      87
+      87,
+      86
     ],
     "negative": [
       5,
       5,
-      5,
       4,
       5,
       4,
-      4
+      4,
+      5
     ]
   },
   "theme_trends": {
     "Trails & Recreation": [
-      439,
       407,
       290,
       451,
       458,
       447,
-      462
+      462,
+      467
     ],
     "Snow Conditions": [
-      91,
       76,
       39,
       87,
       86,
       80,
-      85
+      85,
+      90
     ],
     "Lift Wait Times": [
-      57,
       55,
       22,
       50,
       53,
       53,
+      52,
       52
     ],
     "Summer Activities": [
-      40,
       40,
       33,
       41,
       41,
       38,
-      41
+      41,
+      38
     ]
   },
   "feed": [
+    {
+      "source": "Volcano Discovery",
+      "resort": "davidthompson",
+      "sentiment": "neutral",
+      "text": "Clearwater County, Alberta, Canada, Earthquakes: Latest Quakes - Volcano Discovery Clearwater County, Alberta, Canada, Earthquakes: Latest Quakes&nbsp;&nbsp;Volcano Discovery",
+      "date": "2026-12-23T22:34:37+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb2NBSDJHLWxvMUUxWl9zMDQ5OF96OUV3SVVPNVZLRDNXRVJvZ1p0MzByczFJdktxb2dwRUlLSzlPcWlFclcyZDZWZVV1b0N3aERwZFY3Wl9TUmJxMFpsclJTU2FVZ3VKeW5vb2VIcWtSSm5VdjEzNnRaV0xycEg5ZA?oc=5"
+    },
     {
       "source": "Snow-Forecast",
       "resort": "fortress",
@@ -297,16 +307,6 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXVMZzlhSmItelpxOGNHMnlhSjZkZHZBM0tVMGh6cWFTc3RlMFdKcVZNeVNMZ3NOWGV3VE9jRHFDaVM1T2xHT3Z2Vkt4T3EtX2p1REJjM2I4VWM2NENPd3dXZS1uTl95R3lVY3ZZWEtsY0ZXaGZ6ZUh4XzlkWV9XQlpSUmdqa3BJeXl5MzIyZHAwakdienVZQ1NIVExLdnllVFBEMWhRalQzcUdkSS1TVlNWWWRjWGM?oc=5"
     },
     {
-      "source": "https://deeparrival.com/",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Alberta Hotels Must Show Every Fee From Jan. 1: What to Check - https://deeparrival.com/ Alberta Hotels Must Show Every Fee From Jan. 1: What to Check&nbsp;&nbsp;https://deeparrival.com/",
-      "date": "2026-12-23T18:04:46+00:00",
-      "engagement": "Article",
-      "theme": "Facilities & Lodging",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRFBVYUY3dUNya0Iwc1lHb3lsWF9YNU5LM1dHZmtOd1VTT3RKRHAxRVJTeWlJLUZ1ZHh3MXp2NDlSVFk5emRxYWRXRHdtSzFPNDVicGsxanVhUS05eHRsX29CX1BUcW1GS09HdnlXenV3eHNBZVRETmVNSHRCVE96ajA1RUV3Q2FFajhGazZB?oc=5"
-    },
-    {
       "source": "Snow-Forecast",
       "resort": "fortress",
       "sentiment": "neutral",
@@ -315,6 +315,16 @@
       "engagement": "Article",
       "theme": "Snow Conditions",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYjdmemo0SVhoVUtwTFlWX1pRMTRoQVE3QkJHUXVYa3ZfaGVnTXEtSy1wLVlqWDNkdEN6eUFzbFExazdKZFJhNDJxWGprdDVYTkRtdG02TGE1eThoTU5ZaDlQUW4zLUFUdHpDV2RrNEJPMkg0QlM5WkdjbmdfckJjUnlzdkk5YmtuT1BQYkhiYWFWT0t5NGI2OW9SN1J3aVd3YVFN?oc=5"
+    },
+    {
+      "source": "Unofficial Networks",
+      "resort": "fortress",
+      "sentiment": "negative",
+      "text": "WATCH: The History Of A Lost Alberta Ski Resort (Closed Since 2003) - Unofficial Networks WATCH: The History Of A Lost Alberta Ski Resort (Closed Since 2003)&nbsp;&nbsp;Unofficial Networks",
+      "date": "2026-12-21T17:27:40+00:00",
+      "engagement": "Article",
+      "theme": "Safety & Incidents",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40bm92YVpmRHUwaDljcDlMV2NpMWhSU051d3RuZTVSdnoyeTN4aGprSm5rdm9GRFBYbi1kbUwtWTRTU2VIVk5CS2lHWElOa05ZMjBHa0FwRTR1QVlqLWhxd1hySi1XUWVZNXY3Vw?oc=5"
     },
     {
       "source": "Snow-Forecast",
@@ -467,6 +477,16 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92VFB1U2FTQ21IeWE5MTQwTmlrZjJBejRrUmRiOEl0R3JfajVrZkFQQTFfOHA3SkdoUVVIUHhqVUdEbXpTX19KbmVWSGpHN0FZbmEyVkhZSWx6UXJtb1p6VFN2MnFsNGxHMnVqVUFNc1c?oc=5"
     },
     {
+      "source": "cwibc.co.id",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Snowfall Sweeps Alberta as Ski Resorts Face Opening Delays - cwibc.co.id Snowfall Sweeps Alberta as Ski Resorts Face Opening Delays&nbsp;&nbsp;cwibc.co.id",
+      "date": "2026-12-01T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Snow Conditions",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94WUJ5UVdmR1JONTI5ZFB6S05oOU85SlpuWjFwV1ZJNm4wRE44SmhQVVJRLVd6WS14YUloOXlzaU53d2VkbW4tZThtRE5zVVE5RThLbi1VMHlMTl83SS1BcEQ0a1g3aTY1?oc=5"
+    },
+    {
       "source": "Unofficial Networks",
       "resort": "fortress",
       "sentiment": "negative",
@@ -607,16 +627,6 @@
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSXlMX0NtVmpGLVNlUUEtbHI2ZTV1bmRKdDl2SlhpSnBMQWRDczJvcFN0SzZFdW55UUVWTUxnbXhRUnYyeDA5dHRWRGFwejV1TVZsczNhb0I4VlhoME1FZ3FnNnR3LVlvUzBHQmUwMGpaYzAxQm81V2l2SjctWlBVYm9iV0Q1d1FxWFVqdHg2LTB5ZmpicUVfMVlKa2RKenBhU0RjdXh2TUtzUUM3Z0VKZmhSSFVhb3Qwc3ZIZi1LSEFfeUFsaVNVbXNlMA?oc=5"
     },
     {
-      "source": "CBC",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Edmonton\u2019s football resurgence continues as city is announced as 2028 Grey Cup host - CBC Edmonton\u2019s football resurgence continues as city is announced as 2028 Grey Cup host&nbsp;&nbsp;CBC",
-      "date": "2026-11-25T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ3FtTGFjaVNsUlZoUjlGUDVSVGJQaXJEQnMya0h3blgxWDRzZk0tcURXbElvbFVaTTZ4eV82RWNqeXZNSTZpMHIyYUJPS0JOb1dpUERMN1V5dERqSTZJM21VNnR1dnNtRUtweGlHcURFVVQxeU1hVklEbGs5MHRpV3BFa1U3NS1hZGc?oc=5"
-    },
-    {
       "source": "St. Albert Gazette",
       "resort": "nakiska",
       "sentiment": "neutral",
@@ -697,6 +707,16 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNDRfWGgtRWc1NC12Wlc2dFh1cWRKbDctYV9NZU9xNk94MlVhS2JSUW1yaWFFYlVPclA0QmdfckcteGhoOTBPVHR1cDZ3ZUlNR1hnYmJEMVF6d3RTcHZMbUR3RG5JT19zV3VJcThSWDl1YVpRX081MGhKSzJfSm1COEgzY3hvdzlFX25Yb1htNXdYVWdfV0tFMmVkYm4?oc=5"
     },
     {
+      "source": "Reuters",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Alberta bill would allow province to fund, construct natural gas pipelines if industry does not meet demand - Reuters Alberta bill would allow province to fund, construct natural gas pipelines if industry does not meet demand&nbsp;&nbsp;Reuters",
+      "date": "2026-11-24T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Lift Wait Times",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT2pJMEZ3YUk4enV0Rjh3WUg4d0V3LWd2b2k2SlhTXzFSSkQwZHVnR09tMDZOeG9Gc3ZiUmZIT2F3UVUzRHhiTHBwV0l6THpxaGF3Z2VvS2NYWUFOR3MxaU5zd1JoRC1URnpKMjIwVDdNbThteUdLczg4LWJTcjlXNkszVHFNcnQzckxBWnNNdmo1Q0R3T05CekRyZzA5SWVsWmxhc1plc0pIRG9lZkNWQW1uOFV4bjRxSWE1Nl9UQkZqdHM?oc=5"
+    },
+    {
       "source": "CTV News",
       "resort": "nakiska",
       "sentiment": "neutral",
@@ -765,26 +785,6 @@
       "engagement": "Article",
       "theme": "Trails & Recreation",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVFdkUTdpSEZpTzFtS1BYUDF3cGpxTkowbmFSV2k4UUY5eExmZnVaTzZnaEpTS2lhZ0M0b3A1eHlLQjRBdlQwZWFtZFF5eFRXbzFlWFYyNTdZdlZMdWpjU0hISXhkQVR4Ymt1NEs1ZTZGOEdHamhqZmJGVlIyd2xTYUlVWXpEZmc2QU9UVzJlVEc5aVdzWVJCNEZRektNRGhQTi1r?oc=5"
-    },
-    {
-      "source": "Edmonton Journal",
-      "resort": "grandecache",
-      "sentiment": "neutral",
-      "text": "Grande Cache man flees police, rolls truck, faces string of charges - Edmonton Journal Grande Cache man flees police, rolls truck, faces string of charges&nbsp;&nbsp;Edmonton Journal",
-      "date": "2026-11-19T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNajVnd2tDc0pEZ2ZFbXFmTVl1UlkxdFFhYnlWUmJpR2E5MzkxMXNmQ2JRMDkwSEtnVGMtZm5NVmJtQlZ5UHhWdERIVEVGRnhqRmplX1FpU3hxRHNDeVRqcThrTWxrVDN2dDVRd3RsMmlFOGZyNURFbGRGLUhGTkYzZ2tJSGc5TE1kMGN5ZDU3dllnV3NyREdyck0tT2tTVXRBX043RkhocDVuNlhEbFE?oc=5"
-    },
-    {
-      "source": "Red Deer Advocate",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Canyon Ski Resort wins Resilience Award at the 2026 Alberta GRIT Awards - Red Deer Advocate Canyon Ski Resort wins Resilience Award at the 2026 Alberta GRIT Awards&nbsp;&nbsp;Red Deer Advocate",
-      "date": "2026-11-18T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMnBLRjBLaS0xTU9VaVowZTZlcGZlNXRydWdxM3VuVXd5UFBUWXYxS3ktcXJiWnl6ZGpYbTlyZHJvVXFvVjJoSFZRZWNLWTFielQyc3pjU2JPcFFtalBvcEw0N0hCaDN1WEJRUlhXNEZVOEtyb0JkRUowX29jZ2dFWjNKMHpaQTI5SVg4WlcxLVJQSmZ0M0FVeE5jRlVUM01CaDlXQ1JjbWJLVmZ3WjdXNQ?oc=5"
     }
   ]
 }

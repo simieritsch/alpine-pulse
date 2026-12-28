@@ -1,90 +1,84 @@
 {
-  "generated_at": "2026-12-25T19:15:34.175231",
-  "date": "2026-12-25",
+  "generated_at": "2026-12-28T23:17:44.104060",
+  "date": "2026-12-28",
   "summary": {
-    "total_mentions": 791,
-    "positive_pct": 9,
-    "neutral_pct": 86,
+    "total_mentions": 800,
+    "positive_pct": 8,
+    "neutral_pct": 87,
     "negative_pct": 5,
-    "negative_count": 37
+    "negative_count": 38
   },
   "resort_stats": {
     "fortress": {
       "name": "Fortress Mountain",
-      "total": 504,
-      "positive_pct": 11,
+      "total": 512,
+      "positive_pct": 10,
       "neutral_pct": 84,
       "negative_pct": 6
     },
     "castle": {
       "name": "Castle Mountain",
-      "total": 47,
-      "positive_pct": 13,
-      "neutral_pct": 87,
+      "total": 44,
+      "positive_pct": 14,
+      "neutral_pct": 86,
       "negative_pct": 0
     },
     "nakiska": {
       "name": "Nakiska",
-      "total": 92,
-      "positive_pct": 8,
-      "neutral_pct": 89,
-      "negative_pct": 3
+      "total": 90,
+      "positive_pct": 7,
+      "neutral_pct": 91,
+      "negative_pct": 2
     },
     "grandecache": {
       "name": "Grande Cache",
-      "total": 65,
-      "positive_pct": 2,
+      "total": 69,
+      "positive_pct": 1,
       "neutral_pct": 97,
-      "negative_pct": 2
+      "negative_pct": 1
     },
     "davidthompson": {
       "name": "David Thompson Region",
-      "total": 83,
-      "positive_pct": 4,
+      "total": 85,
+      "positive_pct": 2,
       "neutral_pct": 93,
-      "negative_pct": 4
+      "negative_pct": 5
     }
   },
   "themes": [
     {
       "name": "Trails & Recreation",
-      "mentions": 467,
+      "mentions": 462,
       "avg_score": 51,
       "sentiment": "neutral"
     },
     {
       "name": "Snow Conditions",
-      "mentions": 90,
-      "avg_score": 52,
+      "mentions": 91,
+      "avg_score": 51,
       "sentiment": "neutral"
     },
     {
       "name": "Lift Wait Times",
-      "mentions": 52,
+      "mentions": 55,
       "avg_score": 51,
       "sentiment": "neutral"
     },
     {
       "name": "Summer Activities",
-      "mentions": 38,
+      "mentions": 41,
       "avg_score": 50,
       "sentiment": "neutral"
     },
     {
       "name": "Safety & Incidents",
-      "mentions": 28,
+      "mentions": 32,
       "avg_score": 48,
       "sentiment": "neutral"
     },
     {
       "name": "Facilities & Lodging",
-      "mentions": 24,
-      "avg_score": 50,
-      "sentiment": "neutral"
-    },
-    {
-      "name": "Tourism Strategy & Policy",
-      "mentions": 22,
+      "mentions": 29,
       "avg_score": 49,
       "sentiment": "neutral"
     },
@@ -95,15 +89,21 @@
       "sentiment": "neutral"
     },
     {
+      "name": "Tourism Strategy & Policy",
+      "mentions": 19,
+      "avg_score": 49,
+      "sentiment": "neutral"
+    },
+    {
       "name": "Access & Transportation",
-      "mentions": 13,
-      "avg_score": 47,
+      "mentions": 12,
+      "avg_score": 48,
       "sentiment": "neutral"
     },
     {
       "name": "Events & Promotions",
-      "mentions": 10,
-      "avg_score": 48,
+      "mentions": 11,
+      "avg_score": 50,
       "sentiment": "neutral"
     },
     {
@@ -113,21 +113,21 @@
       "sentiment": "neutral"
     },
     {
-      "name": "Regulatory Approvals & Land Use",
-      "mentions": 7,
-      "avg_score": 53,
+      "name": "Family & Beginner Experience",
+      "mentions": 8,
+      "avg_score": 52,
       "sentiment": "neutral"
     },
     {
-      "name": "Family & Beginner Experience",
-      "mentions": 6,
+      "name": "Regulatory Approvals & Land Use",
+      "mentions": 7,
       "avg_score": 52,
       "sentiment": "neutral"
     },
     {
       "name": "Staff & Service",
-      "mentions": 5,
-      "avg_score": 57,
+      "mentions": 4,
+      "avg_score": 56,
       "sentiment": "neutral"
     },
     {
@@ -188,13 +188,6 @@
       "sentiment": "neutral"
     },
     {
-      "title": "Alberta government revitalizing ski resorts in Castle, Fortress, Nakiska - 102.9 Rewind Radio Alberta government revital",
-      "detail": "Alberta government revitalizing ski resorts in Castle, Fortress, Nakiska - 102.9 Rewind Radio Alberta government revitalizing ski resorts in Castle, Fortress, Nakiska&nbsp;&nbsp;102.9 Rewind Radio",
-      "theme": "Tourism Strategy & Policy",
-      "date": "2025-12-11T08:00:00+00:00",
-      "sentiment": "neutral"
-    },
-    {
       "title": "Alberta to open Crown land for all-season resort development in bid to boost tourism - Calgary Herald Alberta to open Cr",
       "detail": "Alberta to open Crown land for all-season resort development in bid to boost tourism - Calgary Herald Alberta to open Crown land for all-season resort development in bid to boost tourism&nbsp;&nbsp;Calgary Herald",
       "theme": "Regulatory Approvals & Land Use",
@@ -207,85 +200,122 @@
       "theme": "Regulatory Approvals & Land Use",
       "date": "2026-01-26T12:51:19+00:00",
       "sentiment": "neutral"
+    },
+    {
+      "title": "Beyond Local: Alberta government working with Indigenous group to advance caribou recovery near Grande Cache - St. Alber",
+      "detail": "Beyond Local: Alberta government working with Indigenous group to advance caribou recovery near Grande Cache - St. Albert Gazette Beyond Local: Alberta government working with Indigenous group to advance caribou recovery near Grande Cache&nbsp;&nbsp;St. Albert Gazette",
+      "theme": "Tourism Strategy & Policy",
+      "date": "2025-02-18T08:00:00+00:00",
+      "sentiment": "neutral"
     }
   ],
   "trends": {
     "labels": [
-      "Thu",
       "Fri",
       "Mon",
       "Tue",
       "Wed",
       "Thu",
-      "Fri"
+      "Fri",
+      "Mon"
     ],
     "positive": [
       10,
       10,
-      10,
       9,
       9,
       9,
-      9
+      9,
+      8
     ],
     "neutral": [
       85,
-      85,
       86,
       86,
       87,
       87,
-      86
+      86,
+      87
     ],
     "negative": [
       5,
-      5,
       4,
       5,
       4,
       4,
+      5,
       5
     ]
   },
   "theme_trends": {
     "Trails & Recreation": [
-      407,
       290,
       451,
       458,
       447,
       462,
-      467
+      467,
+      462
     ],
     "Snow Conditions": [
-      76,
       39,
       87,
       86,
       80,
       85,
-      90
+      90,
+      91
     ],
     "Lift Wait Times": [
-      55,
       22,
       50,
       53,
       53,
       52,
-      52
+      52,
+      55
     ],
     "Summer Activities": [
-      40,
       33,
       41,
       41,
       38,
       41,
-      38
+      38,
+      41
     ]
   },
   "feed": [
+    {
+      "source": "Today in BC",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Rossland skier captures two silver to open Nor-Am Cup season - Today in BC Rossland skier captures two silver to open Nor-Am Cup season&nbsp;&nbsp;Today in BC",
+      "date": "2026-12-28T18:45:41+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObWVGeDRiS3c1akNLN2dZNjZQaWxRLVkydTZ2b25Jb2lRV3BPVU5ZLXZ1ek1fRGZWQVJfdTN5dmFtR2RrZ1FvcEN6Z0trN1NvdnNKN0hLcXppNFNMUF9SMTFBdW1kM3h4N1h5SEtYTXE3OUVHX2pjTFFseVdtWWc4dGhTb1loREpaUGNPdjJaSmFLS2VMN2x4NjRn?oc=5"
+    },
+    {
+      "source": "Dosya Haber",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Maldives reverses Christmas ban after U.S. Backlash - Dosya Haber Maldives reverses Christmas ban after U.S. Backlash&nbsp;&nbsp;Dosya Haber",
+      "date": "2026-12-27T15:56:36+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaGtBR09PVm5yVjRSS3kweDZKTklGOGEtLUZLbk0wVTQyQ3hwZ2FqdlhKWUhDRkJCYTBrZnZneGp1Y296ekxva09QVVpMeHdjdTREcENPZG81V05oczhzeHNlWHBiTTRBRXltMVV3M2xoRHhGX1J4LV96UEl2dE1fbU91NFo4SWpDTjRtWnloSDZ2eE96REdnWA?oc=5"
+    },
+    {
+      "source": "Government of Alberta",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Highway 11 \u2013 from Highway 22 to Township Road 390 - Government of Alberta Highway 11 \u2013 from Highway 22 to Township Road 390&nbsp;&nbsp;Government of Alberta",
+      "date": "2026-12-24T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Access & Transportation",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yTTZwMU14MjBob2RxZjRjdmh1ZHJnQ3JxQVNSZkhpcGlVQWdWLTMwZ0lPTFZwb3JoQlpzcFVRb0pieUZ1YTc0cUFkbnpnWmtXMTZONHA4WVAwNkxsZS1IMjN4TGdsU1JKTmY2SF96LXJRSkRuemcxMXF3?oc=5"
+    },
     {
       "source": "Volcano Discovery",
       "resort": "davidthompson",
@@ -307,16 +337,6 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXVMZzlhSmItelpxOGNHMnlhSjZkZHZBM0tVMGh6cWFTc3RlMFdKcVZNeVNMZ3NOWGV3VE9jRHFDaVM1T2xHT3Z2Vkt4T3EtX2p1REJjM2I4VWM2NENPd3dXZS1uTl95R3lVY3ZZWEtsY0ZXaGZ6ZUh4XzlkWV9XQlpSUmdqa3BJeXl5MzIyZHAwakdienVZQ1NIVExLdnllVFBEMWhRalQzcUdkSS1TVlNWWWRjWGM?oc=5"
     },
     {
-      "source": "Snow-Forecast",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Forecasts, Reports & Live Conditions - Snow-Forecast Forecasts, Reports & Live Conditions&nbsp;&nbsp;Snow-Forecast",
-      "date": "2026-12-21T22:57:35+00:00",
-      "engagement": "Article",
-      "theme": "Snow Conditions",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYjdmemo0SVhoVUtwTFlWX1pRMTRoQVE3QkJHUXVYa3ZfaGVnTXEtSy1wLVlqWDNkdEN6eUFzbFExazdKZFJhNDJxWGprdDVYTkRtdG02TGE1eThoTU5ZaDlQUW4zLUFUdHpDV2RrNEJPMkg0QlM5WkdjbmdfckJjUnlzdkk5YmtuT1BQYkhiYWFWT0t5NGI2OW9SN1J3aVd3YVFN?oc=5"
-    },
-    {
       "source": "Unofficial Networks",
       "resort": "fortress",
       "sentiment": "negative",
@@ -331,47 +351,37 @@
       "resort": "fortress",
       "sentiment": "neutral",
       "text": "Forecasts, Reports & Live Conditions - Snow-Forecast Forecasts, Reports & Live Conditions&nbsp;&nbsp;Snow-Forecast",
-      "date": "2026-12-20T00:34:47+00:00",
+      "date": "2026-12-18T17:54:49+00:00",
       "engagement": "Article",
       "theme": "Snow Conditions",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMlJ5TE4tOGF1Y0lBMWhHTVgweEx0QUQ3NjZnSEx1TS1nR1RKVmVITTRlQ0JIT09sSkJfM2dXY3h5eGNHeGJ0bUVqbmg1VU05Y2dJUURTdnNLUnh2MGFlamRZbF9Wa005Y0JEbzktckZ4NWxxVjg0cmZVY1pET2Q4U1JOTGw0WUJKd3pERXYzMThPTUZrblAwYXVWM3NGZXVhX3pCcElkdFZWeWthcmFNUWNOZw?oc=5"
-    },
-    {
-      "source": "Snow-Forecast",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Forecasts, Reports & Live Conditions - Snow-Forecast Forecasts, Reports & Live Conditions&nbsp;&nbsp;Snow-Forecast",
-      "date": "2026-12-19T18:11:47+00:00",
-      "engagement": "Article",
-      "theme": "Snow Conditions",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObkRvZ3RBVTVRVUVGUEN0aEthSHdTYnVLbnlSWFFILXpWZ2s0SFFzRS1rMzA0RWV2U0g3dUZKeUQzYTl3a05faXh0bEYyS2puenRrU1J4ckxjUWtudW91ckdqaEJkSms3RzFrNnctb2Z2YzNTOEQ1X3VLMlZqWS1kUmZrc0pRQWs3emVzN2dldVBiYm5GVldzMjF6ZkpteFZUb0t0bjFkdEdwVkRZ?oc=5"
-    },
-    {
-      "source": "The Weather Network",
-      "resort": "davidthompson",
-      "sentiment": "neutral",
-      "text": "Nordegg, AB Current Weather - The Weather Network Nordegg, AB Current Weather&nbsp;&nbsp;The Weather Network",
-      "date": "2026-12-19T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SUkQ1OTlSLU5OQVJNTXUybTBNRXZjWTJfM1B1QURtVWtYUjRkTTE1a3pBc3p2TnNkcy1ld0RHVFVHNHo5eVF1UTBaazVPTXFWdXpqSWxsT2l4UTJyYUY4X19IWHNveVgwZTM5VGEzNEhXUHNVbDJJMzBJcWc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNXFGVkJrZ0N6aFFXdEdJY2pibWYxNVY3Wm5IMmRvMjh5R1U1RldKaFRKV05CcHFpT0hpbngtR2Z6dTZyUjlpVWsxdlRzRWQ5ZW1fd3g5dk8wYUFvTWd0YnctRVU0dW9SWXlsZnRWaTlDRXQ2NFlOWWFvUEk2SS1FcnJsTXZTcTJDWXFETHRHdW1vYlJtb3diYmhsTlRmVEhDZkY0M0ppTTZSV1JCLUFubWlR?oc=5"
     },
     {
       "source": "CBC",
       "resort": "fortress",
       "sentiment": "neutral",
       "text": "Alberta asks feds to increase tourism industry competition in Banff, Jasper - CBC Alberta asks feds to increase tourism industry competition in Banff, Jasper&nbsp;&nbsp;CBC",
-      "date": "2026-12-18T12:02:06+00:00",
+      "date": "2026-12-18T08:00:00+00:00",
       "engagement": "Article",
       "theme": "Trails & Recreation",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMGl2dk9Zd3llZnFDaXN4aFBHdlpRNHV2b0tnYm5ROFo0OVpzelRZa0RLaGNtU1diNEdDQ1VEelJKdFRlWERDRmp5MEgwQUU5bGgxd1N2RVRwRUlORVNpMnVCa3FEeVFwRnZyQmI0TThBblMzenRkOVQ5eDl0Mkt3MG0xa2t6aE5Cc1pF?oc=5"
+    },
+    {
+      "source": "Snow-Forecast",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Forecasts, Reports & Live Conditions - Snow-Forecast Forecasts, Reports & Live Conditions&nbsp;&nbsp;Snow-Forecast",
+      "date": "2026-12-17T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Snow Conditions",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTVNDZ0VtTTdwd19YNWw5QjFLYlIzZkRvZV9iSUxPaWZpbmxOOWtGN2tia01kUFEydnBINU1xT3dEeEZlbkdvNXZTOVVJX3JzZjFZWXd0UnFqSVFBUTFvQ2xzS1V6Umd0ODgzTm1GdXpsX0t4bEdVd084UHYtaFlaSFlLR0c1Ym1GX1pWOU5xajgtdlkzVlF2aGdQVzNaNjRXOTBtLQ?oc=5"
     },
     {
       "source": "CBC",
       "resort": "davidthompson",
       "sentiment": "neutral",
       "text": "Company eyes Clearwater County for data centre following rejected Olds proposal - CBC Company eyes Clearwater County for data centre following rejected Olds proposal&nbsp;&nbsp;CBC",
-      "date": "2026-12-18T02:14:18+00:00",
+      "date": "2026-12-17T08:00:00+00:00",
       "engagement": "Article",
       "theme": "Trails & Recreation",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNDdLY0lKc0I1NkZONmVlOXFaV2Q5cmZaNEJicXFRSFlyVTdvaUUxWjJhcGF5Sk1Zbm1MWnR2NVFxUldGV1IxTUtpZ052bjFoY1pVZGFiZGJTYktfc196OXBkbTBrOXBabHJKMVVYU2xYOUs0LWJtYUtrR19zcV8yUWY0TkNjWUJ0c283dEhOZHN1MDJNOG9iVzgtS3h6Y1d5cDRXc1NwUmtQeWNX?oc=5"
@@ -381,7 +391,7 @@
       "resort": "fortress",
       "sentiment": "neutral",
       "text": "Fortress Mountain: How Canada\u2019s Most Famous Abandoned Resort Got That Way - Unofficial Networks Fortress Mountain: How Canada\u2019s Most Famous Abandoned Resort Got That Way&nbsp;&nbsp;Unofficial Networks",
-      "date": "2026-12-14T13:29:08+00:00",
+      "date": "2026-12-14T08:00:00+00:00",
       "engagement": "Article",
       "theme": "Trails & Recreation",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wWkw2VzBULTdqOTd3aFMzS01KTWF3c0JITDA2Q01DVmhpYmVSYWtrdVJrdnhPTmdhSFFHVXdIb1RRWE9KbmFPaGYydVltaGxOVzdwQTk3VzU0WlZKWm5aZ2VURHB0c1NDQTRfbFlVb2ROZU9lX19ueGcybEp2Z1E?oc=5"
@@ -405,16 +415,6 @@
       "engagement": "Article",
       "theme": "Tourism Strategy & Policy",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb0hGRVI3bmR4X04tMVFCb1NpQjVmQVZ0SDRjbU93dS1HSjhPejRPd21HZkEzd1NQY3RhUmVVNldUQjdyRFFZZElicWJkR0N1bnNJaHhibEZHckU2Z3pQNnZlc2drZFhsOE5jd0pSOWZzOVFiWVdQTG5fZGFqcm54SE15ZkxGbnpoUGYyYXg1cnlRZGRZSmNtd1paeThOMXNfZlMxc3NiNUtmby01LXBjenh2UmhFNjNRVzU1WW5zc2V2YVdldUNhWnI4ZHFoYkxuY2dQWWFn?oc=5"
-    },
-    {
-      "source": "The Telegraph",
-      "resort": "fortress",
-      "sentiment": "positive",
-      "text": "Why Alberta is Canada\u2019s hottest tourism investment destination - The Telegraph Why Alberta is Canada\u2019s hottest tourism investment destination&nbsp;&nbsp;The Telegraph",
-      "date": "2026-12-11T23:11:08+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdXZYMVpMTktDcE9aTHJCVW9zZVhzRXhwUUlYVjVqUy1Bak5hWndUVnBYbndtQWotMzl0dWpRNll3cm9TMmpFLWliX0pvaWs2cHlGb1NydnV1OHo0TmFQLTZ4VVZwY2pSRVNDS2lVZzVCV0RMOGRaQzRVRGhOWHZwZmtlS3M?oc=5"
     },
     {
       "source": "CBC",
@@ -447,26 +447,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRmlPNGlzSF9Ra1B3SzNTVjcyZ05BOWt6WEFKbWNOeFNJZloyN0dCQ1VPNzBodXFFYWlyWU5FVldieGZSQy1BRklTYktfQnhLVjVtNXhla0ZIazdQMzU3UlNDSXg4cklKOWFfZHg4SGtvVEhOZkpvVnVBMnF3aGJucFdhTzlhWkJPNVExSXI3NGt0SGhKdVI4Und3dVp1anJ6UDhVV0E1cldkTFE2bmxsRWUybU1sM0NoM2dwSXNQamg?oc=5"
     },
     {
-      "source": "Yahoo News Canada",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Province takes aim at American company\u2019s monopoly on Banff-Jasper sightseeing attractions - Yahoo News Canada Province takes aim at American company\u2019s monopoly on Banff-Jasper sightseeing attractions&nbsp;&nbsp;Yahoo News Canada",
-      "date": "2026-12-03T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS2pyZmQ5WkRac19lTVVTTkJEUVdJMzhEaVpUZGRiMnZmbUVaMndZcjlxc0IxYi14WktfZHhGRkt0T3Y4MjV0UHh2UkV5bVphaWFsM1h2dkpXOWZQVW9IdUcxT1N0MVE0M01RMGc0dWN4bTVwbTBwMU44NGlvOXJ5U3dn?oc=5"
-    },
-    {
-      "source": "Todayville",
-      "resort": "davidthompson",
-      "sentiment": "neutral",
-      "text": "Driver dies as truck plummets into Clearwater River - Todayville Driver dies as truck plummets into Clearwater River&nbsp;&nbsp;Todayville",
-      "date": "2026-12-02T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Access & Transportation",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRi1HTkRsb3pqT2Y0cFVvQUNINnRuTVIxbmdWajAwcUk2MTZsbFVvVXB1STVQUE5Wc3A4SUNISlY2VTBPWlFKNTA3OTNTSS0wVVlaUTNXNVhraTlGbUp3U3FHNVh2UF9iakpBQU9BWk1ULTFMLUxqWEZWQ19RQ082TQ?oc=5"
-    },
-    {
       "source": "Daily Hive",
       "resort": "fortress",
       "sentiment": "positive",
@@ -485,16 +465,6 @@
       "engagement": "Article",
       "theme": "Snow Conditions",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94WUJ5UVdmR1JONTI5ZFB6S05oOU85SlpuWjFwV1ZJNm4wRE44SmhQVVJRLVd6WS14YUloOXlzaU53d2VkbW4tZThtRE5zVVE5RThLbi1VMHlMTl83SS1BcEQ0a1g3aTY1?oc=5"
-    },
-    {
-      "source": "Unofficial Networks",
-      "resort": "fortress",
-      "sentiment": "negative",
-      "text": "How Alberta Ski Resorts Have Been Impacted By Permanent Daylight Time - Unofficial Networks How Alberta Ski Resorts Have Been Impacted By Permanent Daylight Time&nbsp;&nbsp;Unofficial Networks",
-      "date": "2026-11-30T21:36:18+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wUHo4dmluMHBaRG9SaDVOeFh4YlQzOS1PdzN0UEtuYjAyYm9GcUpDV1ItbllHRXc2UmUya0N5bkhjQkxzUzBkenAyZXJmUHpxa0JWVENxaDNPa29ERDdWRHhvM2ZiZVRFM0h1aWEyRW1RUHMyTFpNZlpoTG9pSVE?oc=5"
     },
     {
       "source": "The Lethbridge Herald",
@@ -517,16 +487,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tMDgtTF9FdjVkU2RmckdvLXRFYzZuZHhhZlBIMlgyYUIxX3BqZzFvNFBldVA5T0FMQW0tQXQtVzB3VjdYYUZjQmtaRWhxZFlqZ1U1RVZKbnZjemNHc0VGbU5fanNEUQ?oc=5"
     },
     {
-      "source": "Unofficial Networks",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "A Gondola Built for 5,000 Sightseers a Day Could Climb 3,100 Feet Above Canmore - Unofficial Networks A Gondola Built for 5,000 Sightseers a Day Could Climb 3,100 Feet Above Canmore&nbsp;&nbsp;Unofficial Networks",
-      "date": "2026-11-27T19:56:54+00:00",
-      "engagement": "Article",
-      "theme": "Summer Activities",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUXV1SkhyRVRiVlNuT1NHbnZlT0c5R2dpc1J2bnh5R183NXZ2Mnlza2FNSUt5bGlfNHUteFBFbzN1VkNaUFlLTUU4NmlWLUlxdm9mMmJJUzRFRWdFekZlZDlNTVZnczg4Q2ZVN2VoSFh3MzktQ0V6dnNjZElqcVhobWVSbmlvVkY4a0I0?oc=5"
-    },
-    {
       "source": "arabcanadanews.ca",
       "resort": "nakiska",
       "sentiment": "neutral",
@@ -547,14 +507,14 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDV4dTBvZ214S2FtVzBXd1g0Q2RSdk1JRHNUN0VRUmJabEJnczVzLTY4MUZYZ2pqTG85WUlJR1VXLWlMM0hUU3dVbkppbGpiam5CTFB4c25lWFIweVhjMUlzWDhvZHBZa2lwQ2gxSG5DN3R6WUR5Vm05T2RacEp1X0xUQ1k2M0ZQb09wQmZaUDZLbjVUalZ0Qi1QcE5hZzBWOGJ0cXVTR3NMck41QWNYRnVOM0ZoMDhEcUtXNlVEa2U?oc=5"
     },
     {
-      "source": "Today in BC",
+      "source": "Red Deer Advocate",
       "resort": "davidthompson",
       "sentiment": "neutral",
-      "text": "UCP minister warns Clearwater County about data centre - Today in BC UCP minister warns Clearwater County about data centre&nbsp;&nbsp;Today in BC",
+      "text": "UCP minister warns Clearwater County about data centre - Red Deer Advocate UCP minister warns Clearwater County about data centre&nbsp;&nbsp;Red Deer Advocate",
       "date": "2026-11-27T08:00:00+00:00",
       "engagement": "Article",
       "theme": "Tourism Strategy & Policy",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYTlBY1BFUzA3c201UEt0VG9CbVVPWV9KQi1hWVhhR09ZWU45WEt6bzNtbXhxWjhBdkhLVk1jdVZVTVo5aUI5V1pxSDlZN1J1RF94UDc3YjNEdHYySlJOUnZsRmhyS0h3VEh0c0pjd2tXb0tFRTBYS1h5N3V1YmxmWnNXZmRfVnMwSC15NzZKc0VCQQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObkhHUkZNTmVDejJFYTRiOE96Q0E0aHRsUGYtNkdZZV9pLUVOR2xLMW5RMjdDNERhMXlCYnYzZlpYSHVqS04wZ29FM015OWdKamRDVnFnTk00SVRHYkluQ3dQTlpvaVhFM2FXbWpmbkdVX1pUQ3piZVNHMHdfM19wM0l4VVIzM1ZxZTZZU3kwMTBkZU1kNXlaOVlB?oc=5"
     },
     {
       "source": "CBC",
@@ -565,6 +525,26 @@
       "engagement": "Article",
       "theme": "Access & Transportation",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaGgxOHoxVXNmdEd2dmQ4ZmRMWXVocU52N2t0ZzBBdWRzV1Q3cDlLdFU4S1F0LXlwcWNvVFhYR2ZUb2pvd0dBR2RrRWF4S3hFTGtGNENQYzk3UDY3Zzk0WVlHUFRpUUQzWkFFRC1aOG9EX2NCUjk2OGhYZkNJQU9GN2I2RGZFQkxWb0hIUHl6RTNqS1BpTVVlLVBkS0UxOVVsMTBSbnBMckI?oc=5"
+    },
+    {
+      "source": "CBC",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "A seasonal highway closure may be holding back tourism in Alberta\u2019s Foothills - CBC A seasonal highway closure may be holding back tourism in Alberta\u2019s Foothills&nbsp;&nbsp;CBC",
+      "date": "2026-11-27T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Access & Transportation",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JbmlNZnZSemhtcW5lVUNtNlR6QWgxTTFySFdXRnBTMWxST0lDa3EtX3MwMFdUbF9mS09oN2c3ZEp0MnBVbWo1N1hNQU4yMzJz?oc=5"
+    },
+    {
+      "source": "Unofficial Networks",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "A Gondola Built for 5,000 Sightseers a Day Could Climb 3,100 Feet Above Canmore - Unofficial Networks A Gondola Built for 5,000 Sightseers a Day Could Climb 3,100 Feet Above Canmore&nbsp;&nbsp;Unofficial Networks",
+      "date": "2026-11-27T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Summer Activities",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUXV1SkhyRVRiVlNuT1NHbnZlT0c5R2dpc1J2bnh5R183NXZ2Mnlza2FNSUt5bGlfNHUteFBFbzN1VkNaUFlLTUU4NmlWLUlxdm9mMmJJUzRFRWdFekZlZDlNTVZnczg4Q2ZVN2VoSFh3MzktQ0V6dnNjZElqcVhobWVSbmlvVkY4a0I0?oc=5"
     },
     {
       "source": "Lethbridge News Now",
@@ -617,14 +597,14 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsdjYzVE9POTRqSk5yNnhyX1gxVFhCSVd3bEtZdkRSQXpqNGEyVTZ6VzVrcmg5OGh5MldoR1lCbmhiNXJYaG5CSmR5ZEdDZVFaQWhuMmZzN3RpLWc4LS1KS01sWG4?oc=5"
     },
     {
-      "source": "The Albertan",
+      "source": "St. Albert Gazette",
       "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Sundre-area MLA implores county to reject rezoning ag land for Synapse data centre - The Albertan Sundre-area MLA implores county to reject rezoning ag land for Synapse data centre&nbsp;&nbsp;The Albertan",
+      "sentiment": "negative",
+      "text": "Beyond Local: Alberta Finance Minister Jason Nixon opposes agricultural land rezoning for data centre project - St. Albert Gazette Beyond Local: Alberta Finance Minister Jason Nixon opposes agricultural land rezoning for data centre project&nbsp;&nbsp;St. Albert Gazette",
       "date": "2026-11-25T08:00:00+00:00",
       "engagement": "Article",
       "theme": "Regulatory Approvals & Land Use",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSXlMX0NtVmpGLVNlUUEtbHI2ZTV1bmRKdDl2SlhpSnBMQWRDczJvcFN0SzZFdW55UUVWTUxnbXhRUnYyeDA5dHRWRGFwejV1TVZsczNhb0I4VlhoME1FZ3FnNnR3LVlvUzBHQmUwMGpaYzAxQm81V2l2SjctWlBVYm9iV0Q1d1FxWFVqdHg2LTB5ZmpicUVfMVlKa2RKenBhU0RjdXh2TUtzUUM3Z0VKZmhSSFVhb3Qwc3ZIZi1LSEFfeUFsaVNVbXNlMA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOEpIdEc3Y1RNbGRKTGwzZVE3RkZIelNTRVFNczBnZXU0N2lxUm91Z3hhRFZyVW44ZVZZZnFzWmNkNElTVnRDbXo3c3h4T3pFQjM2ZkZYenV6c2lDZmJXV1RmOElDelNvVThnelVKZzg0c0plY0tlZGpCWHNJbUttSVdtWGQ4V0Eyb2NicFluV0E3OUFlaXh0Q2k4VWxRY2ZtNWVpa0V5RDVHUENKWTNZTFRReDNmMEl0TTExWkhaXzdqVE8zWkFKNlJ0T2FzMGdueXpqUHVUSURQVEFUSld3LVFqQQ?oc=5"
     },
     {
       "source": "St. Albert Gazette",
@@ -771,7 +751,7 @@
       "resort": "fortress",
       "sentiment": "neutral",
       "text": "Red Deer's Canyon Ski Resort takes home provincial tourism award - CentralAlbertaOnline.com Red Deer's Canyon Ski Resort takes home provincial tourism award&nbsp;&nbsp;CentralAlbertaOnline.com",
-      "date": "2026-11-21T08:00:00+00:00",
+      "date": "2026-11-21T14:03:26+00:00",
       "engagement": "Article",
       "theme": "Lift Wait Times",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQajN3M1ZjY09RTEZObXJCal9XZWFycGNQVTlCQk5FWHZkb25ha01KRFlSdUU5SXBmeElERmlYeTFGRjdYQzIzblJKdWxtMWNGaXMxUGNwSmJWZG1rTW02UV96alNQaXhGWFFZNHJCNTRncWxUcW5tc1J6WGNHUmFMNG5xc3Z3NVBRdXFCcl93YVBXT05RZ2E1Q21Pb0t3anZZcElQOGl0WjI?oc=5"
@@ -785,6 +765,26 @@
       "engagement": "Article",
       "theme": "Trails & Recreation",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVFdkUTdpSEZpTzFtS1BYUDF3cGpxTkowbmFSV2k4UUY5eExmZnVaTzZnaEpTS2lhZ0M0b3A1eHlLQjRBdlQwZWFtZFF5eFRXbzFlWFYyNTdZdlZMdWpjU0hISXhkQVR4Ymt1NEs1ZTZGOEdHamhqZmJGVlIyd2xTYUlVWXpEZmc2QU9UVzJlVEc5aVdzWVJCNEZRektNRGhQTi1r?oc=5"
+    },
+    {
+      "source": "Edmonton Journal",
+      "resort": "grandecache",
+      "sentiment": "neutral",
+      "text": "Grande Cache man flees police, rolls truck, faces string of charges - Edmonton Journal Grande Cache man flees police, rolls truck, faces string of charges&nbsp;&nbsp;Edmonton Journal",
+      "date": "2026-11-19T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNajVnd2tDc0pEZ2ZFbXFmTVl1UlkxdFFhYnlWUmJpR2E5MzkxMXNmQ2JRMDkwSEtnVGMtZm5NVmJtQlZ5UHhWdERIVEVGRnhqRmplX1FpU3hxRHNDeVRqcThrTWxrVDN2dDVRd3RsMmlFOGZyNURFbGRGLUhGTkYzZ2tJSGc5TE1kMGN5ZDU3dllnV3NyREdyck0tT2tTVXRBX043RkhocDVuNlhEbFE?oc=5"
+    },
+    {
+      "source": "Red Deer Advocate",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Canyon Ski Resort wins Resilience Award at the 2026 Alberta GRIT Awards - Red Deer Advocate Canyon Ski Resort wins Resilience Award at the 2026 Alberta GRIT Awards&nbsp;&nbsp;Red Deer Advocate",
+      "date": "2026-11-18T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMnBLRjBLaS0xTU9VaVowZTZlcGZlNXRydWdxM3VuVXd5UFBUWXYxS3ktcXJiWnl6ZGpYbTlyZHJvVXFvVjJoSFZRZWNLWTFielQyc3pjU2JPcFFtalBvcEw0N0hCaDN1WEJRUlhXNEZVOEtyb0JkRUowX29jZ2dFWjNKMHpaQTI5SVg4WlcxLVJQSmZ0M0FVeE5jRlVUM01CaDlXQ1JjbWJLVmZ3WjdXNQ?oc=5"
     }
   ]
 }

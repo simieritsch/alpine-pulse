@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T23:17:44.104060",
-  "date": "2026-12-28",
+  "generated_at": "2026-12-29T20:41:53.282767",
+  "date": "2026-12-29",
   "summary": {
-    "total_mentions": 800,
+    "total_mentions": 811,
     "positive_pct": 8,
     "neutral_pct": 87,
     "negative_pct": 5,
@@ -11,62 +11,62 @@
   "resort_stats": {
     "fortress": {
       "name": "Fortress Mountain",
-      "total": 512,
+      "total": 514,
       "positive_pct": 10,
       "neutral_pct": 84,
       "negative_pct": 6
     },
     "castle": {
       "name": "Castle Mountain",
-      "total": 44,
+      "total": 43,
       "positive_pct": 14,
       "neutral_pct": 86,
       "negative_pct": 0
     },
     "nakiska": {
       "name": "Nakiska",
-      "total": 90,
-      "positive_pct": 7,
-      "neutral_pct": 91,
+      "total": 95,
+      "positive_pct": 6,
+      "neutral_pct": 92,
       "negative_pct": 2
     },
     "grandecache": {
       "name": "Grande Cache",
-      "total": 69,
+      "total": 68,
       "positive_pct": 1,
       "neutral_pct": 97,
       "negative_pct": 1
     },
     "davidthompson": {
       "name": "David Thompson Region",
-      "total": 85,
-      "positive_pct": 2,
-      "neutral_pct": 93,
-      "negative_pct": 5
+      "total": 91,
+      "positive_pct": 3,
+      "neutral_pct": 92,
+      "negative_pct": 4
     }
   },
   "themes": [
     {
       "name": "Trails & Recreation",
-      "mentions": 462,
+      "mentions": 466,
       "avg_score": 51,
       "sentiment": "neutral"
     },
     {
       "name": "Snow Conditions",
-      "mentions": 91,
+      "mentions": 95,
       "avg_score": 51,
       "sentiment": "neutral"
     },
     {
       "name": "Lift Wait Times",
-      "mentions": 55,
+      "mentions": 56,
       "avg_score": 51,
       "sentiment": "neutral"
     },
     {
       "name": "Summer Activities",
-      "mentions": 41,
+      "mentions": 40,
       "avg_score": 50,
       "sentiment": "neutral"
     },
@@ -78,7 +78,7 @@
     },
     {
       "name": "Facilities & Lodging",
-      "mentions": 29,
+      "mentions": 28,
       "avg_score": 49,
       "sentiment": "neutral"
     },
@@ -96,20 +96,20 @@
     },
     {
       "name": "Access & Transportation",
-      "mentions": 12,
-      "avg_score": 48,
+      "mentions": 13,
+      "avg_score": 49,
       "sentiment": "neutral"
     },
     {
       "name": "Events & Promotions",
-      "mentions": 11,
+      "mentions": 12,
       "avg_score": 50,
       "sentiment": "neutral"
     },
     {
       "name": "Pricing & Value",
-      "mentions": 8,
-      "avg_score": 44,
+      "mentions": 9,
+      "avg_score": 45,
       "sentiment": "neutral"
     },
     {
@@ -126,8 +126,8 @@
     },
     {
       "name": "Staff & Service",
-      "mentions": 4,
-      "avg_score": 56,
+      "mentions": 5,
+      "avg_score": 55,
       "sentiment": "neutral"
     },
     {
@@ -211,78 +211,78 @@
   ],
   "trends": {
     "labels": [
-      "Fri",
       "Mon",
       "Tue",
       "Wed",
       "Thu",
       "Fri",
-      "Mon"
+      "Mon",
+      "Tue"
     ],
     "positive": [
       10,
-      10,
       9,
       9,
       9,
       9,
+      8,
       8
     ],
     "neutral": [
-      85,
       86,
       86,
       87,
       87,
       86,
+      87,
       87
     ],
     "negative": [
-      5,
       4,
       5,
       4,
       4,
+      5,
       5,
       5
     ]
   },
   "theme_trends": {
     "Trails & Recreation": [
-      290,
       451,
       458,
       447,
       462,
       467,
-      462
+      462,
+      466
     ],
     "Snow Conditions": [
-      39,
       87,
       86,
       80,
       85,
       90,
-      91
+      91,
+      95
     ],
     "Lift Wait Times": [
-      22,
       50,
       53,
       53,
       52,
       52,
-      55
+      55,
+      56
     ],
     "Summer Activities": [
-      33,
       41,
       41,
       38,
       41,
       38,
-      41
+      41,
+      40
     ]
   },
   "feed": [
@@ -315,16 +315,6 @@
       "engagement": "Article",
       "theme": "Access & Transportation",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yTTZwMU14MjBob2RxZjRjdmh1ZHJnQ3JxQVNSZkhpcGlVQWdWLTMwZ0lPTFZwb3JoQlpzcFVRb0pieUZ1YTc0cUFkbnpnWmtXMTZONHA4WVAwNkxsZS1IMjN4TGdsU1JKTmY2SF96LXJRSkRuemcxMXF3?oc=5"
-    },
-    {
-      "source": "Volcano Discovery",
-      "resort": "davidthompson",
-      "sentiment": "neutral",
-      "text": "Clearwater County, Alberta, Canada, Earthquakes: Latest Quakes - Volcano Discovery Clearwater County, Alberta, Canada, Earthquakes: Latest Quakes&nbsp;&nbsp;Volcano Discovery",
-      "date": "2026-12-23T22:34:37+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb2NBSDJHLWxvMUUxWl9zMDQ5OF96OUV3SVVPNVZLRDNXRVJvZ1p0MzByczFJdktxb2dwRUlLSzlPcWlFclcyZDZWZVV1b0N3aERwZFY3Wl9TUmJxMFpsclJTU2FVZ3VKeW5vb2VIcWtSSm5VdjEzNnRaV0xycEg5ZA?oc=5"
     },
     {
       "source": "Snow-Forecast",
@@ -371,10 +361,10 @@
       "resort": "fortress",
       "sentiment": "neutral",
       "text": "Forecasts, Reports & Live Conditions - Snow-Forecast Forecasts, Reports & Live Conditions&nbsp;&nbsp;Snow-Forecast",
-      "date": "2026-12-17T08:00:00+00:00",
+      "date": "2026-12-18T03:22:37+00:00",
       "engagement": "Article",
       "theme": "Snow Conditions",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTVNDZ0VtTTdwd19YNWw5QjFLYlIzZkRvZV9iSUxPaWZpbmxOOWtGN2tia01kUFEydnBINU1xT3dEeEZlbkdvNXZTOVVJX3JzZjFZWXd0UnFqSVFBUTFvQ2xzS1V6Umd0ODgzTm1GdXpsX0t4bEdVd084UHYtaFlaSFlLR0c1Ym1GX1pWOU5xajgtdlkzVlF2aGdQVzNaNjRXOTBtLQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeFluQlZpUkhSY3BwU0g3LTVCOXJzenNrYUVXTHJmNEJ0VVBETEdRSFhxd29sQmdmbnY2SmtJNEJMckVnYnBWNU13WC0zRzVSaTl4VXRHMHozaW90NnNZYlhVN29BQnJLS0huQnNtdTYxNTlGREMya0dzOFRYN0xTeEZCMVpuUjMyanBLTkpaMGhRdXhwclNZY01SMGZTd2s?oc=5"
     },
     {
       "source": "CBC",
@@ -417,6 +407,16 @@
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb0hGRVI3bmR4X04tMVFCb1NpQjVmQVZ0SDRjbU93dS1HSjhPejRPd21HZkEzd1NQY3RhUmVVNldUQjdyRFFZZElicWJkR0N1bnNJaHhibEZHckU2Z3pQNnZlc2drZFhsOE5jd0pSOWZzOVFiWVdQTG5fZGFqcm54SE15ZkxGbnpoUGYyYXg1cnlRZGRZSmNtd1paeThOMXNfZlMxc3NiNUtmby01LXBjenh2UmhFNjNRVzU1WW5zc2V2YVdldUNhWnI4ZHFoYkxuY2dQWWFn?oc=5"
     },
     {
+      "source": "CTV News",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Mild weather poses challenges for snow-dependent businesses in Western Canada - CTV News Mild weather poses challenges for snow-dependent businesses in Western Canada&nbsp;&nbsp;CTV News",
+      "date": "2026-12-11T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Snow Conditions",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQY2NqZFpHd2t0U21URTNPa0dLM2tsYTlXd2ZWRTlidnRndGR3RnBoM3dOdjNRRUM5ZnBhUmFESUZXYXZuU0lRZ3ZXU1gyUXdab1I4Um8tM2ZfdTN1YUhoWlpYRkowMElIZ3NKMTd1X2RGaEM3dm5WTVpHVy1teWRhSktOVmdXYkNtU2NxS2tIb3BoTktPUFBUQm5DMnVZbnh2ZGEwT285OWg1MzI2b2NYUUVNajZ6VnNuVHhqWk0xMTVOOXFoU0FqUlJWc0J1UQ?oc=5"
+    },
+    {
       "source": "CBC",
       "resort": "fortress",
       "sentiment": "neutral",
@@ -445,6 +445,16 @@
       "engagement": "Article",
       "theme": "Trails & Recreation",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRmlPNGlzSF9Ra1B3SzNTVjcyZ05BOWt6WEFKbWNOeFNJZloyN0dCQ1VPNzBodXFFYWlyWU5FVldieGZSQy1BRklTYktfQnhLVjVtNXhla0ZIazdQMzU3UlNDSXg4cklKOWFfZHg4SGtvVEhOZkpvVnVBMnF3aGJucFdhTzlhWkJPNVExSXI3NGt0SGhKdVI4Und3dVp1anJ6UDhVV0E1cldkTFE2bmxsRWUybU1sM0NoM2dwSXNQamg?oc=5"
+    },
+    {
+      "source": "The Hub | More Signal. Less Noise.",
+      "resort": "fortress",
+      "sentiment": "negative",
+      "text": "Alberta asks Ottawa to tackle tourism market concentration in Banff and Jasper amid concerns over the \u2018Americanization\u2019 of national parks - The Hub | More Signal. Less Noise. Alberta asks Ottawa to tackle tourism market concentration in Banff and Jasper amid concerns over the \u2018Americanization\u2019 of na",
+      "date": "2026-12-03T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxORGRpWFVuMExvazNJSDN5MVFtZ3V4N0FwQkdBcW85Yy1DZWJfRnBKbnVBWUF2Z1VoMDJIUkZrdkFnOEpHckdYMXdkUWotZ05qVTZnbVdQVUlxV0lLSXgtTzcxODVicU9QdGRIdGV2dmxyY29qdklFNE5CWUVxb0pZVElVMzg1Vy1iV3NrbEtvVXVVZjA5S243RXd2Tk1nelRNOC1pVTlwemQ1bHRqTHJZQ1lYVVFwRXZ1OC1qU1Y4b05YX1NmcFJqWWxVQjVSV0c2akNqYzBNY1FiTVJBdk1kVXBiRkk4MENPc0puVTlWZFNWcVRyV09fRQ?oc=5"
     },
     {
       "source": "Daily Hive",
@@ -497,16 +507,6 @@
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSThxSk9oWl9LR05CMFJGNDFwLTJJRlpJbTVGN0VFUkMtMnBxUE9CbmZfOENwblBVUE1YUFBMS051SFlMbjR5QW5yOHMxaVdkekVPUlRUeUFxb1BpYVRwb0czTkp0Y1p0Z1BpdFZabkdCZ2VpRURPZE9vLWRzUFgzTXU2X0ZORjJxRnNPOUExZUxvakR3QnJyWHJJWkI4RDFWc3RtckJSY1piSVZSa2JNZDJmU0htM0lIazlKcmZxUkw0T1FBX2p0S01qdzVFaVdOd1QtZUJZaWpxUlRZdUhLUkNGWTA4a3VWbzRvQ2JnLXFtS0dxQVE?oc=5"
     },
     {
-      "source": "rdnewsnow.com",
-      "resort": "davidthompson",
-      "sentiment": "neutral",
-      "text": "\u2018Preliminary conversation\u2019: Synapse turns attention to Clearwater County for new data centre - rdnewsnow.com \u2018Preliminary conversation\u2019: Synapse turns attention to Clearwater County for new data centre&nbsp;&nbsp;rdnewsnow.com",
-      "date": "2026-11-27T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Snow Conditions",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDV4dTBvZ214S2FtVzBXd1g0Q2RSdk1JRHNUN0VRUmJabEJnczVzLTY4MUZYZ2pqTG85WUlJR1VXLWlMM0hUU3dVbkppbGpiam5CTFB4c25lWFIweVhjMUlzWDhvZHBZa2lwQ2gxSG5DN3R6WUR5Vm05T2RacEp1X0xUQ1k2M0ZQb09wQmZaUDZLbjVUalZ0Qi1QcE5hZzBWOGJ0cXVTR3NMck41QWNYRnVOM0ZoMDhEcUtXNlVEa2U?oc=5"
-    },
-    {
       "source": "Red Deer Advocate",
       "resort": "davidthompson",
       "sentiment": "neutral",
@@ -515,6 +515,16 @@
       "engagement": "Article",
       "theme": "Tourism Strategy & Policy",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObkhHUkZNTmVDejJFYTRiOE96Q0E0aHRsUGYtNkdZZV9pLUVOR2xLMW5RMjdDNERhMXlCYnYzZlpYSHVqS04wZ29FM015OWdKamRDVnFnTk00SVRHYkluQ3dQTlpvaVhFM2FXbWpmbkdVX1pUQ3piZVNHMHdfM19wM0l4VVIzM1ZxZTZZU3kwMTBkZU1kNXlaOVlB?oc=5"
+    },
+    {
+      "source": "rdnewsnow.com",
+      "resort": "davidthompson",
+      "sentiment": "neutral",
+      "text": "\u2018Preliminary conversation\u2019: Synapse turns attention to Clearwater County for new data centre - rdnewsnow.com \u2018Preliminary conversation\u2019: Synapse turns attention to Clearwater County for new data centre&nbsp;&nbsp;rdnewsnow.com",
+      "date": "2026-11-27T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Snow Conditions",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDV4dTBvZ214S2FtVzBXd1g0Q2RSdk1JRHNUN0VRUmJabEJnczVzLTY4MUZYZ2pqTG85WUlJR1VXLWlMM0hUU3dVbkppbGpiam5CTFB4c25lWFIweVhjMUlzWDhvZHBZa2lwQ2gxSG5DN3R6WUR5Vm05T2RacEp1X0xUQ1k2M0ZQb09wQmZaUDZLbjVUalZ0Qi1QcE5hZzBWOGJ0cXVTR3NMck41QWNYRnVOM0ZoMDhEcUtXNlVEa2U?oc=5"
     },
     {
       "source": "CBC",
@@ -585,16 +595,6 @@
       "engagement": "Article",
       "theme": "Environmental Impact",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTDlrNEQwNjZ1M3NUYmdxV2xlU0p2c2dDTm9SU292U2I1TGZ0WWFmeU9xR19UTGNWSHBVd0ZyekM3RUZIWldjajRReWgxemVUTHpaNmdCanlnN2N2Vng5aHYwM3FMNkhzdHNBZFBTcFhYUEI5MGtEZmdRYy1hU21kZEd2NDRPdlVwd0tyM2F0YUpTa0pLcXJlU3dvbEd1RkMwTTI1cjJLaGgzMGdscEdWSmota0FicmJhWmRYX1VLZmQ1aWFwNVE?oc=5"
-    },
-    {
-      "source": "cwibc.co.id",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Grizzly Bear Forces Temporary Closure at Alberta Ski Resort - cwibc.co.id Grizzly Bear Forces Temporary Closure at Alberta Ski Resort&nbsp;&nbsp;cwibc.co.id",
-      "date": "2026-11-25T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Environmental Impact",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsdjYzVE9POTRqSk5yNnhyX1gxVFhCSVd3bEtZdkRSQXpqNGEyVTZ6VzVrcmg5OGh5MldoR1lCbmhiNXJYaG5CSmR5ZEdDZVFaQWhuMmZzN3RpLWc4LS1KS01sWG4?oc=5"
     },
     {
       "source": "St. Albert Gazette",
@@ -707,16 +707,6 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQllFLUhzTjNSZHRGTmFCcXVmdlJkQVVRQnBkZmFwVlRrdGxUVlFkeVdKUC11YlNvOFNkemExMGNmR3o1RTZwdmFQZ19wVDVSc3lXeUhLajVUOGpoZHBndkNqTDJSeU9KdGRVQ2wyVU4yeVFLWmM4dU81Tkc0MnNORHl6VUdPUlBRT3UwSFk1UU11MFZGcU00MWh5OExQVW12UlpRTVJwMFR5clQ1UVE?oc=5"
     },
     {
-      "source": "ActionHub",
-      "resort": "nakiska",
-      "sentiment": "neutral",
-      "text": "Grizzly Bear Spotted on Slopes of Alberta\u2019s Nakiska Resort - ActionHub Grizzly Bear Spotted on Slopes of Alberta\u2019s Nakiska Resort&nbsp;&nbsp;ActionHub",
-      "date": "2026-11-23T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Environmental Impact",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVZTQzBMNHhNWXZBYWU4VnZQVU5aT3g1NFNfdC1hTXlSd2haQmNFblY4UURjd0pydllyVlNESUpqSFQyOWhWLW5FWlp0R0dRMGZFejdSc1h3V2Q0R0FBNl9BeTZDNU5oUkxlT2wxeVRRUTVGVkdFSV85SGRoOHRZZHNGZTZabDcxakVVZ2JBWXdXNHJOdEZpRW1VYnBESEE0OUE?oc=5"
-    },
-    {
       "source": "POWDER Magazine",
       "resort": "fortress",
       "sentiment": "positive",
@@ -725,6 +715,16 @@
       "engagement": "Article",
       "theme": "Snow Conditions",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wVVBTUHhSdk4zcDl5V2lpeU5oR1Y3TWFnaXY4Ym1VOV9Vd2RyaG1aUWFlay1JMnItakJwcWFUYmwzdGZsdk1SRzZYOHdUSzA3TmluN3o5clNQV3FESmFzcG5KMGZnRUtoRVBKUEZB?oc=5"
+    },
+    {
+      "source": "ActionHub",
+      "resort": "nakiska",
+      "sentiment": "neutral",
+      "text": "Grizzly Bear Spotted on Slopes of Alberta\u2019s Nakiska Resort - ActionHub Grizzly Bear Spotted on Slopes of Alberta\u2019s Nakiska Resort&nbsp;&nbsp;ActionHub",
+      "date": "2026-11-23T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Environmental Impact",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVZTQzBMNHhNWXZBYWU4VnZQVU5aT3g1NFNfdC1hTXlSd2haQmNFblY4UURjd0pydllyVlNESUpqSFQyOWhWLW5FWlp0R0dRMGZFejdSc1h3V2Q0R0FBNl9BeTZDNU5oUkxlT2wxeVRRUTVGVkdFSV85SGRoOHRZZHNGZTZabDcxakVVZ2JBWXdXNHJOdEZpRW1VYnBESEE0OUE?oc=5"
     },
     {
       "source": "Unofficial Networks",

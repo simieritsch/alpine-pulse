@@ -1,84 +1,84 @@
 {
-  "generated_at": "2026-12-29T20:41:53.282767",
-  "date": "2026-12-29",
+  "generated_at": "2026-12-30T23:47:04.829010",
+  "date": "2026-12-30",
   "summary": {
-    "total_mentions": 811,
+    "total_mentions": 801,
     "positive_pct": 8,
     "neutral_pct": 87,
     "negative_pct": 5,
-    "negative_count": 38
+    "negative_count": 40
   },
   "resort_stats": {
     "fortress": {
       "name": "Fortress Mountain",
-      "total": 514,
+      "total": 510,
       "positive_pct": 10,
       "neutral_pct": 84,
       "negative_pct": 6
     },
     "castle": {
       "name": "Castle Mountain",
-      "total": 43,
+      "total": 44,
       "positive_pct": 14,
       "neutral_pct": 86,
       "negative_pct": 0
     },
     "nakiska": {
       "name": "Nakiska",
-      "total": 95,
-      "positive_pct": 6,
-      "neutral_pct": 92,
+      "total": 96,
+      "positive_pct": 7,
+      "neutral_pct": 91,
       "negative_pct": 2
     },
     "grandecache": {
       "name": "Grande Cache",
-      "total": 68,
+      "total": 67,
       "positive_pct": 1,
       "neutral_pct": 97,
       "negative_pct": 1
     },
     "davidthompson": {
       "name": "David Thompson Region",
-      "total": 91,
-      "positive_pct": 3,
-      "neutral_pct": 92,
-      "negative_pct": 4
+      "total": 84,
+      "positive_pct": 2,
+      "neutral_pct": 93,
+      "negative_pct": 5
     }
   },
   "themes": [
     {
       "name": "Trails & Recreation",
-      "mentions": 466,
+      "mentions": 464,
       "avg_score": 51,
       "sentiment": "neutral"
     },
     {
       "name": "Snow Conditions",
-      "mentions": 95,
+      "mentions": 99,
       "avg_score": 51,
       "sentiment": "neutral"
     },
     {
       "name": "Lift Wait Times",
-      "mentions": 56,
+      "mentions": 52,
       "avg_score": 51,
       "sentiment": "neutral"
     },
     {
       "name": "Summer Activities",
-      "mentions": 40,
+      "mentions": 37,
       "avg_score": 50,
       "sentiment": "neutral"
     },
     {
       "name": "Safety & Incidents",
-      "mentions": 32,
+      "mentions": 30,
       "avg_score": 48,
       "sentiment": "neutral"
     },
     {
       "name": "Facilities & Lodging",
-      "mentions": 28,
+      "mentions": 27,
       "avg_score": 49,
       "sentiment": "neutral"
     },
@@ -96,7 +96,7 @@
     },
     {
       "name": "Access & Transportation",
-      "mentions": 13,
+      "mentions": 12,
       "avg_score": 49,
       "sentiment": "neutral"
     },
@@ -108,8 +108,8 @@
     },
     {
       "name": "Pricing & Value",
-      "mentions": 9,
-      "avg_score": 45,
+      "mentions": 8,
+      "avg_score": 44,
       "sentiment": "neutral"
     },
     {
@@ -211,37 +211,37 @@
   ],
   "trends": {
     "labels": [
-      "Mon",
       "Tue",
       "Wed",
       "Thu",
       "Fri",
       "Mon",
-      "Tue"
+      "Tue",
+      "Wed"
     ],
     "positive": [
-      10,
       9,
       9,
       9,
       9,
       8,
+      8,
       8
     ],
     "neutral": [
       86,
-      86,
       87,
       87,
       86,
+      87,
       87,
       87
     ],
     "negative": [
-      4,
       5,
       4,
       4,
+      5,
       5,
       5,
       5
@@ -249,43 +249,63 @@
   },
   "theme_trends": {
     "Trails & Recreation": [
-      451,
       458,
       447,
       462,
       467,
       462,
-      466
+      466,
+      464
     ],
     "Snow Conditions": [
-      87,
       86,
       80,
       85,
       90,
       91,
-      95
+      95,
+      99
     ],
     "Lift Wait Times": [
-      50,
       53,
       53,
       52,
       52,
       55,
-      56
+      56,
+      52
     ],
     "Summer Activities": [
       41,
-      41,
       38,
       41,
       38,
       41,
-      40
+      40,
+      37
     ]
   },
   "feed": [
+    {
+      "source": "INC News",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "New Alberta Laws And Rules Coming In January 2027 - INC News New Alberta Laws And Rules Coming In January 2027&nbsp;&nbsp;INC News",
+      "date": "2026-12-30T23:06:29+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YdmlDN1NsQWFtbXpPTTVNd09leGhQMGJKUHVQYnFZbkp4QnNKRVd3d3ZCNjFDa1BFYkZmaEptVzlEMUNsaXhONHc2Y1BvamVKNVJmZmV6N1VvRzVDUkRYQWhSRUdYSGpUR044YkpnZTlMd1ZRbm9YR2NxVHJwQQ?oc=5"
+    },
+    {
+      "source": "Strathmore Times",
+      "resort": "castle",
+      "sentiment": "neutral",
+      "text": "Dalum youngsters win big at Castle Mountain film festival - Strathmore Times Dalum youngsters win big at Castle Mountain film festival&nbsp;&nbsp;Strathmore Times",
+      "date": "2026-12-30T16:30:01+00:00",
+      "engagement": "Article",
+      "theme": "Events & Promotions",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZEpzako5eFRNVVFKdkJTY190MkcyQ191UWt1SmY0V2Ewb081cVRYTWNWb2NDLUhiRGdOQU45cFdiaTUybXk0dGpmZEE4cl9lNUMxQl85LXJZd2VER3pHUUxzNVM5OHgwX1lhQ2JEci1iZWZBYmZ3RVRPcGpMbEJieWVCcUhYdmI2eFhjdV9xZUpfSlpG?oc=5"
+    },
     {
       "source": "Today in BC",
       "resort": "fortress",
@@ -317,16 +337,6 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yTTZwMU14MjBob2RxZjRjdmh1ZHJnQ3JxQVNSZkhpcGlVQWdWLTMwZ0lPTFZwb3JoQlpzcFVRb0pieUZ1YTc0cUFkbnpnWmtXMTZONHA4WVAwNkxsZS1IMjN4TGdsU1JKTmY2SF96LXJRSkRuemcxMXF3?oc=5"
     },
     {
-      "source": "Snow-Forecast",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Forecasts, Reports & Live Conditions - Snow-Forecast Forecasts, Reports & Live Conditions&nbsp;&nbsp;Snow-Forecast",
-      "date": "2026-12-23T21:40:56+00:00",
-      "engagement": "Article",
-      "theme": "Snow Conditions",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXVMZzlhSmItelpxOGNHMnlhSjZkZHZBM0tVMGh6cWFTc3RlMFdKcVZNeVNMZ3NOWGV3VE9jRHFDaVM1T2xHT3Z2Vkt4T3EtX2p1REJjM2I4VWM2NENPd3dXZS1uTl95R3lVY3ZZWEtsY0ZXaGZ6ZUh4XzlkWV9XQlpSUmdqa3BJeXl5MzIyZHAwakdienVZQ1NIVExLdnllVFBEMWhRalQzcUdkSS1TVlNWWWRjWGM?oc=5"
-    },
-    {
       "source": "Unofficial Networks",
       "resort": "fortress",
       "sentiment": "negative",
@@ -335,6 +345,16 @@
       "engagement": "Article",
       "theme": "Safety & Incidents",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40bm92YVpmRHUwaDljcDlMV2NpMWhSU051d3RuZTVSdnoyeTN4aGprSm5rdm9GRFBYbi1kbUwtWTRTU2VIVk5CS2lHWElOa05ZMjBHa0FwRTR1QVlqLWhxd1hySi1XUWVZNXY3Vw?oc=5"
+    },
+    {
+      "source": "Snow-Forecast",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Forecasts, Reports & Live Conditions - Snow-Forecast Forecasts, Reports & Live Conditions&nbsp;&nbsp;Snow-Forecast",
+      "date": "2026-12-19T06:28:56+00:00",
+      "engagement": "Article",
+      "theme": "Snow Conditions",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM2VWamVTRzNnT25hdk9KV3RUVjBLeEE2ZE1jdGItOXFfVVdyRV9YM0t4RFJYX0NEdHJlcXhPUUd2Z0FJMkFzYWNzTmlMSnFSY3p0TUV1VFhTTE9hYTFrTXV6MzhCdHlidVAzT2FKc0lKbDd1bWk5NUFmRnhCNEkyc1BycF81MWNrWVZ3bTJUblhicUhaZXA0WEpEVUFyUlk0S2lTTk9JZHVUVlNEQXpYanlVNnZQRnVM?oc=5"
     },
     {
       "source": "Snow-Forecast",
@@ -357,16 +377,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMGl2dk9Zd3llZnFDaXN4aFBHdlpRNHV2b0tnYm5ROFo0OVpzelRZa0RLaGNtU1diNEdDQ1VEelJKdFRlWERDRmp5MEgwQUU5bGgxd1N2RVRwRUlORVNpMnVCa3FEeVFwRnZyQmI0TThBblMzenRkOVQ5eDl0Mkt3MG0xa2t6aE5Cc1pF?oc=5"
     },
     {
-      "source": "Snow-Forecast",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Forecasts, Reports & Live Conditions - Snow-Forecast Forecasts, Reports & Live Conditions&nbsp;&nbsp;Snow-Forecast",
-      "date": "2026-12-18T03:22:37+00:00",
-      "engagement": "Article",
-      "theme": "Snow Conditions",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeFluQlZpUkhSY3BwU0g3LTVCOXJzenNrYUVXTHJmNEJ0VVBETEdRSFhxd29sQmdmbnY2SmtJNEJMckVnYnBWNU13WC0zRzVSaTl4VXRHMHozaW90NnNZYlhVN29BQnJLS0huQnNtdTYxNTlGREMya0dzOFRYN0xTeEZCMVpuUjMyanBLTkpaMGhRdXhwclNZY01SMGZTd2s?oc=5"
-    },
-    {
       "source": "CBC",
       "resort": "davidthompson",
       "sentiment": "neutral",
@@ -375,6 +385,16 @@
       "engagement": "Article",
       "theme": "Trails & Recreation",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNDdLY0lKc0I1NkZONmVlOXFaV2Q5cmZaNEJicXFRSFlyVTdvaUUxWjJhcGF5Sk1Zbm1MWnR2NVFxUldGV1IxTUtpZ052bjFoY1pVZGFiZGJTYktfc196OXBkbTBrOXBabHJKMVVYU2xYOUs0LWJtYUtrR19zcV8yUWY0TkNjWUJ0c283dEhOZHN1MDJNOG9iVzgtS3h6Y1d5cDRXc1NwUmtQeWNX?oc=5"
+    },
+    {
+      "source": "TravelMole",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Alberta challenges US operator's dominance in Banff and Jasper - TravelMole Alberta challenges US operator's dominance in Banff and Jasper&nbsp;&nbsp;TravelMole",
+      "date": "2026-12-15T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84TGFaVzJYV2pYU195eThwVi05d2tESmd3SXZzRnhFYi12M0Vpd0x2R0U0b2VEcWVGZmRONU5VRFR0NXAxajNEdFVIcUVyWVNmUE1sV0h0M2UtLWlISmN2WjJWVWhQd2kzYWl0cjJ6SE8wcVVjRmo0ZUpRNzI?oc=5"
     },
     {
       "source": "Unofficial Networks",
@@ -425,6 +445,16 @@
       "engagement": "Article",
       "theme": "Trails & Recreation",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdGt4QnBLSFNPT3d2TFR1SkEzeU9tNmNGdDRRYldhbUo4eHBhOU1nZTJOOVZLTzVtSDZNQWdVMWFGTE5ZTDc1dldYbThEQV9kenkzdzJVS040UDVQZHJkTGcySHFWbTlhQ0F3Yng2cEZNLXdNc0xNaWo1U25WczNwVUdRR0EtSW9tWkVjVVAzT1c0MWM2?oc=5"
+    },
+    {
+      "source": "Tomorrow\u2019s World Today",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Thousands of Bubbles Become Trapped Beneath This Canadian Lake Each Winter - Tomorrow\u2019s World Today Thousands of Bubbles Become Trapped Beneath This Canadian Lake Each Winter&nbsp;&nbsp;Tomorrow\u2019s World Today",
+      "date": "2026-12-04T11:09:55+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYXBMc3Bpbk1UNzVoVk5ocnNJNTVObldhdmI4WkpyV2NVWTNhaGVFYXRjQjd5QXdoT2x3bFdKN3hHNHBSTmNPekNUYi1oLW83cG9ZN1dZajFmS3Rib2Y1d2l4UlUwbnNabnZjYk1LNFplU1pJVDhtaWtEZk9ic0VyMEtQX3VVMkNDVEN1VlNpejhMNGVBUkZ2UXhfQTI0d2NGV2wzOWJoVU1iQ0ZfR1ZoOER6Si1neG5IOEE?oc=5"
     },
     {
       "source": "CTV News",
@@ -537,16 +567,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaGgxOHoxVXNmdEd2dmQ4ZmRMWXVocU52N2t0ZzBBdWRzV1Q3cDlLdFU4S1F0LXlwcWNvVFhYR2ZUb2pvd0dBR2RrRWF4S3hFTGtGNENQYzk3UDY3Zzk0WVlHUFRpUUQzWkFFRC1aOG9EX2NCUjk2OGhYZkNJQU9GN2I2RGZFQkxWb0hIUHl6RTNqS1BpTVVlLVBkS0UxOVVsMTBSbnBMckI?oc=5"
     },
     {
-      "source": "CBC",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "A seasonal highway closure may be holding back tourism in Alberta\u2019s Foothills - CBC A seasonal highway closure may be holding back tourism in Alberta\u2019s Foothills&nbsp;&nbsp;CBC",
-      "date": "2026-11-27T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Access & Transportation",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JbmlNZnZSemhtcW5lVUNtNlR6QWgxTTFySFdXRnBTMWxST0lDa3EtX3MwMFdUbF9mS09oN2c3ZEp0MnBVbWo1N1hNQU4yMzJz?oc=5"
-    },
-    {
       "source": "Unofficial Networks",
       "resort": "fortress",
       "sentiment": "neutral",
@@ -645,16 +665,6 @@
       "engagement": "Article",
       "theme": "Environmental Impact",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcXpiY2U0UGMyMmJVNnNiYkR5TGt6Uk0tY2pBR1BsTGlnd2FYMnFPMWREYUQ3emN0NTUtVFp5MWNESk1jem81bXV4QU5PSmlHbmhpUjd2UmpjRmhXdlJFS1dfRW91U2FydDBCX25WNXhsN1U5ZFF3UGFnYlRUYXJJcnZZZWY?oc=5"
-    },
-    {
-      "source": "arabcanadanews.ca",
-      "resort": "nakiska",
-      "sentiment": "neutral",
-      "text": "A grizzly bear temporarily closes one of the ski trails at Nakiska Resort in Alberta - arabcanadanews.ca A grizzly bear temporarily closes one of the ski trails at Nakiska Resort in Alberta&nbsp;&nbsp;arabcanadanews.ca",
-      "date": "2026-11-24T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWHJYM0QyYTg1dU1lekxjYnBuMnlTRjhuU25UWHppZGl3Q1NtZG5fcFluM3BqdGlWNUdPNjYtUUl3Ui1jcDlsbWQxY0ZvZVhDSkRPZ1laNmRxT2dZOFNpZHVaZTBpdTVXS0xveDROLW9sQnpUOEVXb25yTmthOEtNMUhtcXJrRU5mdDl0dVFmZGxUNFljRTNzLTQ2a3BMdlRoX0R3amxhUnhwUVl0WHROZzRtQVlGMXpNRnBFQXhR?oc=5"
     },
     {
       "source": "The Albertan",
@@ -775,16 +785,6 @@
       "engagement": "Article",
       "theme": "Trails & Recreation",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNajVnd2tDc0pEZ2ZFbXFmTVl1UlkxdFFhYnlWUmJpR2E5MzkxMXNmQ2JRMDkwSEtnVGMtZm5NVmJtQlZ5UHhWdERIVEVGRnhqRmplX1FpU3hxRHNDeVRqcThrTWxrVDN2dDVRd3RsMmlFOGZyNURFbGRGLUhGTkYzZ2tJSGc5TE1kMGN5ZDU3dllnV3NyREdyck0tT2tTVXRBX043RkhocDVuNlhEbFE?oc=5"
-    },
-    {
-      "source": "Red Deer Advocate",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Canyon Ski Resort wins Resilience Award at the 2026 Alberta GRIT Awards - Red Deer Advocate Canyon Ski Resort wins Resilience Award at the 2026 Alberta GRIT Awards&nbsp;&nbsp;Red Deer Advocate",
-      "date": "2026-11-18T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMnBLRjBLaS0xTU9VaVowZTZlcGZlNXRydWdxM3VuVXd5UFBUWXYxS3ktcXJiWnl6ZGpYbTlyZHJvVXFvVjJoSFZRZWNLWTFielQyc3pjU2JPcFFtalBvcEw0N0hCaDN1WEJRUlhXNEZVOEtyb0JkRUowX29jZ2dFWjNKMHpaQTI5SVg4WlcxLVJQSmZ0M0FVeE5jRlVUM01CaDlXQ1JjbWJLVmZ3WjdXNQ?oc=5"
     }
   ]
 }

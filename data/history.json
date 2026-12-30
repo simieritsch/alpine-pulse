@@ -1,28 +1,6 @@
 {
   "daily": [
     {
-      "date": "2026-11-12",
-      "total": 345,
-      "positive_pct": 9,
-      "neutral_pct": 86,
-      "negative_pct": 5,
-      "themes": {
-        "Snow Conditions": 45,
-        "Pricing & Value": 2,
-        "Summer Activities": 22,
-        "Staff & Service": 1,
-        "Lift Wait Times": 36,
-        "Trails & Recreation": 171,
-        "Facilities & Lodging": 17,
-        "Access & Transportation": 5,
-        "Environmental Impact": 4,
-        "Safety & Incidents": 19,
-        "Events & Promotions": 3,
-        "Regulatory Approvals & Land Use": 4,
-        "Tourism Strategy & Policy": 16
-      }
-    },
-    {
       "date": "2026-11-13",
       "total": 341,
       "positive_pct": 9,
@@ -679,6 +657,30 @@
         "Access & Transportation": 13,
         "Environmental Impact": 20,
         "Safety & Incidents": 32,
+        "Events & Promotions": 12,
+        "Family & Beginner Experience": 8,
+        "Regulatory Approvals & Land Use": 7,
+        "Tourism Strategy & Policy": 19,
+        "Environmental Assessment & Compliance": 1
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "total": 801,
+      "positive_pct": 8,
+      "neutral_pct": 87,
+      "negative_pct": 5,
+      "themes": {
+        "Snow Conditions": 99,
+        "Pricing & Value": 8,
+        "Summer Activities": 37,
+        "Staff & Service": 5,
+        "Lift Wait Times": 52,
+        "Trails & Recreation": 464,
+        "Facilities & Lodging": 27,
+        "Access & Transportation": 12,
+        "Environmental Impact": 20,
+        "Safety & Incidents": 30,
         "Events & Promotions": 12,
         "Family & Beginner Experience": 8,
         "Regulatory Approvals & Land Use": 7,

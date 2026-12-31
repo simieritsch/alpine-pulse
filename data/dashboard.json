@@ -1,45 +1,45 @@
 {
-  "generated_at": "2026-12-30T23:47:04.829010",
-  "date": "2026-12-30",
+  "generated_at": "2026-12-31T20:28:27.018736",
+  "date": "2026-12-31",
   "summary": {
-    "total_mentions": 801,
+    "total_mentions": 805,
     "positive_pct": 8,
     "neutral_pct": 87,
     "negative_pct": 5,
-    "negative_count": 40
+    "negative_count": 38
   },
   "resort_stats": {
     "fortress": {
       "name": "Fortress Mountain",
-      "total": 510,
+      "total": 507,
       "positive_pct": 10,
       "neutral_pct": 84,
       "negative_pct": 6
     },
     "castle": {
       "name": "Castle Mountain",
-      "total": 44,
-      "positive_pct": 14,
-      "neutral_pct": 86,
-      "negative_pct": 0
+      "total": 45,
+      "positive_pct": 11,
+      "neutral_pct": 87,
+      "negative_pct": 2
     },
     "nakiska": {
       "name": "Nakiska",
-      "total": 96,
+      "total": 97,
       "positive_pct": 7,
       "neutral_pct": 91,
       "negative_pct": 2
     },
     "grandecache": {
       "name": "Grande Cache",
-      "total": 67,
+      "total": 69,
       "positive_pct": 1,
       "neutral_pct": 97,
       "negative_pct": 1
     },
     "davidthompson": {
       "name": "David Thompson Region",
-      "total": 84,
+      "total": 87,
       "positive_pct": 2,
       "neutral_pct": 93,
       "negative_pct": 5
@@ -60,7 +60,7 @@
     },
     {
       "name": "Lift Wait Times",
-      "mentions": 52,
+      "mentions": 56,
       "avg_score": 51,
       "sentiment": "neutral"
     },
@@ -72,50 +72,50 @@
     },
     {
       "name": "Safety & Incidents",
-      "mentions": 30,
+      "mentions": 29,
       "avg_score": 48,
       "sentiment": "neutral"
     },
     {
       "name": "Facilities & Lodging",
-      "mentions": 27,
+      "mentions": 25,
       "avg_score": 49,
       "sentiment": "neutral"
     },
     {
       "name": "Environmental Impact",
-      "mentions": 20,
+      "mentions": 21,
       "avg_score": 50,
       "sentiment": "neutral"
     },
     {
       "name": "Tourism Strategy & Policy",
-      "mentions": 19,
+      "mentions": 20,
       "avg_score": 49,
       "sentiment": "neutral"
     },
     {
       "name": "Access & Transportation",
-      "mentions": 12,
+      "mentions": 14,
       "avg_score": 49,
       "sentiment": "neutral"
     },
     {
       "name": "Events & Promotions",
-      "mentions": 12,
+      "mentions": 13,
       "avg_score": 50,
       "sentiment": "neutral"
     },
     {
       "name": "Pricing & Value",
       "mentions": 8,
-      "avg_score": 44,
+      "avg_score": 46,
       "sentiment": "neutral"
     },
     {
       "name": "Family & Beginner Experience",
-      "mentions": 8,
-      "avg_score": 52,
+      "mentions": 7,
+      "avg_score": 50,
       "sentiment": "neutral"
     },
     {
@@ -126,8 +126,8 @@
     },
     {
       "name": "Staff & Service",
-      "mentions": 5,
-      "avg_score": 55,
+      "mentions": 4,
+      "avg_score": 56,
       "sentiment": "neutral"
     },
     {
@@ -188,13 +188,6 @@
       "sentiment": "neutral"
     },
     {
-      "title": "Alberta to open Crown land for all-season resort development in bid to boost tourism - Calgary Herald Alberta to open Cr",
-      "detail": "Alberta to open Crown land for all-season resort development in bid to boost tourism - Calgary Herald Alberta to open Crown land for all-season resort development in bid to boost tourism&nbsp;&nbsp;Calgary Herald",
-      "theme": "Regulatory Approvals & Land Use",
-      "date": "2024-11-07T08:00:00+00:00",
-      "sentiment": "positive"
-    },
-    {
       "title": "CST Coal Grande Cache Mine: Owner, Output and Permits - Farmonaut CST Coal Grande Cache Mine: Owner, Output and Permits&",
       "detail": "CST Coal Grande Cache Mine: Owner, Output and Permits - Farmonaut CST Coal Grande Cache Mine: Owner, Output and Permits&nbsp;&nbsp;Farmonaut",
       "theme": "Regulatory Approvals & Land Use",
@@ -207,40 +200,47 @@
       "theme": "Tourism Strategy & Policy",
       "date": "2025-02-18T08:00:00+00:00",
       "sentiment": "neutral"
+    },
+    {
+      "title": "Highway 11 \u2013 from Highway 22 to Township Road 390 - Government of Alberta Highway 11 \u2013 from Highway 22 to Township Road ",
+      "detail": "Highway 11 \u2013 from Highway 22 to Township Road 390 - Government of Alberta Highway 11 \u2013 from Highway 22 to Township Road 390&nbsp;&nbsp;Government of Alberta",
+      "theme": "Access & Transportation",
+      "date": "2026-12-24T08:00:00+00:00",
+      "sentiment": "neutral"
     }
   ],
   "trends": {
     "labels": [
-      "Tue",
       "Wed",
       "Thu",
       "Fri",
       "Mon",
       "Tue",
-      "Wed"
+      "Wed",
+      "Thu"
     ],
     "positive": [
       9,
       9,
       9,
-      9,
+      8,
       8,
       8,
       8
     ],
     "neutral": [
-      86,
       87,
       87,
       86,
+      87,
       87,
       87,
       87
     ],
     "negative": [
+      4,
+      4,
       5,
-      4,
-      4,
       5,
       5,
       5,
@@ -249,43 +249,63 @@
   },
   "theme_trends": {
     "Trails & Recreation": [
-      458,
       447,
       462,
       467,
       462,
       466,
+      464,
       464
     ],
     "Snow Conditions": [
-      86,
       80,
       85,
       90,
       91,
       95,
+      99,
       99
     ],
     "Lift Wait Times": [
-      53,
       53,
       52,
       52,
       55,
       56,
-      52
+      52,
+      56
     ],
     "Summer Activities": [
-      41,
       38,
       41,
       38,
       41,
       40,
+      37,
       37
     ]
   },
   "feed": [
+    {
+      "source": "Curiocity",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "7 epic ski hills you can visit this winter across Alberta - Curiocity 7 epic ski hills you can visit this winter across Alberta&nbsp;&nbsp;Curiocity",
+      "date": "2026-12-31T19:06:15+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IY3otSFRPNkRHZWN0RW5MSVItNWgyRTMtMXlIbkxlZHFQSTBqVmdGbF9ON2dTRkNpUUh3WXZ5S3RqejZZS3ZXcnlPbG9SN3dZSTRyM0R3N0NqTlVQdTA3ck1qLVRjR0x6?oc=5"
+    },
+    {
+      "source": "Today in BC",
+      "resort": "davidthompson",
+      "sentiment": "neutral",
+      "text": "Social media draws visitors to Alberta\u2019s Abraham Lake - Today in BC Social media draws visitors to Alberta\u2019s Abraham Lake&nbsp;&nbsp;Today in BC",
+      "date": "2026-12-31T17:36:49+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQzE2dkJVejFCYi14VlI5ZWZkT3h3S2FDLXlpSE1GcF9GYUgzd2syd0lmb2hXLWRSeVZMaEU5ODd4dHlmVVZsRGNBM0h0WnlFVUxyT0dObDk0NkxCWXdkMFRBNUNtV2VMTFhjS1d5dUNyVTF2WE1FMV95QTV4QlJTbkY4Z21jWC02aTN5dUxhNA?oc=5"
+    },
     {
       "source": "INC News",
       "resort": "fortress",
@@ -357,6 +377,16 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM2VWamVTRzNnT25hdk9KV3RUVjBLeEE2ZE1jdGItOXFfVVdyRV9YM0t4RFJYX0NEdHJlcXhPUUd2Z0FJMkFzYWNzTmlMSnFSY3p0TUV1VFhTTE9hYTFrTXV6MzhCdHlidVAzT2FKc0lKbDd1bWk5NUFmRnhCNEkyc1BycF81MWNrWVZ3bTJUblhicUhaZXA0WEpEVUFyUlk0S2lTTk9JZHVUVlNEQXpYanlVNnZQRnVM?oc=5"
     },
     {
+      "source": "EverythingGP",
+      "resort": "grandecache",
+      "sentiment": "neutral",
+      "text": "Grande Cache man facing fine & hunting suspension for killing Grizzly, cub & big horned sheep - EverythingGP Grande Cache man facing fine & hunting suspension for killing Grizzly, cub & big horned sheep&nbsp;&nbsp;EverythingGP",
+      "date": "2026-12-18T20:40:28+00:00",
+      "engagement": "Article",
+      "theme": "Environmental Impact",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbUJoRlpldW5oTkllZDVFTk40eUJLUkxVYTktV2R3WlEtdDdoazhvSklSWmoyVlpFTzJPSWFuWnR5VHJNdzNNRndZREYtbEZVdVJwelJic0gzN0c1eTNBTTFpOHBIR0ZoRDdBUXZDS1BZN2FwbVFLT0pBT19MWkxlNW5jWmxvWXFWNnYzRlo0Xzk4U0VGUXBEYnhqa09NRVJTTlBYaXdwT1hiT09nM0hmX2hwdVAwcXJWdlB0eVRWWGROOHc?oc=5"
+    },
+    {
       "source": "Snow-Forecast",
       "resort": "fortress",
       "sentiment": "neutral",
@@ -425,16 +455,6 @@
       "engagement": "Article",
       "theme": "Tourism Strategy & Policy",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb0hGRVI3bmR4X04tMVFCb1NpQjVmQVZ0SDRjbU93dS1HSjhPejRPd21HZkEzd1NQY3RhUmVVNldUQjdyRFFZZElicWJkR0N1bnNJaHhibEZHckU2Z3pQNnZlc2drZFhsOE5jd0pSOWZzOVFiWVdQTG5fZGFqcm54SE15ZkxGbnpoUGYyYXg1cnlRZGRZSmNtd1paeThOMXNfZlMxc3NiNUtmby01LXBjenh2UmhFNjNRVzU1WW5zc2V2YVdldUNhWnI4ZHFoYkxuY2dQWWFn?oc=5"
-    },
-    {
-      "source": "CTV News",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Mild weather poses challenges for snow-dependent businesses in Western Canada - CTV News Mild weather poses challenges for snow-dependent businesses in Western Canada&nbsp;&nbsp;CTV News",
-      "date": "2026-12-11T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Snow Conditions",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQY2NqZFpHd2t0U21URTNPa0dLM2tsYTlXd2ZWRTlidnRndGR3RnBoM3dOdjNRRUM5ZnBhUmFESUZXYXZuU0lRZ3ZXU1gyUXdab1I4Um8tM2ZfdTN1YUhoWlpYRkowMElIZ3NKMTd1X2RGaEM3dm5WTVpHVy1teWRhSktOVmdXYkNtU2NxS2tIb3BoTktPUFBUQm5DMnVZbnh2ZGEwT285OWg1MzI2b2NYUUVNajZ6VnNuVHhqWk0xMTVOOXFoU0FqUlJWc0J1UQ?oc=5"
     },
     {
       "source": "CBC",
@@ -687,16 +707,6 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVWE5blpOQ0ZNcW9ibjY5NW1CVXdpSks5b2xHSGtMNy1nRW1CZFNxTEFXQkVCSkhLUkYxYmpRWkZ3OUs1SkdIZU9WR01iekMzLWE0S0JHd0pNenA5RDI0bkRJRllrTnVlLUt1clVFbTVUR3Z1WjlhdXNxVWhtTDNqZm5ZTUU1MGpKYnNoQU1hNGU5VTBuVWxtNjRqLXdWajJjX0VlZUVwemlhMk9ybkpIMEdfRHpVc0dfdEVPYy04Zw?oc=5"
     },
     {
-      "source": "The Energy Mix",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Alberta Bill Would Let Province Build Gas Pipelines as \u2018Last Resort\u2019 - The Energy Mix Alberta Bill Would Let Province Build Gas Pipelines as \u2018Last Resort\u2019&nbsp;&nbsp;The Energy Mix",
-      "date": "2026-11-24T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Lift Wait Times",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNDRfWGgtRWc1NC12Wlc2dFh1cWRKbDctYV9NZU9xNk94MlVhS2JSUW1yaWFFYlVPclA0QmdfckcteGhoOTBPVHR1cDZ3ZUlNR1hnYmJEMVF6d3RTcHZMbUR3RG5JT19zV3VJcThSWDl1YVpRX081MGhKSzJfSm1COEgzY3hvdzlFX25Yb1htNXdYVWdfV0tFMmVkYm4?oc=5"
-    },
-    {
       "source": "Reuters",
       "resort": "fortress",
       "sentiment": "neutral",
@@ -747,6 +757,16 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTjdlbjVvS3AxNVZKdG9jandMZmgzUlpfTUdvSU12ZzBkSFIwOHJBVE1qeUo0QmRmdXU2aXI3Wi1GMkVaU0FRUjJGVmpUeV9DOWtURXk0OEVjTlJYYkFWWWlfRmJiTWxtdmt2SzJrdG5nUENRd0NBbnlJVTI4bVdCa0FubVdXRmNiTmhpQUZIcUIyWlB1clVfQmUtUVdIVWd2QXNlbTIxQXZTMTZoVzR6RE5QaDIteWtPX3hZU3ZiOA?oc=5"
     },
     {
+      "source": "Toronto Star",
+      "resort": "fortress",
+      "sentiment": "positive",
+      "text": "Alberta bill could give province greater role in gas pipelines as \u2018last resort\u2019 - Toronto Star Alberta bill could give province greater role in gas pipelines as \u2018last resort\u2019&nbsp;&nbsp;Toronto Star",
+      "date": "2026-11-23T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Lift Wait Times",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUDR2aDlGeU1hMTdCSTFsYnhJRFhsWmdpN0lwa01sYzVkWTltX2gycnhLSkJhWUdoMlhzR19sMHpqR29EYk1fcUFnSDhCa0gyNUJpV1FlSjMyTGRtUU9fdFB3b2hOOFpMa1BENWVsNmZWRGdVYl8zMDdyd1k3SkNuZzFmUEpPRF9Gc2laNWRGWldCUG1GR0Y3TXp6R2hZQ0k1R1RPT1dkUlc0cnpoVDBsNXhhVF84VUl1d016NEhfUmVFM1BlLWxFRG5LYXEtRzNNaWpNUV8yYTBXdzFWQUxQZzRaYnlHaC1iTWR5N0h5OWJLZw?oc=5"
+    },
+    {
       "source": "Daily Hive",
       "resort": "fortress",
       "sentiment": "neutral",
@@ -765,26 +785,6 @@
       "engagement": "Article",
       "theme": "Lift Wait Times",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQajN3M1ZjY09RTEZObXJCal9XZWFycGNQVTlCQk5FWHZkb25ha01KRFlSdUU5SXBmeElERmlYeTFGRjdYQzIzblJKdWxtMWNGaXMxUGNwSmJWZG1rTW02UV96alNQaXhGWFFZNHJCNTRncWxUcW5tc1J6WGNHUmFMNG5xc3Z3NVBRdXFCcl93YVBXT05RZ2E1Q21Pb0t3anZZcElQOGl0WjI?oc=5"
-    },
-    {
-      "source": "CHAT News Today",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Alberta looking to add direct flights from Edmonton to Frankfurt - CHAT News Today Alberta looking to add direct flights from Edmonton to Frankfurt&nbsp;&nbsp;CHAT News Today",
-      "date": "2026-11-20T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVFdkUTdpSEZpTzFtS1BYUDF3cGpxTkowbmFSV2k4UUY5eExmZnVaTzZnaEpTS2lhZ0M0b3A1eHlLQjRBdlQwZWFtZFF5eFRXbzFlWFYyNTdZdlZMdWpjU0hISXhkQVR4Ymt1NEs1ZTZGOEdHamhqZmJGVlIyd2xTYUlVWXpEZmc2QU9UVzJlVEc5aVdzWVJCNEZRektNRGhQTi1r?oc=5"
-    },
-    {
-      "source": "Edmonton Journal",
-      "resort": "grandecache",
-      "sentiment": "neutral",
-      "text": "Grande Cache man flees police, rolls truck, faces string of charges - Edmonton Journal Grande Cache man flees police, rolls truck, faces string of charges&nbsp;&nbsp;Edmonton Journal",
-      "date": "2026-11-19T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNajVnd2tDc0pEZ2ZFbXFmTVl1UlkxdFFhYnlWUmJpR2E5MzkxMXNmQ2JRMDkwSEtnVGMtZm5NVmJtQlZ5UHhWdERIVEVGRnhqRmplX1FpU3hxRHNDeVRqcThrTWxrVDN2dDVRd3RsMmlFOGZyNURFbGRGLUhGTkYzZ2tJSGc5TE1kMGN5ZDU3dllnV3NyREdyck0tT2tTVXRBX043RkhocDVuNlhEbFE?oc=5"
     }
   ]
 }

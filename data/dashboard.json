@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-31T20:28:27.018736",
-  "date": "2026-12-31",
+  "generated_at": "2027-01-01T20:46:01.467297",
+  "date": "2027-01-01",
   "summary": {
-    "total_mentions": 805,
+    "total_mentions": 801,
     "positive_pct": 8,
-    "neutral_pct": 87,
-    "negative_pct": 5,
-    "negative_count": 38
+    "neutral_pct": 88,
+    "negative_pct": 4,
+    "negative_count": 35
   },
   "resort_stats": {
     "fortress": {
       "name": "Fortress Mountain",
-      "total": 507,
+      "total": 503,
       "positive_pct": 10,
-      "neutral_pct": 84,
-      "negative_pct": 6
+      "neutral_pct": 85,
+      "negative_pct": 5
     },
     "castle": {
       "name": "Castle Mountain",
-      "total": 45,
+      "total": 46,
       "positive_pct": 11,
       "neutral_pct": 87,
       "negative_pct": 2
@@ -26,59 +26,59 @@
     "nakiska": {
       "name": "Nakiska",
       "total": 97,
-      "positive_pct": 7,
-      "neutral_pct": 91,
+      "positive_pct": 6,
+      "neutral_pct": 92,
       "negative_pct": 2
     },
     "grandecache": {
       "name": "Grande Cache",
-      "total": 69,
-      "positive_pct": 1,
+      "total": 66,
+      "positive_pct": 2,
       "neutral_pct": 97,
-      "negative_pct": 1
+      "negative_pct": 2
     },
     "davidthompson": {
       "name": "David Thompson Region",
-      "total": 87,
+      "total": 89,
       "positive_pct": 2,
       "neutral_pct": 93,
-      "negative_pct": 5
+      "negative_pct": 4
     }
   },
   "themes": [
     {
       "name": "Trails & Recreation",
-      "mentions": 464,
+      "mentions": 459,
       "avg_score": 51,
       "sentiment": "neutral"
     },
     {
       "name": "Snow Conditions",
-      "mentions": 99,
+      "mentions": 98,
       "avg_score": 51,
       "sentiment": "neutral"
     },
     {
       "name": "Lift Wait Times",
       "mentions": 56,
-      "avg_score": 51,
+      "avg_score": 50,
       "sentiment": "neutral"
     },
     {
       "name": "Summer Activities",
-      "mentions": 37,
+      "mentions": 36,
       "avg_score": 50,
       "sentiment": "neutral"
     },
     {
       "name": "Safety & Incidents",
-      "mentions": 29,
+      "mentions": 33,
       "avg_score": 48,
       "sentiment": "neutral"
     },
     {
       "name": "Facilities & Lodging",
-      "mentions": 25,
+      "mentions": 26,
       "avg_score": 49,
       "sentiment": "neutral"
     },
@@ -90,19 +90,19 @@
     },
     {
       "name": "Tourism Strategy & Policy",
-      "mentions": 20,
-      "avg_score": 49,
+      "mentions": 21,
+      "avg_score": 50,
       "sentiment": "neutral"
     },
     {
       "name": "Access & Transportation",
-      "mentions": 14,
+      "mentions": 13,
       "avg_score": 49,
       "sentiment": "neutral"
     },
     {
       "name": "Events & Promotions",
-      "mentions": 13,
+      "mentions": 11,
       "avg_score": 50,
       "sentiment": "neutral"
     },
@@ -211,18 +211,18 @@
   ],
   "trends": {
     "labels": [
-      "Wed",
       "Thu",
       "Fri",
       "Mon",
       "Tue",
       "Wed",
-      "Thu"
+      "Thu",
+      "Fri"
     ],
     "positive": [
       9,
       9,
-      9,
+      8,
       8,
       8,
       8,
@@ -230,59 +230,59 @@
     ],
     "neutral": [
       87,
-      87,
       86,
       87,
       87,
       87,
-      87
+      87,
+      88
     ],
     "negative": [
       4,
-      4,
       5,
       5,
       5,
       5,
-      5
+      5,
+      4
     ]
   },
   "theme_trends": {
     "Trails & Recreation": [
-      447,
       462,
       467,
       462,
       466,
       464,
-      464
+      464,
+      459
     ],
     "Snow Conditions": [
-      80,
       85,
       90,
       91,
       95,
       99,
-      99
+      99,
+      98
     ],
     "Lift Wait Times": [
-      53,
       52,
       52,
       55,
       56,
       52,
+      56,
       56
     ],
     "Summer Activities": [
-      38,
       41,
       38,
       41,
       40,
       37,
-      37
+      37,
+      36
     ]
   },
   "feed": [
@@ -291,17 +291,27 @@
       "resort": "fortress",
       "sentiment": "neutral",
       "text": "7 epic ski hills you can visit this winter across Alberta - Curiocity 7 epic ski hills you can visit this winter across Alberta&nbsp;&nbsp;Curiocity",
-      "date": "2026-12-31T19:06:15+00:00",
+      "date": "2026-12-31T19:08:27+00:00",
       "engagement": "Article",
       "theme": "Trails & Recreation",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IY3otSFRPNkRHZWN0RW5MSVItNWgyRTMtMXlIbkxlZHFQSTBqVmdGbF9ON2dTRkNpUUh3WXZ5S3RqejZZS3ZXcnlPbG9SN3dZSTRyM0R3N0NqTlVQdTA3ck1qLVRjR0x6?oc=5"
+    },
+    {
+      "source": "curiocity.com",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "7 epic ski hills you can visit this winter across Alberta - curiocity.com 7 epic ski hills you can visit this winter across Alberta&nbsp;&nbsp;curiocity.com",
+      "date": "2026-12-31T19:00:05+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNUmUwSGJ1eElHT2hIMmdEMmxpZVJfT2pYdGpZNm9xenlVV2trS1U5TzE4MVdxZDZMUWhiUjNwRFQwU1piLVhzcHFwX0ZKUU93b1FSQjUzU3BraUZwLUY0N3hFSkg0dlRmVWVSMDFB?oc=5"
     },
     {
       "source": "Today in BC",
       "resort": "davidthompson",
       "sentiment": "neutral",
       "text": "Social media draws visitors to Alberta\u2019s Abraham Lake - Today in BC Social media draws visitors to Alberta\u2019s Abraham Lake&nbsp;&nbsp;Today in BC",
-      "date": "2026-12-31T17:36:49+00:00",
+      "date": "2026-12-31T17:42:53+00:00",
       "engagement": "Article",
       "theme": "Trails & Recreation",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQzE2dkJVejFCYi14VlI5ZWZkT3h3S2FDLXlpSE1GcF9GYUgzd2syd0lmb2hXLWRSeVZMaEU5ODd4dHlmVVZsRGNBM0h0WnlFVUxyT0dObDk0NkxCWXdkMFRBNUNtV2VMTFhjS1d5dUNyVTF2WE1FMV95QTV4QlJTbkY4Z21jWC02aTN5dUxhNA?oc=5"
@@ -361,7 +371,7 @@
       "resort": "fortress",
       "sentiment": "negative",
       "text": "WATCH: The History Of A Lost Alberta Ski Resort (Closed Since 2003) - Unofficial Networks WATCH: The History Of A Lost Alberta Ski Resort (Closed Since 2003)&nbsp;&nbsp;Unofficial Networks",
-      "date": "2026-12-21T17:27:40+00:00",
+      "date": "2026-12-21T08:00:00+00:00",
       "engagement": "Article",
       "theme": "Safety & Incidents",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40bm92YVpmRHUwaDljcDlMV2NpMWhSU051d3RuZTVSdnoyeTN4aGprSm5rdm9GRFBYbi1kbUwtWTRTU2VIVk5CS2lHWElOa05ZMjBHa0FwRTR1QVlqLWhxd1hySi1XUWVZNXY3Vw?oc=5"
@@ -377,16 +387,6 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM2VWamVTRzNnT25hdk9KV3RUVjBLeEE2ZE1jdGItOXFfVVdyRV9YM0t4RFJYX0NEdHJlcXhPUUd2Z0FJMkFzYWNzTmlMSnFSY3p0TUV1VFhTTE9hYTFrTXV6MzhCdHlidVAzT2FKc0lKbDd1bWk5NUFmRnhCNEkyc1BycF81MWNrWVZ3bTJUblhicUhaZXA0WEpEVUFyUlk0S2lTTk9JZHVUVlNEQXpYanlVNnZQRnVM?oc=5"
     },
     {
-      "source": "EverythingGP",
-      "resort": "grandecache",
-      "sentiment": "neutral",
-      "text": "Grande Cache man facing fine & hunting suspension for killing Grizzly, cub & big horned sheep - EverythingGP Grande Cache man facing fine & hunting suspension for killing Grizzly, cub & big horned sheep&nbsp;&nbsp;EverythingGP",
-      "date": "2026-12-18T20:40:28+00:00",
-      "engagement": "Article",
-      "theme": "Environmental Impact",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbUJoRlpldW5oTkllZDVFTk40eUJLUkxVYTktV2R3WlEtdDdoazhvSklSWmoyVlpFTzJPSWFuWnR5VHJNdzNNRndZREYtbEZVdVJwelJic0gzN0c1eTNBTTFpOHBIR0ZoRDdBUXZDS1BZN2FwbVFLT0pBT19MWkxlNW5jWmxvWXFWNnYzRlo0Xzk4U0VGUXBEYnhqa09NRVJTTlBYaXdwT1hiT09nM0hmX2hwdVAwcXJWdlB0eVRWWGROOHc?oc=5"
-    },
-    {
       "source": "Snow-Forecast",
       "resort": "fortress",
       "sentiment": "neutral",
@@ -395,6 +395,26 @@
       "engagement": "Article",
       "theme": "Snow Conditions",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNXFGVkJrZ0N6aFFXdEdJY2pibWYxNVY3Wm5IMmRvMjh5R1U1RldKaFRKV05CcHFpT0hpbngtR2Z6dTZyUjlpVWsxdlRzRWQ5ZW1fd3g5dk8wYUFvTWd0YnctRVU0dW9SWXlsZnRWaTlDRXQ2NFlOWWFvUEk2SS1FcnJsTXZTcTJDWXFETHRHdW1vYlJtb3diYmhsTlRmVEhDZkY0M0ppTTZSV1JCLUFubWlR?oc=5"
+    },
+    {
+      "source": "Snow-Forecast",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Forecasts, Reports & Live Conditions - Snow-Forecast Forecasts, Reports & Live Conditions&nbsp;&nbsp;Snow-Forecast",
+      "date": "2026-12-18T12:23:15+00:00",
+      "engagement": "Article",
+      "theme": "Snow Conditions",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTVNDZ0VtTTdwd19YNWw5QjFLYlIzZkRvZV9iSUxPaWZpbmxOOWtGN2tia01kUFEydnBINU1xT3dEeEZlbkdvNXZTOVVJX3JzZjFZWXd0UnFqSVFBUTFvQ2xzS1V6Umd0ODgzTm1GdXpsX0t4bEdVd084UHYtaFlaSFlLR0c1Ym1GX1pWOU5xajgtdlkzVlF2aGdQVzNaNjRXOTBtLQ?oc=5"
+    },
+    {
+      "source": "EverythingGP",
+      "resort": "grandecache",
+      "sentiment": "neutral",
+      "text": "Grande Cache man facing fine & hunting suspension for killing Grizzly, cub & big horned sheep - EverythingGP Grande Cache man facing fine & hunting suspension for killing Grizzly, cub & big horned sheep&nbsp;&nbsp;EverythingGP",
+      "date": "2026-12-18T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Environmental Impact",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbUJoRlpldW5oTkllZDVFTk40eUJLUkxVYTktV2R3WlEtdDdoazhvSklSWmoyVlpFTzJPSWFuWnR5VHJNdzNNRndZREYtbEZVdVJwelJic0gzN0c1eTNBTTFpOHBIR0ZoRDdBUXZDS1BZN2FwbVFLT0pBT19MWkxlNW5jWmxvWXFWNnYzRlo0Xzk4U0VGUXBEYnhqa09NRVJTTlBYaXdwT1hiT09nM0hmX2hwdVAwcXJWdlB0eVRWWGROOHc?oc=5"
     },
     {
       "source": "CBC",
@@ -457,6 +477,16 @@
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb0hGRVI3bmR4X04tMVFCb1NpQjVmQVZ0SDRjbU93dS1HSjhPejRPd21HZkEzd1NQY3RhUmVVNldUQjdyRFFZZElicWJkR0N1bnNJaHhibEZHckU2Z3pQNnZlc2drZFhsOE5jd0pSOWZzOVFiWVdQTG5fZGFqcm54SE15ZkxGbnpoUGYyYXg1cnlRZGRZSmNtd1paeThOMXNfZlMxc3NiNUtmby01LXBjenh2UmhFNjNRVzU1WW5zc2V2YVdldUNhWnI4ZHFoYkxuY2dQWWFn?oc=5"
     },
     {
+      "source": "Unofficial Networks",
+      "resort": "fortress",
+      "sentiment": "negative",
+      "text": "The Story of Abandoned Ski Resort in Alberta Closed Since 2018 - Unofficial Networks The Story of Abandoned Ski Resort in Alberta Closed Since 2018&nbsp;&nbsp;Unofficial Networks",
+      "date": "2026-12-07T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Safety & Incidents",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWaDhsNlpWZkd5WGRWVFEtQUNSTXBxZnVOTnVwZzFzR1JQOXZLVUUyMkhieTBRWnVVUlFRcnlqWWRBXzBDeWFXTk15WkYxbDZPVTdVTnVYR1plMkZXOXU5SDNQTkNJbjNFUjM1RVhjTTdxcDBI?oc=5"
+    },
+    {
       "source": "CBC",
       "resort": "fortress",
       "sentiment": "neutral",
@@ -465,16 +495,6 @@
       "engagement": "Article",
       "theme": "Trails & Recreation",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdGt4QnBLSFNPT3d2TFR1SkEzeU9tNmNGdDRRYldhbUo4eHBhOU1nZTJOOVZLTzVtSDZNQWdVMWFGTE5ZTDc1dldYbThEQV9kenkzdzJVS040UDVQZHJkTGcySHFWbTlhQ0F3Yng2cEZNLXdNc0xNaWo1U25WczNwVUdRR0EtSW9tWkVjVVAzT1c0MWM2?oc=5"
-    },
-    {
-      "source": "Tomorrow\u2019s World Today",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Thousands of Bubbles Become Trapped Beneath This Canadian Lake Each Winter - Tomorrow\u2019s World Today Thousands of Bubbles Become Trapped Beneath This Canadian Lake Each Winter&nbsp;&nbsp;Tomorrow\u2019s World Today",
-      "date": "2026-12-04T11:09:55+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYXBMc3Bpbk1UNzVoVk5ocnNJNTVObldhdmI4WkpyV2NVWTNhaGVFYXRjQjd5QXdoT2x3bFdKN3hHNHBSTmNPekNUYi1oLW83cG9ZN1dZajFmS3Rib2Y1d2l4UlUwbnNabnZjYk1LNFplU1pJVDhtaWtEZk9ic0VyMEtQX3VVMkNDVEN1VlNpejhMNGVBUkZ2UXhfQTI0d2NGV2wzOWJoVU1iQ0ZfR1ZoOER6Si1neG5IOEE?oc=5"
     },
     {
       "source": "CTV News",
@@ -497,16 +517,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRmlPNGlzSF9Ra1B3SzNTVjcyZ05BOWt6WEFKbWNOeFNJZloyN0dCQ1VPNzBodXFFYWlyWU5FVldieGZSQy1BRklTYktfQnhLVjVtNXhla0ZIazdQMzU3UlNDSXg4cklKOWFfZHg4SGtvVEhOZkpvVnVBMnF3aGJucFdhTzlhWkJPNVExSXI3NGt0SGhKdVI4Und3dVp1anJ6UDhVV0E1cldkTFE2bmxsRWUybU1sM0NoM2dwSXNQamg?oc=5"
     },
     {
-      "source": "The Hub | More Signal. Less Noise.",
-      "resort": "fortress",
-      "sentiment": "negative",
-      "text": "Alberta asks Ottawa to tackle tourism market concentration in Banff and Jasper amid concerns over the \u2018Americanization\u2019 of national parks - The Hub | More Signal. Less Noise. Alberta asks Ottawa to tackle tourism market concentration in Banff and Jasper amid concerns over the \u2018Americanization\u2019 of na",
-      "date": "2026-12-03T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxORGRpWFVuMExvazNJSDN5MVFtZ3V4N0FwQkdBcW85Yy1DZWJfRnBKbnVBWUF2Z1VoMDJIUkZrdkFnOEpHckdYMXdkUWotZ05qVTZnbVdQVUlxV0lLSXgtTzcxODVicU9QdGRIdGV2dmxyY29qdklFNE5CWUVxb0pZVElVMzg1Vy1iV3NrbEtvVXVVZjA5S243RXd2Tk1nelRNOC1pVTlwemQ1bHRqTHJZQ1lYVVFwRXZ1OC1qU1Y4b05YX1NmcFJqWWxVQjVSV0c2akNqYzBNY1FiTVJBdk1kVXBiRkk4MENPc0puVTlWZFNWcVRyV09fRQ?oc=5"
-    },
-    {
       "source": "Daily Hive",
       "resort": "fortress",
       "sentiment": "positive",
@@ -525,16 +535,6 @@
       "engagement": "Article",
       "theme": "Snow Conditions",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94WUJ5UVdmR1JONTI5ZFB6S05oOU85SlpuWjFwV1ZJNm4wRE44SmhQVVJRLVd6WS14YUloOXlzaU53d2VkbW4tZThtRE5zVVE5RThLbi1VMHlMTl83SS1BcEQ0a1g3aTY1?oc=5"
-    },
-    {
-      "source": "The Lethbridge Herald",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Lethbridge to host 2028 Alberta Winter Games - The Lethbridge Herald Lethbridge to host 2028 Alberta Winter Games&nbsp;&nbsp;The Lethbridge Herald",
-      "date": "2026-11-30T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMnBPUFp3Vm9mVGhGZzUyNXBteERhYTEyTHpyWjdjTGZLVzQ5Z19zU0xrVTF0YmJZQU9oYXR4Y0VRMklrQmZRcFV5bHVyblFaYThReW1ETGdiaEczWXZlbWhNcG92aTVCR2hKWUhTelF4SHRoTmdUQTNoQXhpNDFSNU1IZXRaMTJPN2dWbG5pUUhES21ZVXFvVDhicHRsSGNMWTlQMkhraGNmdw?oc=5"
     },
     {
       "source": "Curiocity",
@@ -575,6 +575,16 @@
       "engagement": "Article",
       "theme": "Snow Conditions",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDV4dTBvZ214S2FtVzBXd1g0Q2RSdk1JRHNUN0VRUmJabEJnczVzLTY4MUZYZ2pqTG85WUlJR1VXLWlMM0hUU3dVbkppbGpiam5CTFB4c25lWFIweVhjMUlzWDhvZHBZa2lwQ2gxSG5DN3R6WUR5Vm05T2RacEp1X0xUQ1k2M0ZQb09wQmZaUDZLbjVUalZ0Qi1QcE5hZzBWOGJ0cXVTR3NMck41QWNYRnVOM0ZoMDhEcUtXNlVEa2U?oc=5"
+    },
+    {
+      "source": "Change.org",
+      "resort": "fortress",
+      "sentiment": "neutral",
+      "text": "Stop the Synapse Data Centre near Caroline, Alberta - Change.org Stop the Synapse Data Centre near Caroline, Alberta&nbsp;&nbsp;Change.org",
+      "date": "2026-11-27T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Lift Wait Times",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZFdPeGl5V0pTUlpkXzZncHJzLUc0b2JkQVk5ZDZoa0ZUeHdlckt1TUYxcjFYY1RnUHFYYjB1RG12VUVobFZLZjE1Y1N6b2Y4akl2NW1PVzZVREJNdnYzSmxabFBHSjlKNkkxTUJvdTVCX01UTlNsOU9YdWVQZThLVQ?oc=5"
     },
     {
       "source": "CBC",
@@ -687,6 +697,16 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcXpiY2U0UGMyMmJVNnNiYkR5TGt6Uk0tY2pBR1BsTGlnd2FYMnFPMWREYUQ3emN0NTUtVFp5MWNESk1jem81bXV4QU5PSmlHbmhpUjd2UmpjRmhXdlJFS1dfRW91U2FydDBCX25WNXhsN1U5ZFF3UGFnYlRUYXJJcnZZZWY?oc=5"
     },
     {
+      "source": "arabcanadanews.ca",
+      "resort": "nakiska",
+      "sentiment": "neutral",
+      "text": "A grizzly bear temporarily closes one of the ski trails at Nakiska Resort in Alberta - arabcanadanews.ca A grizzly bear temporarily closes one of the ski trails at Nakiska Resort in Alberta&nbsp;&nbsp;arabcanadanews.ca",
+      "date": "2026-11-24T08:00:00+00:00",
+      "engagement": "Article",
+      "theme": "Trails & Recreation",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWHJYM0QyYTg1dU1lekxjYnBuMnlTRjhuU25UWHppZGl3Q1NtZG5fcFluM3BqdGlWNUdPNjYtUUl3Ui1jcDlsbWQxY0ZvZVhDSkRPZ1laNmRxT2dZOFNpZHVaZTBpdTVXS0xveDROLW9sQnpUOEVXb25yTmthOEtNMUhtcXJrRU5mdDl0dVFmZGxUNFljRTNzLTQ2a3BMdlRoX0R3amxhUnhwUVl0WHROZzRtQVlGMXpNRnBFQXhR?oc=5"
+    },
+    {
       "source": "The Albertan",
       "resort": "davidthompson",
       "sentiment": "neutral",
@@ -697,14 +717,14 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ2N4QUlsWXQ1UUVuVUlaeTR5WlI3aXN6RllsVHAyd2p0SXFEUmRoaGhXX2JzbG5IMERscHdyTzhRSHMxR25MMjdSbVlSc2h6TVNzdGZkODNjOE9xcHdLZnVTb19ndUdJXzg2SUJOSEx3bzdUVF9YM0JaNUZERFpDMkk1U1VpT1p4R1h3N2NjTlBXd1VKQUV6MVljQ25CUU5sWXlpQnBUZXAyNXpYdnVzUGpQazJNYXVHemtj?oc=5"
     },
     {
-      "source": "Cochrane Eagle",
-      "resort": "nakiska",
+      "source": "The Energy Mix",
+      "resort": "fortress",
       "sentiment": "neutral",
-      "text": "Beyond Local: Grizzly bear forces closure of ski run at Nakiska in Kananaskis Country - Cochrane Eagle Beyond Local: Grizzly bear forces closure of ski run at Nakiska in Kananaskis Country&nbsp;&nbsp;Cochrane Eagle",
+      "text": "Alberta Bill Would Let Province Build Gas Pipelines as \u2018Last Resort\u2019 - The Energy Mix Alberta Bill Would Let Province Build Gas Pipelines as \u2018Last Resort\u2019&nbsp;&nbsp;The Energy Mix",
       "date": "2026-11-24T08:00:00+00:00",
       "engagement": "Article",
-      "theme": "Environmental Impact",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVWE5blpOQ0ZNcW9ibjY5NW1CVXdpSks5b2xHSGtMNy1nRW1CZFNxTEFXQkVCSkhLUkYxYmpRWkZ3OUs1SkdIZU9WR01iekMzLWE0S0JHd0pNenA5RDI0bkRJRllrTnVlLUt1clVFbTVUR3Z1WjlhdXNxVWhtTDNqZm5ZTUU1MGpKYnNoQU1hNGU5VTBuVWxtNjRqLXdWajJjX0VlZUVwemlhMk9ybkpIMEdfRHpVc0dfdEVPYy04Zw?oc=5"
+      "theme": "Lift Wait Times",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNDRfWGgtRWc1NC12Wlc2dFh1cWRKbDctYV9NZU9xNk94MlVhS2JSUW1yaWFFYlVPclA0QmdfckcteGhoOTBPVHR1cDZ3ZUlNR1hnYmJEMVF6d3RTcHZMbUR3RG5JT19zV3VJcThSWDl1YVpRX081MGhKSzJfSm1COEgzY3hvdzlFX25Yb1htNXdYVWdfV0tFMmVkYm4?oc=5"
     },
     {
       "source": "Reuters",
@@ -757,34 +777,14 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTjdlbjVvS3AxNVZKdG9jandMZmgzUlpfTUdvSU12ZzBkSFIwOHJBVE1qeUo0QmRmdXU2aXI3Wi1GMkVaU0FRUjJGVmpUeV9DOWtURXk0OEVjTlJYYkFWWWlfRmJiTWxtdmt2SzJrdG5nUENRd0NBbnlJVTI4bVdCa0FubVdXRmNiTmhpQUZIcUIyWlB1clVfQmUtUVdIVWd2QXNlbTIxQXZTMTZoVzR6RE5QaDIteWtPX3hZU3ZiOA?oc=5"
     },
     {
-      "source": "Toronto Star",
-      "resort": "fortress",
-      "sentiment": "positive",
-      "text": "Alberta bill could give province greater role in gas pipelines as \u2018last resort\u2019 - Toronto Star Alberta bill could give province greater role in gas pipelines as \u2018last resort\u2019&nbsp;&nbsp;Toronto Star",
+      "source": "Rocky Mountain Outlook",
+      "resort": "nakiska",
+      "sentiment": "neutral",
+      "text": "Grizzly bear forces closure of ski run at Nakiska in Kananaskis Country - Rocky Mountain Outlook Grizzly bear forces closure of ski run at Nakiska in Kananaskis Country&nbsp;&nbsp;Rocky Mountain Outlook",
       "date": "2026-11-23T08:00:00+00:00",
       "engagement": "Article",
-      "theme": "Lift Wait Times",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUDR2aDlGeU1hMTdCSTFsYnhJRFhsWmdpN0lwa01sYzVkWTltX2gycnhLSkJhWUdoMlhzR19sMHpqR29EYk1fcUFnSDhCa0gyNUJpV1FlSjMyTGRtUU9fdFB3b2hOOFpMa1BENWVsNmZWRGdVYl8zMDdyd1k3SkNuZzFmUEpPRF9Gc2laNWRGWldCUG1GR0Y3TXp6R2hZQ0k1R1RPT1dkUlc0cnpoVDBsNXhhVF84VUl1d016NEhfUmVFM1BlLWxFRG5LYXEtRzNNaWpNUV8yYTBXdzFWQUxQZzRaYnlHaC1iTWR5N0h5OWJLZw?oc=5"
-    },
-    {
-      "source": "Daily Hive",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Just moved to Alberta? Here are 13 things you need to do this winter - Daily Hive Just moved to Alberta? Here are 13 things you need to do this winter&nbsp;&nbsp;Daily Hive",
-      "date": "2026-11-22T08:00:00+00:00",
-      "engagement": "Article",
-      "theme": "Trails & Recreation",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uSmFyY214Z3NoSnpSNkFKRkFJQWRleXhlNDhWT2VfZ2R3a2JUWE5SMFRkNXlwbm5odV9RMVBtejVfVlhLSlgtRE5jVWlrTXRTNnJEM1ZhZlZPazlNRjRVdHdvU2NGMF9ickZrMHdfMjY?oc=5"
-    },
-    {
-      "source": "CentralAlbertaOnline.com",
-      "resort": "fortress",
-      "sentiment": "neutral",
-      "text": "Red Deer's Canyon Ski Resort takes home provincial tourism award - CentralAlbertaOnline.com Red Deer's Canyon Ski Resort takes home provincial tourism award&nbsp;&nbsp;CentralAlbertaOnline.com",
-      "date": "2026-11-21T14:03:26+00:00",
-      "engagement": "Article",
-      "theme": "Lift Wait Times",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQajN3M1ZjY09RTEZObXJCal9XZWFycGNQVTlCQk5FWHZkb25ha01KRFlSdUU5SXBmeElERmlYeTFGRjdYQzIzblJKdWxtMWNGaXMxUGNwSmJWZG1rTW02UV96alNQaXhGWFFZNHJCNTRncWxUcW5tc1J6WGNHUmFMNG5xc3Z3NVBRdXFCcl93YVBXT05RZ2E1Q21Pb0t3anZZcElQOGl0WjI?oc=5"
+      "theme": "Environmental Impact",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMkZvWmFkYTZsWXU1cEFzTjRHWnEybEFoMml2cTV0OUNJc0xSSWJxZjVVVWhBdURmaklVYWh0bFVwU2JFU1JTNy1wZW9TcTBzSEdxdjREX29oRHR4NXctV3M2Y2t3V1NkMDNPLVpoVVZIQVU4QlpaSEVXbmFVbEtiN2U5aEtqM2J4SUh0dHA0ZzhiSUY5dkNNS0xZNmpfcVBvYWtzNkpRYmRyQnhYVjRqYmRidFNEemVkZUM1MGxIWTBfM1k?oc=5"
     }
   ]
 }
